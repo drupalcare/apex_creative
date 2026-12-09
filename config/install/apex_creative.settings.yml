@@ -1,0 +1,27 @@
+# APEX Creative theme settings.
+#
+# This file must live in config/install/, not config/optional/: core's
+# ConfigInstaller::installOptionalConfig() keeps only config entities
+# (ConfigManager::getEntityTypeIdByName()), so simple config there is silently
+# never installed. The sibling block.block.*.yml files are entities and stay
+# in config/optional (see core/themes/olivero/config/install/olivero.settings.yml).
+#
+# Every key this theme needs must be declared here; there is no base-theme
+# fallback. ThemeSettingsProvider::buildThemeSettings() reads
+# system.theme.global plus <theme>.settings only, so an omitted key resolves
+# to the global default or NULL, never to apex_theme.settings.
+
+features:
+  comment_user_picture: true
+  comment_user_verification: true
+  favicon: true
+  logo: true
+  name: true
+  node_user_picture: true
+  slogan: true
+
+logo:
+  use_default: true
+
+favicon:
+  use_default: true

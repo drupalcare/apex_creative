@@ -1,1 +1,37 @@
+# .gitignore for the drupal.org project `apex_creative`.
+#
+# .gitattributes decides what is in the repository but not in the release
+# archive. This file decides what must never enter the repository at all.
+
+# --- OS and editor noise -----------------------------------------------------
 .DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Dependencies, installed rather than committed ---------------------------
+/vendor/
+/node_modules/
+composer.lock
+package-lock.json
+
+# --- Tooling caches ----------------------------------------------------------
+.phpunit.result.cache
+.phpcs.cache
+.stylelintcache
+.eslintcache
+.twig-cs-fixer.cache
+
+# --- Build output ------------------------------------------------------------
+/dist/
+/build/
+
+# --- Local assistant working files -------------------------------------------
+.claude/
+
+# --- Python caches left by local scripts (added 2026-12-09) -----------------
+__pycache__/
+*.pyc

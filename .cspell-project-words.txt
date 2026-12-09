@@ -1,0 +1,27 @@
+# cspell dictionary for this theme. drupal.org's cspell job reads
+# `.cspell-project-words.txt` from the project root.
+#
+# Belongs here: APEX machine names and Drupal module names. American English
+# is the house style, so a British spelling is a word to correct, not one to
+# allow.
+loginoverlay
+mainnavigation
+mglaman
+offcanvas
+robotstxt
+searchoverlay
+selectify
+socialicons
+useraccountmenu
+utilikit
+viewsreference
+vvja
+vvjc
+vvjf
+vvjh
+vvjl
+vvjp
+vvjr
+vvjs
+vvjt
+webform

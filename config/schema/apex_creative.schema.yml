@@ -1,0 +1,22 @@
+# Config schema for the APEX Creative theme.
+#
+# A theme's `<theme>.settings` object gets no schema unless the theme declares
+# one: core has no `*.settings` wildcard (TypedConfigManager::getFallbackName()
+# replaces only the last segment, so `apex_creative.settings` finds nothing and
+# determineType() returns `undefined`,
+# core/lib/Drupal/Core/Config/TypedConfigManager.php:245-252). Core's own
+# themes (olivero, claro, stark, default_admin) declare theirs the same way.
+#
+# `type: apex_theme.settings` rather than `theme_settings`: once the settings
+# form is saved under this theme the object holds the same key set as
+# apex_theme's (every `apex_<module>.theme_settings` fragment merged by
+# ApexConfigSchemaInfo::configSchemaInfoAlter()). Naming the assembled object
+# inherits the whole mapping, so the APEX keys are declared once.
+# `theme_settings` alone would leave every APEX key, including this theme's
+# `schemes__*`, without a schema.
+#
+# Add keys below only if they belong to this vertical alone; shared keys
+# belong in their owning module's fragment.
+apex_creative.settings:
+  type: apex_theme.settings
+  label: 'APEX Creative theme settings'
