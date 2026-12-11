@@ -1,0 +1,31 @@
+{#
+/**
+ * @file
+ * APEX Creative page: the parent page with this theme's header and index.
+ *
+ * Extends apex_theme's page.html.twig and replaces only two of its slots, so
+ * every other part of the page stays the parent's:
+ * - slot_header_nav: the header partial whose menu button says "Menu".
+ * - slot_nav_offcanvas: the off-canvas partial whose close button says
+ *   "Close".
+ * The slot bodies repeat the parent's (apex_git 16fd3af4) with the include
+ * paths changed to this theme's partials.
+ */
+#}
+{% extends '@apex_theme/layout/page.html.twig' %}
+
+{% block slot_nav_offcanvas %}
+  {% if page.nav_offcanvas %}
+    {{ include('@apex_creative/partials/_nav-offcanvas.html.twig') }}
+  {% endif %}
+{% endblock %}
+
+{% block slot_header_nav %}
+  {% if style__flip_header_menu_on %}
+    {{ include('@apex_theme/partials/_nav-primary.html.twig') }}
+    {{ include('@apex_creative/partials/_header.html.twig') }}
+  {% else %}
+    {{ include('@apex_creative/partials/_header.html.twig') }}
+    {{ include('@apex_theme/partials/_nav-primary.html.twig') }}
+  {% endif %}
+{% endblock %}

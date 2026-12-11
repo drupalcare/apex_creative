@@ -1,0 +1,58 @@
+{#
+/**
+ * @file
+ * Off-Canvas Navigation region partial, APEX Creative copy.
+ *
+ * Copied from apex_theme/partials/_nav-offcanvas.html.twig (apex_git
+ * 16fd3af4). The only change: the close button says "Close" in words. Keep the
+ * rest in step with the parent when it changes.
+ *
+ * This overlay region is initially hidden from screen readers and keyboard
+ * navigation using aria-hidden and inert attributes. JavaScript should toggle
+ * these attributes when the menu is opened/closed.
+ *
+ * Variables:
+ * - page.nav_offcanvas: Off-canvas navigation region content.
+ * - attributes_nav_offcanvas: Additional HTML attributes for the
+ *   navigation (custom CSS classes from theme settings arrive
+ *   pre-added by apex_style).
+ * - aria_label_nav_offcanvas: Custom ARIA label from theme settings (optional).
+ * - svg_bars: SVG icon for close button.
+ */
+#}
+{% if page.nav_offcanvas %}
+{% if apex_modules.apex_off_canvas %}{{ attach_library('apex_off_canvas/offcanvas') }}{% endif %}
+<!-- Start: Off-Canvas Navigation -->
+{#
+  A layout container that becomes a landmark only when the owner names one,
+  for the reason in _nav-primary.html.twig: the wrapper's "Off-Canvas
+  Navigation" and the block's "Off-canvas navigation" are the same accessible
+  name. It is gated because apex_a11y's ARIA_SEMANTIC_LABELS carries
+  'aria_label_nav_offcanvas' (ApexA11yHooks.php:91).
+
+  `aria-hidden="true"` is unconditional: it keeps the closed overlay out of
+  the accessibility tree, independent of the landmark (the offcanvas JS clears
+  it when the panel opens).
+
+  @see themes/apex_theme/partials/_nav-primary.html.twig
+#}
+{% set attributes_nav_offcanvas = attributes_nav_offcanvas|default(create_attribute()) %}
+<div id="nav-offcanvas"
+     {{ attributes_nav_offcanvas.addClass(['apex-container', 'apex-region--single', 'apex-nav--main', 'apex-offcanvas', offcanvas_position_class|default('offcanvas-position-right')]) }}
+     aria-hidden="true"
+     {% if aria_label_nav_offcanvas %}role="navigation"
+     aria-label="{{ aria_label_nav_offcanvas }}"
+     {% endif %}>
+  <div id="nav-offcanvas-inner" class="apex-container__inner apex-offcanvas__inner">
+    <div id="apex-menu-off-canvas-trigger-close" class="apex-svg-button__wrapper apex-menu__off-canvas-trigger apex-menu__off-canvas-trigger--close">
+      {# APEX Creative: "Close" in words, as in the mockup. #}
+      <button class="apex-svg-toggle apex-svg-toggle--close apex-creative-menu-button"
+              data-drupal-selector="sidebar-apex-svg-toggle"
+              aria-controls="nav-offcanvas"
+              aria-expanded="false">{{ 'Close'|t }}</button>
+    </div>
+    {{ page.nav_offcanvas }}
+  </div>
+</div>
+<!-- End: Off-Canvas Navigation -->
+{% endif %}

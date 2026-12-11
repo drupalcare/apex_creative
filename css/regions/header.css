@@ -7,8 +7,7 @@
  * Verdicts (CSS-10): SUB, Creative's own look; APEX has no setting for the logo
  * size or the branding gap. The fonts and the site name size are APEX settings,
  * written by mockup-to-spec.py.
- * The mockup opens its menu from a text button (Menu); APEX's off-canvas
- * trigger has no label setting (BLOCKERS.md).
+ * The "Menu" button and the Index are in css/regions/offcanvas.css.
  */
 
 @layer apex.subtheme {

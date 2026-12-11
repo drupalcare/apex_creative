@@ -1,0 +1,28 @@
+/**
+ * @file
+ * APEX Creative: color declarations of the theme's own CSS (website rule CSS-87).
+ *
+ * Only the scheme's own variables are read here; no color value and no new
+ * color variable (CSS-98). Attached last, as the apex_creative/scheme library.
+ */
+
+/* "Menu" and "Close": heading-colored words on a link-colored underline. */
+.apex-creative-menu-button {
+  color: var(--r-heading);
+  border-color: var(--r-link);
+  background-color: transparent;
+}
+
+/* The Index: menu-colored links, a line between sections. */
+.apex-creative-index__section {
+  border-color: var(--r-border);
+}
+
+.apex-creative-index__link {
+  color: var(--r-menu-text);
+}
+
+.apex-creative-index__link:hover,
+.apex-creative-index__link.is-active {
+  color: var(--r-menu-text-hover);
+}

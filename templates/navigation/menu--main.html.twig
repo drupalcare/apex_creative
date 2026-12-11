@@ -1,0 +1,54 @@
+{#
+/**
+ * @file
+ * APEX Creative: the main menu as the full-screen Index.
+ *
+ * Used by the off-canvas "Index" block (core menu block, every item
+ * expanded). Each section's pages sit open beside it, as in the mockup, so
+ * there are no fold buttons and no script. Icons come from apex_menu_icon's
+ * preprocess (item.icon); the icon is decorative and the title names the link.
+ *
+ * Available variables:
+ * - menu_name: The machine name of the menu.
+ * - items: A nested list of menu items. Each item contains:
+ *   - attributes: HTML attributes for the menu item.
+ *   - below: The menu item child items.
+ *   - title: The menu link title.
+ *   - url: The menu link URL, instance of \Drupal\Core\Url.
+ *   - icon: Optional icon data (svg, width, height, color).
+ */
+#}
+{% import _self as menus %}
+{{ menus.menu_links(items, attributes, 0) }}
+
+{% macro menu_links(items, attributes, menu_level) %}
+  {% import _self as menus %}
+  {% if items %}
+    {% if menu_level == 0 %}
+      <ul{{ attributes.addClass('apex-creative-index') }}>
+    {% else %}
+      <ul class="apex-creative-index__pages">
+    {% endif %}
+    {% for item in items %}
+      <li{{ item.attributes.addClass(menu_level == 0 ? 'apex-creative-index__section' : 'apex-creative-index__page') }}>
+        {% set link_text %}
+          {%- if item.icon -%}
+            {{ include('apex_menu_icon:icon', {
+              svg: item.icon.svg,
+              position: 'before',
+              width: item.icon.width,
+              height: item.icon.height,
+              color: item.icon.color,
+            }, false) }}
+          {%- endif -%}
+          <span>{{ item.title }}</span>
+        {%- endset %}
+        {{ link(link_text, item.url, {class: ['apex-creative-index__link']}) }}
+        {% if item.below %}
+          {{ menus.menu_links(item.below, attributes, menu_level + 1) }}
+        {% endif %}
+      </li>
+    {% endfor %}
+    </ul>
+  {% endif %}
+{% endmacro %}

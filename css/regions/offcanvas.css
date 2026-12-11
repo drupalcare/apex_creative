@@ -1,0 +1,74 @@
+/**
+ * @file
+ * APEX Creative: the "Menu" button and the full Index in the off-canvas panel.
+ *
+ * Source: the approved mockup, mockups/view/creative/v001/home.html (.menu-btn,
+ * .idx__list). Layout and type only; colors are in
+ * css/scheme/apex_creative-scheme.css (CSS-87).
+ * The words on the buttons come from this theme's partials (partials/).
+ */
+
+@layer apex.subtheme {
+  /* "Menu" and "Close": bold words on a 3px underline, 44px high. */
+  .apex-creative-menu-button {
+    min-block-size: calc(var(--apex-px32) + var(--apex-px12));
+    border-width: 0 0 calc(var(--apex-px2) + var(--apex-border-thin));
+    border-style: solid;
+    font-family: var(--apex-font-heading, inherit);
+    font-size: var(--apex-text-lg);
+    font-weight: var(--apex-font-bold);
+    line-height: var(--apex-leading-tight);
+  }
+
+  /* The Index fills the screen, as the mockup's dialog does: the off-canvas
+     width settings stop at 1000px, so the panel's own width variables are set
+     to the full viewport here. */
+  .apex-offcanvas {
+    --apex-offcanvas-width-sm-min: 100vw;
+    --apex-offcanvas-width-sm-max: 100vw;
+    --apex-offcanvas-width-lg-min: 100vw;
+    --apex-offcanvas-width-lg-max: 100vw;
+  }
+
+  /* The Index (templates/navigation/menu--main.html.twig): every section on
+     its own line under a rule, its pages open in a row beside it. */
+  .apex-creative-index,
+  .apex-creative-index__pages {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .apex-creative-index__section {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--apex-px2) var(--apex-px24);
+    padding-block: var(--apex-px10);
+    border-block-start: var(--apex-border-thin) solid;
+  }
+
+  .apex-creative-index__section > .apex-creative-index__link {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--apex-px16) + var(--apex-px2));
+    text-decoration: none;
+    font-family: var(--apex-font-heading, inherit);
+    font-size: var(--apex-text-3xl);
+    font-weight: var(--apex-font-bold);
+    line-height: var(--apex-leading-tight);
+  }
+
+  .apex-creative-index__pages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 calc(var(--apex-px24) - var(--apex-px2));
+  }
+
+  .apex-creative-index__page > .apex-creative-index__link {
+    display: inline-block;
+    padding-block: var(--apex-px8);
+    text-decoration: none;
+  }
+}
