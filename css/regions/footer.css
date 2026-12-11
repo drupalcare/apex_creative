@@ -25,6 +25,7 @@
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
     gap: var(--apex-px24);
+    padding-inline: 0;
   }
 
   .hx-sc-social-links .apex-social__icon {
@@ -46,5 +47,62 @@
   .hx-sc-menu-block-nav-index .apex-menu__link {
     min-block-size: calc(var(--apex-px32) + var(--apex-px12));
     text-decoration-line: underline;
+  }
+
+  /* Footer logo: 48px high, as in the mockup. */
+  .hx-sc-footer-logo .apex-branding__logo-svg > :where(svg) {
+    display: block;
+    inline-size: auto;
+    block-size: var(--apex-px48);
+  }
+
+  /* 16px between the brand text and "Follow us", as in the mockup. */
+  .hx-sc-social-links {
+    margin-block-start: var(--apex-px16);
+  }
+
+  /* Two footer columns, the studios full width under them, from APEX's 992px footer breakpoint, as in the mockup. */
+  @media (min-width: 62rem) {
+    .apex-footer__inner.apex-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .apex-footer__slot--3 {
+      grid-column: 1 / -1;
+    }
+
+    /* The three studios side by side under their heading, as in the mockup. */
+    .hx-sc-footer-block-block-footer-third-one {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--apex-px14) var(--apex-px24);
+    }
+
+    .hx-sc-footer-block-block-footer-third-one > :first-child {
+      grid-column: 1 / -1;
+    }
+  }
+
+  /* Footer brand: the logo and the site name in one row, the name 22px bold, 12px after the logo, 12px above the text below, as in the mockup (name color: the scheme file). */
+  .hx-sc-footer-logo {
+    margin-block-end: var(--apex-px12);
+  }
+
+  .hx-sc-footer-logo .apex-branding__wrapper {
+    display: flex;
+    align-items: center;
+    gap: var(--apex-px12);
+  }
+
+  .hx-sc-footer-logo .site-name {
+    margin: 0;
+    font-family: var(--apex-font-heading, inherit);
+    font-size: var(--apex-text-lg);
+    font-weight: var(--apex-font-bold);
+    line-height: var(--apex-leading-none);
+  }
+
+  .hx-sc-footer-logo .site-name-link {
+    text-decoration: none;
   }
 }
