@@ -26,3 +26,8 @@
 .apex-creative-index__link.is-active {
   color: var(--r-menu-text-hover);
 }
+
+/* Footer brand name (css/regions/footer.css sets its size): the footer's heading color, as in the mockup. */
+.hx-sc-footer-logo .site-name-link {
+  color: var(--r-heading);
+}
