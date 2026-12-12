@@ -32,11 +32,6 @@
   color: var(--r-heading);
 }
 
-/* "Show the grid" overlay (css/components/grid-overlay.css): column lines in the border color. */
-.apex-creative-grid__col {
-  border-color: var(--r-border);
-}
-
 /* Index preview (css/components/index-preview.css sets its type): heading color for the name, text color for the count. */
 .apex-creative-index__preview-title {
   color: var(--r-heading);

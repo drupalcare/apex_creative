@@ -11,7 +11,6 @@ php: 8.3
 
 libraries:
   - apex_creative/global
-  - apex_creative/grid_overlay
   - apex_creative/scheme
 
 # The 28 regions of apex_theme, declared again because Drupal does not

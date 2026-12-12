@@ -135,6 +135,14 @@
             }
           });
 
+          // Escape hides the preview. The event is not stopped, so whatever
+          // closes the Index on Escape still gets it.
+          list.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+              clear();
+            }
+          });
+
           if (typeof media.addEventListener === 'function') {
             media.addEventListener('change', sync);
           }

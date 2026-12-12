@@ -18,18 +18,6 @@ scheme:
   dependencies:
     - apex_creative/global
 
-# "Show the grid" overlay button in the copyright row (feature CR1).
-grid_overlay:
-  css:
-    component:
-      css/components/grid-overlay.css: {}
-  js:
-    js/grid-overlay.js: {}
-  dependencies:
-    - core/drupal
-    - core/once
-    - apex_creative/global
-
 # Index typographic preview on wide screens (feature CR2), attached by menu--main.html.twig.
 index_preview:
   css:
