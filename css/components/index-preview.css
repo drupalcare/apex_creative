@@ -1,0 +1,65 @@
+/**
+ * @file
+ * APEX Creative: the Index typographic preview (feature CR2), layout and type only.
+ *
+ * The box follows the Index list (templates/navigation/menu--main.html.twig).
+ * js/index-preview.js marks it ready on wide screens (62rem, the APEX "l"
+ * breakpoint, apex_theme css/layout/apex-container-queries.css) and writes the
+ * section's name and page count into it. Hidden by default, so without
+ * JavaScript, on narrow screens and in print the Index is as before. The box
+ * keeps its height while empty, so the list never moves. The fade uses
+ * --apex-duration-normal, 0ms under reduced motion (apex_theme
+ * css/base/apex-variables.css); the transition is also removed here for
+ * reduced motion. Colors are not here: the scheme sets them (CSS-87, CSS-98).
+ */
+
+@layer apex.subtheme {
+  .apex-creative-index__preview {
+    display: none;
+  }
+
+  /* The section name: the APEX 4xl size doubled, bold and tight, one or two lines. */
+  .apex-creative-index__preview-title {
+    overflow-wrap: anywhere;
+    letter-spacing: var(--apex-tracking-tight);
+    font-family: var(--apex-font-heading, inherit);
+    font-size: calc(var(--apex-text-4xl) * 2);
+    font-weight: var(--apex-font-bold);
+    line-height: var(--apex-leading-none);
+  }
+
+  /* The page count, as the small line of a wall label. */
+  .apex-creative-index__preview-count {
+    letter-spacing: var(--apex-tracking-wide);
+    font-size: var(--apex-text-lg);
+  }
+
+  @media (min-width: 62rem) {
+    .apex-creative-index__preview--ready {
+      display: flex;
+      flex-direction: column;
+      gap: var(--apex-px8);
+      min-block-size: calc(var(--apex-text-4xl) * 2 + var(--apex-px48));
+      margin-block-start: var(--apex-px24);
+      transition: opacity var(--apex-duration-normal) var(--apex-ease-out);
+      pointer-events: none;
+      opacity: 0;
+    }
+
+    .apex-creative-index__preview--shown {
+      opacity: 1;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .apex-creative-index__preview--ready {
+      transition: none;
+    }
+  }
+
+  @media print {
+    .apex-creative-index__preview {
+      display: none;
+    }
+  }
+}

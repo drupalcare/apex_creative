@@ -8,6 +8,13 @@
  * there are no fold buttons and no script. Icons come from apex_menu_icon's
  * preprocess (item.icon); the icon is decorative and the title names the link.
  *
+ * Index preview (feature CR2, library apex_creative/index_preview): each
+ * section carries its page count in data-index-count, and one empty,
+ * aria-hidden preview box follows the list. On wide screens
+ * js/index-preview.js writes the section's name and page count into it while
+ * the pointer or focus is on that section. Without JavaScript the box stays
+ * empty and hidden, and the Index is as before.
+ *
  * Available variables:
  * - menu_name: The machine name of the menu.
  * - items: A nested list of menu items. Each item contains:
@@ -30,7 +37,11 @@
       <ul class="apex-creative-index__pages">
     {% endif %}
     {% for item in items %}
-      <li{{ item.attributes.addClass(menu_level == 0 ? 'apex-creative-index__section' : 'apex-creative-index__page') }}>
+      {% if menu_level == 0 %}
+        <li{{ item.attributes.addClass('apex-creative-index__section').setAttribute('data-index-count', item.below|length) }}>
+      {% else %}
+        <li{{ item.attributes.addClass('apex-creative-index__page') }}>
+      {% endif %}
         {% set link_text %}
           {%- if item.icon -%}
             {{ include('apex_menu_icon:icon', {
@@ -50,5 +61,9 @@
       </li>
     {% endfor %}
     </ul>
+    {% if menu_level == 0 %}
+      {{ attach_library('apex_creative/index_preview') }}
+      <div class="apex-creative-index__preview" aria-hidden="true"></div>
+    {% endif %}
   {% endif %}
 {% endmacro %}
