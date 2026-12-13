@@ -6,12 +6,18 @@
  * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
  * Verdicts (CSS-10): SUB, Creative's own look; APEX has no setting for the footer
  * heading style or a menu shown as a column. The column widths are the APEX setting
- * layout__footer_3col, written by mockup-to-spec.py. Contact lines drawn with icons
- * are Paragraphs Bundles icons whose size is a field, never CSS (the icon list
- * in Paragraphs Bundles replaces them).
+ * layout__footer_3col, written by mockup-to-spec.py. The footer text blocks are
+ * Paragraphs Bundles sections; their rules are in css/pb/footer.css.
  */
 
 @layer apex.subtheme {
+  /* These regions keep the mockup's 1.0625rem text on a phone (its body size at every width); APEX's fluid base would make it smaller. */
+  :where(.apex-footer, .apex-nav-footer, .apex-copyright) {
+    --apex-text-base: 1.0625rem;
+
+    font-size: 1.0625rem;
+  }
+
   /* Column headings: the APEX lg text size (20px at desktop) bold and slightly tight, 12px above the lines, as in the mockup. */
   :where(.hx-sc-social-links, .hx-sc-menu-block-nav-index, .hx-sc-footer-block-block-footer-third-one) h2 {
     margin: 0 0 var(--apex-px12);
@@ -26,23 +32,28 @@
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
     gap: var(--apex-px24);
-    padding-inline: 0;
+    padding: 0;
   }
 
+  /* Social icons 20px with 8px before the name, as in the mockup. */
   .hx-sc-social-links .apex-social__icon {
-    inline-size: var(--apex-px16);
-    block-size: var(--apex-px16);
+    inline-size: calc(var(--apex-px12) + var(--apex-px8));
+    block-size: calc(var(--apex-px12) + var(--apex-px8));
   }
 
   /* Every footer link is 44px high, centred, as in the mockup. */
   .hx-sc-social-links .apex-social__link {
     display: inline-flex;
     align-items: center;
+    gap: var(--apex-px8);
+    padding: 0;
     min-block-size: calc(var(--apex-px32) + var(--apex-px12));
   }
 
+  /* Names keep the footer text size (17px) and are underlined, as in the mockup. */
   .hx-sc-social-links .apex-social__label {
     text-decoration-line: underline;
+    font-size: inherit;
   }
 
   /* The site index: two columns of 44px lines, labels underlined, as in the mockup. */
@@ -50,6 +61,13 @@
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0 var(--apex-px24);
+  }
+
+  /* Menu icons 20px with 8px before the label, as in the mockup. */
+  .hx-sc-menu-block-nav-index .apex-menu__icon {
+    inline-size: calc(var(--apex-px12) + var(--apex-px8));
+    block-size: calc(var(--apex-px12) + var(--apex-px8));
+    margin-inline-end: var(--apex-px8);
   }
 
   .hx-sc-menu-block-nav-index .apex-menu__link {
@@ -60,39 +78,19 @@
     text-decoration-line: underline;
   }
 
-  /* Footer logo: 48px high, as in the mockup. */
-  .hx-sc-footer-logo .apex-branding__logo-svg > :where(svg) {
-    display: block;
-    inline-size: auto;
-    block-size: var(--apex-px48);
-  }
-
   /* 16px between the brand text and "Follow us", as in the mockup. */
   .hx-sc-social-links {
     margin-block-start: var(--apex-px16);
   }
 
-  /* Footer brand: the logo and the site name in one row, the name 22px bold, 12px after the logo, 12px above the text below, as in the mockup (name color: the scheme file). */
-  .hx-sc-footer-logo {
-    margin-block-end: var(--apex-px12);
+  /* Copyright line: 17px at a line height of 1.55 (26px), all parts the same size, as in the mockup. */
+  .hx-sc-copyright .apex-copyright-block {
+    font-size: 1.0625rem;
+    line-height: 1.55;
   }
 
-  .hx-sc-footer-logo .apex-branding__wrapper {
-    display: flex;
-    align-items: center;
-    gap: var(--apex-px12);
-  }
-
-  .hx-sc-footer-logo .site-name {
-    margin: 0;
-    font-family: var(--apex-font-heading, inherit);
-    font-size: var(--apex-text-lg);
-    font-weight: var(--apex-font-bold);
-    line-height: var(--apex-leading-none);
-  }
-
-  .hx-sc-footer-logo .site-name-link {
-    text-decoration: none;
+  .hx-sc-copyright :where(a, span) {
+    font-size: inherit;
   }
 
   /* Two footer columns, the studios full width under them, from APEX's 992px footer breakpoint, as in the mockup. */
@@ -109,11 +107,31 @@
     .hx-sc-footer-block-block-footer-third-one {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: var(--apex-px14) var(--apex-px24);
+      gap: 0 var(--apex-px24);
     }
 
     .hx-sc-footer-block-block-footer-third-one > :first-child {
       grid-column: 1 / -1;
+    }
+  }
+
+  /* Phone: the copyright line from the left, then the designer credit on one line at the right, 8px under it, as in the mockup (its copyright row wraps; the second part is right-aligned). */
+  @media (max-width: 47.99rem) {
+    .hx-sc-copyright .apex-copyright-block {
+      text-align: start;
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary {
+      gap: var(--apex-px8);
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary-right {
+      display: block;
+      text-align: end;
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary-right > span {
+      display: inline;
     }
   }
 }

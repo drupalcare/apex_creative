@@ -1,3 +1,4 @@
+/* cspell:ignore quartermile marrowgate quillander tavrell */
 /**
  * @file
  * APEX Creative: the home page content sections, layout and type only (sections round 1).
@@ -257,7 +258,7 @@
 
 /* Round 3: the bare prose-simple h2 takes the heading color of the content region (#0094bd), the mockup shows the text color. */
 .hx-pg-home .hx-sc-prose-simple.paragraphs-bundles h2 {
-  color: var(--r-text);
+  color: var(--r-heading);
 }
 
 .hx-sc-prose-simple .field--name-pb-content-link {
@@ -352,4 +353,111 @@
   .hx-sc-band-two-columns .pb-col-left {
     padding-block-end: 24px;
   }
+}
+
+/* ------------------------------------------------------------------ */
+/* Round 5, CSS-88 exception: rules above 0,2,0, each as strong as the module rule it beats plus the one page class. */
+/* ------------------------------------------------------------------ */
+
+/* Marquee slideshow (mockup block 130-ff). Beats paragraphs_bundles_patterns/patterns/slideshow_bundle/marquee/
+   pb-pattern-slideshow-marquee.css:64 (0,7,0); same selector plus the section class (0,8,0). The words start at the left rail. */
+.hx-sc-band-slideshow-marquee.paragraphs-bundles.pb-slideshow.pb-pattern--slideshow-marquee .pb-slideshow__slide .pb-hero:not(.pb-pattern) .pb-hero__text-inner {
+  margin-inline: max(0px, 50vw - 672px - 6vw) 0;
+}
+
+/* Tablet: the words go under the picture (same file, :56 text-wrapper and :64 text-inner, 0,7,0). */
+@media (min-width: 45rem) and (max-width: 61.99rem) {
+  .hx-sc-band-slideshow-marquee.paragraphs-bundles.pb-slideshow.pb-pattern--slideshow-marquee .pb-slideshow__slide .pb-hero:not(.pb-pattern) .pb-u-image-full {
+    position: relative;
+    block-size: var(--pb-pattern-marquee-h);
+  }
+
+  .hx-sc-band-slideshow-marquee.paragraphs-bundles.pb-slideshow.pb-pattern--slideshow-marquee .pb-slideshow__slide .pb-hero:not(.pb-pattern) .pb-hero__text-wrapper {
+    position: relative;
+    height: auto;
+    padding: 0;
+  }
+
+  .hx-sc-band-slideshow-marquee.paragraphs-bundles.pb-slideshow.pb-pattern--slideshow-marquee .pb-slideshow__slide .pb-hero:not(.pb-pattern) .pb-hero__text-inner {
+    max-inline-size: none;
+    inline-size: 100%;
+  }
+}
+
+/* 3D carousel: tablet reaches both rails; phone floor of 1rem (mockup lines 188-196). Module rule not located: needs checking. */
+@media (min-width: 48rem) and (max-width: 61.99rem) {
+  .hx-pg-home .hx-sc-gallery-carousel-three-d-showcase.pb-3d-carousel.pb-sl-carousel-3d--showcase .pb-3d-carousel__inner.pb-u-mw--600 {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .hx-pg-home .hx-sc-gallery-carousel-three-d-showcase.pb-3d-carousel.paragraphs-bundles .pb-hero__text-inner .field--name-pb-content-body p {
+    font-size: 1rem;
+  }
+}
+
+/* Results (vvjt glossary). Beats vvjt/patterns/glossary/vvjt-glossary.css:164 (pane-inner), :171 and :249 (media), :198, :252 and :275
+   (text), all 0,4,0; these are 0,5,0. The client drawings are the theme's own files (images/pb-svg-icons, the mockup's
+   creative-*.svg plus a title). The picture is the background of the empty .vvj-media. */
+@media (min-width: 48rem) {
+  .hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvjt-pane-inner {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvj-media {
+  display: grid;
+  align-content: end;
+  justify-items: start;
+  aspect-ratio: auto;
+  min-height: clamp(260px, 31vw, 440px);
+  padding: 0;
+  background: var(--r-background) center / cover no-repeat;
+}
+
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvj-text {
+  grid-template-columns: 1fr;
+  align-content: center;
+  gap: 12px;
+  padding: clamp(24px, 3vw, 56px);
+}
+
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvj-text > * {
+  grid-area: auto;
+}
+
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvjt-pane:nth-child(1) .vvj-media {
+  background-image: url("../../images/pb-svg-icons/creative-tavrell-432af2.svg");
+}
+
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvjt-pane:nth-child(2) .vvj-media {
+  background-image: url("../../images/pb-svg-icons/creative-kestrel-e49c42.svg");
+}
+
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvjt-pane:nth-child(3) .vvj-media {
+  background-image: url("../../images/pb-svg-icons/creative-marrowgate-8ad18d.svg");
+}
+
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvjt-pane:nth-child(4) .vvj-media {
+  background-image: url("../../images/pb-svg-icons/creative-quillander-356839.svg");
+}
+
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvjt-pane:nth-child(5) .vvj-media {
+  background-image: url("../../images/pb-svg-icons/creative-quartermile-7e5244.svg");
+}
+
+/* Both views run edge to edge of their section (mockup: max-width none, no inline padding).
+   Beats vvja/patterns/faq/vvja-faq.css:9 (0,3,0) and vvjt-glossary.css (0,3,0 pane root); these are 0,4,0. */
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt,
+.hx-pg-home .hx-sc-rows-vvja-faq .vvj-pattern.vvja {
+  max-width: none;
+  padding-inline: 0;
+}
+
+/* Journal: the module sets the kicker at 0.8125rem (vvja-faq.css:138, 0,4,0); the house floor is 1rem. 0,5,0. */
+.hx-pg-home .hx-sc-rows-vvja-faq .vvj-pattern.vvja .vvj-kicker,
+.hx-pg-home .hx-sc-rows-vvja-faq .vvj-pattern.vvja .vvj-kicker a {
+  font-size: 1rem;
 }

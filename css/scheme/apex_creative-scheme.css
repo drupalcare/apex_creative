@@ -44,15 +44,26 @@
 /*
  * Home page content sections (css/pb/sections.css sets their layout). Grounds are built from the scheme's own
  * seed colors (--apex-scheme-*), because the content region's roles carry only the page ground.
- * Mockup .surface #1d2327 is approximated by 7% of the light ink in the dark ink (about #1f2428).
- * Mockup .hue-cyan #015d82, .hue-amber #8a5714 and .hue-coral #a62340 are the logo colors mixed with black
- * (64%, 62% and 68%), the darker shade that carries white text (CSS-77); the mixes are close, not equal.
+ * Round 5: the grounds are the mockup's own hex (home.html :root and .surface, .hue-cyan, .hue-amber, .hue-coral:
+ * surface #1d2327 with border #46535a, cyan #015d82, amber #8a5714, coral #a62340), set as the --r-background role of
+ * the section. The section roles heading #f4f8f9, link #efae58, link hover #12b9e3, button #c42e4b (hover #a62340)
+ * are the mockup's :root roles, set on the home page sections (the content region's own roles are the scheme's).
  */
+.hx-pg-home :where(.paragraphs-bundles[class*="hx-sc-"]) {
+  --r-heading: #f4f8f9;
+  --r-link: #efae58;
+  --r-link-hover: #12b9e3;
+  --r-button-background: #c42e4b;
+  --r-button-text: #fff;
+  --r-button-background-hover: #a62340;
+  --r-button-text-hover: #fff;
+}
+
 .hx-sc-hero-left-panel,
 .hx-sc-features-two-columns-media-row .pb-simple__inner,
 .hx-sc-features-two-columns-media-row-reverse .pb-simple__inner {
-  --r-background: color-mix(in sRGB, var(--apex-scheme-ink-light) 7%, var(--apex-scheme-ink-dark));
-  --r-border: color-mix(in sRGB, var(--apex-scheme-ink-light) 22%, var(--apex-scheme-ink-dark));
+  --r-background: #1d2327;
+  --r-border: #46535a;
 
   color: var(--r-text);
   background-color: var(--r-background);
@@ -83,15 +94,25 @@
 .hx-sc-band-two-columns,
 .hx-it-content-home-services-does-2-i1 .pb-3d-flip-box__front,
 .hx-it-content-home-services-does-2-i1 .pb-3d-flip-box__back {
-  --r-background: color-mix(in sRGB, var(--apex-scheme-primary) 64%, black);
+  --r-background: #015d82;
+  --r-border: #5c9ab2;
 }
 
 .hx-it-content-home-services-does-2-i2 .pb-3d-flip-box__front,
 .hx-it-content-home-services-does-2-i2 .pb-3d-flip-box__back {
-  --r-background: color-mix(in sRGB, var(--apex-scheme-secondary) 62%, black);
+  --r-background: #8a5714;
 }
 
 .hx-it-content-home-services-does-2-i3 .pb-3d-flip-box__front,
 .hx-it-content-home-services-does-2-i3 .pb-3d-flip-box__back {
-  --r-background: color-mix(in sRGB, var(--apex-scheme-accent) 68%, black);
+  --r-background: #a62340;
+}
+
+/* Results (vvjt glossary): the number's ground per tab, coral and amber in turn as in the mockup (.vvj-media hue-*). */
+.hx-sc-rows-vvjt-glossary .vvjt-pane:nth-child(odd) .vvj-media {
+  --r-background: #a62340;
+}
+
+.hx-sc-rows-vvjt-glossary .vvjt-pane:nth-child(even) .vvj-media {
+  --r-background: #8a5714;
 }
