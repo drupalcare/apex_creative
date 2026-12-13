@@ -40,3 +40,58 @@
 .apex-creative-index__preview-count {
   color: var(--r-text);
 }
+
+/*
+ * Home page content sections (css/pb/sections.css sets their layout). Grounds are built from the scheme's own
+ * seed colors (--apex-scheme-*), because the content region's roles carry only the page ground.
+ * Mockup .surface #1d2327 is approximated by 7% of the light ink in the dark ink (about #1f2428).
+ * Mockup .hue-cyan #015d82, .hue-amber #8a5714 and .hue-coral #a62340 are the logo colors mixed with black
+ * (64%, 62% and 68%), the darker shade that carries white text (CSS-77); the mixes are close, not equal.
+ */
+.hx-sc-hero-left-panel,
+.hx-sc-features-two-columns-media-row .pb-simple__inner,
+.hx-sc-features-two-columns-media-row-reverse .pb-simple__inner {
+  --r-background: color-mix(in sRGB, var(--apex-scheme-ink-light) 7%, var(--apex-scheme-ink-dark));
+  --r-border: color-mix(in sRGB, var(--apex-scheme-ink-light) 22%, var(--apex-scheme-ink-dark));
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+.hx-sc-features-two-columns-media-row :where(p):last-child,
+.hx-sc-features-two-columns-media-row-reverse :where(p):last-child {
+  color: var(--r-link);
+}
+
+.hx-sc-band-two-columns,
+.hx-it-content-home-services-does-2-i1 .pb-3d-flip-box__front,
+.hx-it-content-home-services-does-2-i1 .pb-3d-flip-box__back,
+.hx-it-content-home-services-does-2-i2 .pb-3d-flip-box__front,
+.hx-it-content-home-services-does-2-i2 .pb-3d-flip-box__back,
+.hx-it-content-home-services-does-2-i3 .pb-3d-flip-box__front,
+.hx-it-content-home-services-does-2-i3 .pb-3d-flip-box__back {
+  --r-text: white;
+  --r-heading: white;
+  --r-link: white;
+  --r-link-hover: white;
+  --pb-tx: white;
+
+  color: white;
+  background-color: var(--r-background);
+}
+
+.hx-sc-band-two-columns,
+.hx-it-content-home-services-does-2-i1 .pb-3d-flip-box__front,
+.hx-it-content-home-services-does-2-i1 .pb-3d-flip-box__back {
+  --r-background: color-mix(in sRGB, var(--apex-scheme-primary) 64%, black);
+}
+
+.hx-it-content-home-services-does-2-i2 .pb-3d-flip-box__front,
+.hx-it-content-home-services-does-2-i2 .pb-3d-flip-box__back {
+  --r-background: color-mix(in sRGB, var(--apex-scheme-secondary) 62%, black);
+}
+
+.hx-it-content-home-services-does-2-i3 .pb-3d-flip-box__front,
+.hx-it-content-home-services-does-2-i3 .pb-3d-flip-box__back {
+  --r-background: color-mix(in sRGB, var(--apex-scheme-accent) 68%, black);
+}

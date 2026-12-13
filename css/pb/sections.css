@@ -1,0 +1,355 @@
+/**
+ * @file
+ * APEX Creative: the home page content sections, layout and type only (sections round 1).
+ *
+ * Source: mockups/view/creative/v001/home.html, its "OWN CSS" blocks 3, 4, 5, 7, 11, 12, 14, 15 and
+ * the @media blocks (max-width 61.99rem and 47.99rem). Colors are in css/scheme/apex_creative-scheme.css (CSS-87).
+ * Outside any cascade layer because Paragraphs Bundles' own CSS is outside any layer and resets links and
+ * buttons inside `.paragraphs-bundles` with `all: unset` (paragraphs_bundles/css/paragraphs-bundles-base.css:93-99).
+ * CSS-88 exception for css/pb/ (round 2): where a rule must beat a Paragraphs Bundles or APEX pattern rule it is as
+ * strong as that rule and every selector names PB classes. Where the pattern reads a token, the token is set on the
+ * section instead (hero: --apex-text-2xl, --apex-text-3xl, --apex-font-bold, --apex-tracking-tight, from
+ * apex_patterns/css/pb-sl-hero.css:42-61). The hx-sc class sits on the same element as .paragraphs-bundles (the
+ * paragraph root; needs checking in a browser).
+ * The theme's fixed steps --apex-px* (apex_theme/css/base/apex-variables.css) have no value for the mockup's
+ * clamp() lengths, so those are kept; --apex-radius-lg is apex-variables.css:288.
+ * Not here (needs a PB setting, content or a stronger selector): see the round report.
+ */
+
+/* ------------------------------------------------------------------ */
+/* Hero: the statement (mockup block 12): words on top, the street below, edge to edge.  */
+/* ------------------------------------------------------------------ */
+.hx-sc-hero-left-panel {
+  --apex-text-2xl: clamp(2.75rem, 1.2rem + 6.4vw, 7.5rem);
+  --apex-text-3xl: clamp(2.75rem, 1.2rem + 6.4vw, 7.5rem);
+  --apex-font-bold: 800;
+  --apex-tracking-tight: -0.025em;
+  --pb-sl-leading-snug: 0.95;
+}
+
+.hx-sc-hero-left-panel .hero-bundle-inner {
+  display: flex;
+  flex-direction: column-reverse;
+  block-size: auto;
+  min-block-size: 0;
+}
+
+.hx-sc-hero-left-panel .pb-hero__text-wrapper,
+.hx-sc-hero-left-panel .pb-hero__text-inner {
+  position: static;
+  inset: auto;
+  inline-size: 100%;
+  max-inline-size: none;
+  block-size: auto;
+  margin: 0;
+  transform: none;
+}
+
+.hx-sc-hero-left-panel .pb-hero__text-inner {
+  display: grid;
+  gap: 20px 48px;
+  align-items: end;
+  padding-block: clamp(28px, 3.4vw, 48px);
+  padding-inline: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.hx-sc-hero-left-panel .pb-content__title {
+  max-inline-size: 16ch;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.hx-sc-hero-left-panel .field--name-pb-content-body {
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+.hx-sc-hero-left-panel .pb-u-image-full {
+  position: relative;
+  overflow: hidden;
+  block-size: auto;
+  min-block-size: 0;
+  aspect-ratio: 1440 / 520;
+}
+
+.hx-sc-hero-left-panel .pb-u-image-full .pb-svg {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.hx-sc-hero-left-panel .pb-svg > * {
+  inline-size: 100%;
+  block-size: 100%;
+  max-inline-size: none;
+  object-fit: cover;
+}
+
+@media (min-width: 62rem) {
+  .hx-sc-hero-left-panel .pb-hero__text-inner {
+    grid-template-columns: 1fr minmax(0, 19rem);
+  }
+
+  .hx-sc-hero-left-panel .pb-content__title {
+    grid-area: 1 / 1 / 3 / 2;
+  }
+
+  .hx-sc-hero-left-panel .field--name-pb-content-body {
+    grid-area: 1 / 2;
+    align-self: end;
+  }
+
+  .hx-sc-hero-left-panel .pb-hero__action {
+    grid-area: 2 / 2;
+    justify-self: start;
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .hx-sc-hero-left-panel .pb-u-image-full {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* The wall: five rows of a drawing and a caption panel (mockup block 4).  */
+/* ------------------------------------------------------------------ */
+.hx-sc-features-two-columns-media-row,
+.hx-sc-features-two-columns-media-row-reverse {
+  margin-block-start: clamp(14px, 1.8vw, 24px);
+}
+
+.hx-sc-features-two-columns-media-row .pb-two-columns,
+.hx-sc-features-two-columns-media-row-reverse .pb-two-columns {
+  gap: clamp(14px, 1.8vw, 24px);
+  align-items: stretch;
+}
+
+.hx-sc-features-two-columns-media-row .pb-image__wrapper,
+.hx-sc-features-two-columns-media-row-reverse .pb-image__wrapper {
+  block-size: clamp(230px, 33vw, 470px);
+}
+
+.hx-sc-features-two-columns-media-row .pb-svg > *,
+.hx-sc-features-two-columns-media-row-reverse .pb-svg > * {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  border-radius: var(--apex-radius-lg);
+}
+
+/* The caption panel: kind and year, name, text, time, then the result at the foot (the result is the last paragraph). */
+.hx-sc-features-two-columns-media-row .pb-simple__inner,
+.hx-sc-features-two-columns-media-row-reverse .pb-simple__inner {
+  display: flex;
+  flex-direction: column;
+  block-size: 100%;
+  padding: clamp(22px, 2.2vw, 32px);
+  border-radius: var(--apex-radius-lg);
+}
+
+.hx-sc-features-two-columns-media-row .pb-content__full,
+.hx-sc-features-two-columns-media-row-reverse .pb-content__full {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.hx-sc-features-two-columns-media-row .field--name-pb-content-body,
+.hx-sc-features-two-columns-media-row-reverse .field--name-pb-content-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Beats apex_patterns/css/pb-sl-two-col.css:42-46 (0,5,0, text-base on p). */
+.hx-sc-features-two-columns-media-row :where(p),
+.hx-sc-features-two-columns-media-row-reverse :where(p) {
+  margin: 0;
+}
+
+.hx-sc-features-two-columns-media-row.paragraphs-bundles.pb-sl-two-col :is(.pb-simple__inner, .pb-icon__inner):not(.pb-accordion__pane *) p,
+.hx-sc-features-two-columns-media-row-reverse.paragraphs-bundles.pb-sl-two-col :is(.pb-simple__inner, .pb-icon__inner):not(.pb-accordion__pane *) p {
+  font-size: 1.1875rem;
+}
+
+.hx-sc-features-two-columns-media-row :where(h3),
+.hx-sc-features-two-columns-media-row-reverse :where(h3) {
+  margin: 0;
+  font-family: var(--apex-font-heading, inherit);
+}
+
+.hx-sc-features-two-columns-media-row.paragraphs-bundles.pb-sl-two-col :is(.pb-simple__inner, .pb-icon__inner):not(.pb-accordion__pane *) p:first-child,
+.hx-sc-features-two-columns-media-row-reverse.paragraphs-bundles.pb-sl-two-col :is(.pb-simple__inner, .pb-icon__inner):not(.pb-accordion__pane *) p:first-child,
+.hx-sc-features-two-columns-media-row.paragraphs-bundles.pb-sl-two-col :is(.pb-simple__inner, .pb-icon__inner):not(.pb-accordion__pane *) p:nth-last-child(2),
+.hx-sc-features-two-columns-media-row-reverse.paragraphs-bundles.pb-sl-two-col :is(.pb-simple__inner, .pb-icon__inner):not(.pb-accordion__pane *) p:nth-last-child(2) {
+  font-size: 1rem;
+}
+
+.hx-sc-features-two-columns-media-row.paragraphs-bundles.pb-sl-two-col :is(.pb-simple__inner, .pb-icon__inner):not(.pb-accordion__pane *) p:nth-last-child(2),
+.hx-sc-features-two-columns-media-row-reverse.paragraphs-bundles.pb-sl-two-col :is(.pb-simple__inner, .pb-icon__inner):not(.pb-accordion__pane *) p:nth-last-child(2) {
+  padding-block-start: 14px;
+  border-block-start: 1px solid var(--r-border);
+}
+
+.hx-sc-features-two-columns-media-row.paragraphs-bundles.pb-sl-two-col :is(.pb-simple__inner, .pb-icon__inner):not(.pb-accordion__pane *) p:last-child,
+.hx-sc-features-two-columns-media-row-reverse.paragraphs-bundles.pb-sl-two-col :is(.pb-simple__inner, .pb-icon__inner):not(.pb-accordion__pane *) p:last-child {
+  margin-block-start: auto;
+  letter-spacing: -0.04em;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: clamp(1.75rem, 1.2rem + 1.6vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1;
+}
+
+/* Beats pb-sl-two-col.css:201-203 (0,5,1, align-self center): the caption panel is as tall as the drawing. */
+@media (min-width: 62rem) {
+  .hx-sc-features-two-columns-media-row.paragraphs-bundles.pb-sl-two-col.pb-sl-two-col--media-row .pb-two-columns > div:has(.pb-simple__inner),
+  .hx-sc-features-two-columns-media-row-reverse.paragraphs-bundles.pb-sl-two-col.pb-sl-two-col--media-row-reverse .pb-two-columns > div:has(.pb-simple__inner) {
+    align-self: stretch;
+  }
+}
+
+.hx-sc-features-two-columns-media-row .field--name-pb-content-link,
+.hx-sc-features-two-columns-media-row-reverse .field--name-pb-content-link {
+  font-weight: 700;
+}
+
+@media (max-width: 47.99rem) {
+  .hx-sc-features-two-columns-media-row-reverse .pb-col-right {
+    order: -1;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Section heads (mockup blocks 5 and 11): title left, link right; one size for every section heading.  */
+/* ------------------------------------------------------------------ */
+.hx-sc-prose-simple .pb-content__full {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-block-end: 28px;
+}
+
+/* Beats pb-sl-base.css:146-149 (0,3,1) and pb-sl-two-col.css:35-40 (0,5,0).
+   Round 3: prose-simple has no pb-sl class on the page (its h2 stayed at the apex-typography-base.css:166-167 size),
+   so it is matched without .pb-sl; the 3D carousel, the closing modal heading and the studio slideshow slide are added. */
+.hx-pg-home .hx-sc-prose-simple.paragraphs-bundles :is(h2, h2.pb-content__title),
+.hx-sc-gallery-carousel-text-row.paragraphs-bundles.pb-sl :is(h2, h2.pb-content__title),
+.hx-sc-gallery-carousel-three-d-showcase.paragraphs-bundles.pb-sl :is(h2, h2.pb-content__title),
+.hx-sc-band-two-columns.paragraphs-bundles .paragraphs-bundles.pb-sl-modal > h2.pb-content__title,
+.hx-pg-home .pb-slideshow__slide h2.pb-content__title,
+.hx-sc-band-two-columns.paragraphs-bundles.pb-sl-two-col :is(.pb-simple__inner, .pb-icon__inner):not(.pb-accordion__pane *) :is(h2, h2.pb-content__title) {
+  margin: 0;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: clamp(2rem, 1.4rem + 2.6vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.06;
+}
+
+/* Round 3: the bare prose-simple h2 takes the heading color of the content region (#0094bd), the mockup shows the text color. */
+.hx-pg-home .hx-sc-prose-simple.paragraphs-bundles h2 {
+  color: var(--r-text);
+}
+
+.hx-sc-prose-simple .field--name-pb-content-link {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  font-weight: 700;
+}
+
+/* ------------------------------------------------------------------ */
+/* Services: three flip boxes on a logo color each (mockup block 14).  */
+/* ------------------------------------------------------------------ */
+/* Beats pb-sl-base.css:139-144 (0,3,0) and paragraph-bundle-3d-flip-box.css:162-170 (0,3,0, align-items center). */
+.hx-sc-features-grid-flip-boxes .paragraphs-bundles.pb-3d-flip-box .pb-3d-flip-box__front .pb-content__title {
+  font-size: 1.75rem;
+}
+
+.hx-sc-features-grid-flip-boxes .paragraphs-bundles.pb-3d-flip-box .pb-3d-flip-box__back {
+  align-items: stretch;
+  justify-content: flex-start;
+  padding: 22px clamp(14px, 1.6vw, 24px) 14px;
+  text-align: start;
+}
+
+/* ------------------------------------------------------------------ */
+/* Clients: the client's mark across the top of each card (mockup block 15).  */
+/* ------------------------------------------------------------------ */
+.hx-sc-gallery-carousel-text-row .pb-image__wrapper {
+  overflow: hidden;
+  aspect-ratio: 16 / 7;
+  border-radius: var(--apex-radius-md);
+}
+
+.hx-sc-gallery-carousel-text-row .pb-image__inner {
+  margin: 0;
+  padding: 0;
+}
+
+.hx-sc-gallery-carousel-text-row .pb-image__inner > .pb-content__title {
+  margin: 0;
+  padding: 18px 20px 6px;
+}
+
+.hx-sc-gallery-carousel-text-row .pb-image__desc {
+  margin: 0;
+  padding: 0 20px 20px;
+}
+
+@media (min-width: 48rem) and (max-width: 61.99rem) {
+  .hx-sc-gallery-carousel-text-row .pb-image__wrapper {
+    aspect-ratio: 4 / 1;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* The closing ask: words left, drawing right, both as tall as the row (mockup block 7).  */
+/* ------------------------------------------------------------------ */
+.hx-sc-band-two-columns {
+  padding-block-start: 48px;
+}
+
+.hx-sc-band-two-columns .pb-two-columns {
+  gap: 0 clamp(24px, 4vw, 64px);
+  align-items: stretch;
+}
+
+.hx-sc-band-two-columns .pb-col-left {
+  padding-block-end: 56px;
+}
+
+.hx-sc-band-two-columns .pb-col-right .pb-image__wrapper,
+.hx-sc-band-two-columns .pb-col-right .pb-svg {
+  block-size: 100%;
+  min-block-size: 300px;
+}
+
+.hx-sc-band-two-columns .pb-svg > * {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.hx-it-content-home-cta-brief-i2 .pb-content__full {
+  display: grid;
+  gap: 24px;
+  justify-items: start;
+  padding-block: 24px 48px;
+  font-size: 1.25rem;
+}
+
+@media (min-width: 62rem) {
+  .hx-sc-band-two-columns .pb-col-left {
+    padding-block-end: 24px;
+  }
+}
