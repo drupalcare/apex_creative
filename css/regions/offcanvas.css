@@ -10,12 +10,16 @@
 
 @layer apex.subtheme {
   /* "Menu" and "Close": bold words on a 3px underline, 44px high. */
-  .apex-creative-menu-button {
+  .apex-header__utility .apex-creative-menu-button {
+    inline-size: auto;
+    block-size: auto;
+    padding-block: var(--apex-px4);
+    padding-inline: 0;
     min-block-size: calc(var(--apex-px32) + var(--apex-px12));
     border-width: 0 0 calc(var(--apex-px2) + var(--apex-border-thin));
     border-style: solid;
     font-family: var(--apex-font-heading, inherit);
-    font-size: var(--apex-text-lg);
+    font-size: calc(var(--apex-px16) + var(--apex-px2) + var(--apex-border-thin));
     font-weight: var(--apex-font-bold);
     line-height: var(--apex-leading-tight);
   }

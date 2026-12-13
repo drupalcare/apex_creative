@@ -17,8 +17,9 @@
     margin: 0 0 var(--apex-px12);
     letter-spacing: -0.025em;
     font-family: inherit;
-    font-size: var(--apex-text-lg);
+    font-size: var(--apex-px20);
     font-weight: var(--apex-font-bold);
+    line-height: 1.06;
   }
 
   /* Social links: small icons beside their names, side by side from the left, as in the mockup. */
@@ -33,6 +34,13 @@
     block-size: var(--apex-px16);
   }
 
+  /* Every footer link is 44px high, centred, as in the mockup. */
+  .hx-sc-social-links .apex-social__link {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: calc(var(--apex-px32) + var(--apex-px12));
+  }
+
   .hx-sc-social-links .apex-social__label {
     text-decoration-line: underline;
   }
@@ -45,6 +53,9 @@
   }
 
   .hx-sc-menu-block-nav-index .apex-menu__link {
+    display: inline-flex;
+    align-items: center;
+    padding-block: 0;
     min-block-size: calc(var(--apex-px32) + var(--apex-px12));
     text-decoration-line: underline;
   }

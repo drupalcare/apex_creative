@@ -22,9 +22,22 @@
     gap: var(--apex-px12);
   }
 
-  /* The site name: bold, no heading margin in the bar. */
+  /* The site name: bold, no heading margin in the bar, line height 1 as in the mockup. */
   .hx-sc-site-logo .site-name {
     margin: 0;
     font-weight: var(--apex-font-bold);
+    line-height: var(--apex-leading-none);
+  }
+
+  /* The bar is 76px high (48px logo + 2 x 12px + 4px), as in the mockup. */
+  .apex-header__inner {
+    min-block-size: calc(var(--apex-px48) + var(--apex-px24) + var(--apex-px4));
+  }
+
+  /* Side gutter of every region: the mockup's .in wrapper, clamp(16px, 3.4vw, 48px).
+     APEX's own value stays 16px; this sets the variable its regions read
+     (apex_theme/css/base/apex-tokens.css:191), inside the page only. */
+  .apex-page {
+    --apex-region-padding-inline: clamp(var(--apex-px16), 3.4vw, var(--apex-px48));
   }
 }
