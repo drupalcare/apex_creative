@@ -13,6 +13,12 @@
   background-color: transparent;
 }
 
+/* In the Index, "Close" and the "Index" title take the menu text color, as in the mockup (.idx). */
+.apex-offcanvas .apex-svg-toggle.apex-creative-menu-button,
+.apex-offcanvas .hx-sc-main-menu > .block__title {
+  color: var(--r-menu-text);
+}
+
 /* The Index: menu-colored links, a line between sections. */
 .apex-creative-index__section {
   border-color: var(--r-border);

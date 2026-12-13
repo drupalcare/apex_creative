@@ -20,7 +20,36 @@
   line-height: 1.55;
 }
 
-/* The site name line: 22px bold, 48px high, no underline, as in the mockup brand link (the logo beside it is not in the package). */
+/* The logo, 44x48, at the start of the name line and 12px before the name, as in the mockup brand link (.brand img, gap
+ * 12px). It lies over the line, out of the flow, so the block keeps the mockup's spacing. */
+.apex-footer .hx-sc-footer-block-block-footer-first-one {
+  position: relative;
+}
+
+.apex-footer .hx-sc-footer-block-block-footer-first-one > .hx-sc-band-image {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  margin: 0;
+}
+
+.apex-footer .hx-sc-footer-block-block-footer-first-one > .hx-sc-band-image .pb-image__inner {
+  margin: 0;
+  padding: 0;
+}
+
+.apex-footer .hx-sc-footer-block-block-footer-first-one > .hx-sc-band-image :is(.pb-svg--art, svg) {
+  display: block;
+  inline-size: 44px;
+  block-size: 48px;
+  padding: 0;
+}
+
+.apex-footer .hx-sc-footer-block-block-footer-first-one > .hx-sc-band-image + .hx-sc-prose-simple p:first-child {
+  padding-inline-start: 56px;
+}
+
+/* The site name line: 22px bold, 48px high, no underline, as in the mockup brand link. */
 .apex-footer .hx-sc-footer-block-block-footer-first-one .hx-sc-prose-simple p:first-child a {
   display: inline-flex;
   align-items: center;
@@ -76,6 +105,7 @@
 
 /* The icon line starts at the left edge and fills the column (the section aligns it to the middle by default). */
 .apex-footer :is(.hx-sc-footer-block-block-footer-first-one, .hx-sc-footer-block-block-footer-third-one) .pb-icon .pb-icon__inner {
+  align-items: flex-start;
   justify-content: flex-start;
 }
 

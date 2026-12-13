@@ -9,8 +9,8 @@
  */
 
 @layer apex.subtheme {
-  /* "Menu" and "Close": bold words on a 3px underline, 44px high. */
-  .apex-header__utility .apex-creative-menu-button {
+  /* "Menu" and "Close": bold words on a 3px underline, 44px high, in the header and at the top of the Index alike. */
+  :is(.apex-header__utility, .apex-offcanvas) .apex-creative-menu-button {
     inline-size: auto;
     block-size: auto;
     padding-block: var(--apex-px4);
@@ -32,6 +32,35 @@
     --apex-offcanvas-width-sm-max: 100vw;
     --apex-offcanvas-width-lg-min: 100vw;
     --apex-offcanvas-width-lg-max: 100vw;
+  }
+
+  /* The Index's top row is 76px: "Close" at the end, 16px from the top, the
+     "Index" title at the start of the same row in 17px bold, as in the mockup
+     (.idx__top min-height 76px). The sections start under it. */
+  .apex-offcanvas .apex-offcanvas__inner {
+    padding-block-start: var(--apex-px16);
+  }
+
+  .apex-offcanvas .hx-sc-main-menu {
+    position: relative;
+  }
+
+  .apex-offcanvas .apex-menu__off-canvas-trigger--close {
+    margin-block-end: var(--apex-px16);
+  }
+
+  .apex-offcanvas .hx-sc-main-menu > .block__title {
+    position: absolute;
+    inset-block-start: calc(-1 * (var(--apex-px16) + var(--apex-px32) + var(--apex-px12)));
+    inset-inline-start: 0;
+    display: flex;
+    align-items: center;
+    min-block-size: calc(var(--apex-px32) + var(--apex-px12));
+    margin: 0;
+    font-family: var(--apex-font-heading, inherit);
+    font-size: 1.0625rem;
+    font-weight: var(--apex-font-bold);
+    line-height: var(--apex-leading-tight);
   }
 
   /* The Index (templates/navigation/menu--main.html.twig): every section on
@@ -59,9 +88,16 @@
     gap: calc(var(--apex-px16) + var(--apex-px2));
     text-decoration: none;
     font-family: var(--apex-font-heading, inherit);
-    font-size: var(--apex-text-3xl);
+    font-size: clamp(1.5rem, 1.2rem + 1.4vw, 2.25rem);
     font-weight: var(--apex-font-bold);
-    line-height: var(--apex-leading-tight);
+    line-height: 1.1;
+  }
+
+  /* Section icons 20px, 18px before the name, as in the mockup (.idx__list > li > a, [data-icon]::before). */
+  .apex-creative-index__section > .apex-creative-index__link :is(.apex-menu__icon, .apex-menu__icon svg) {
+    inline-size: 1.25rem;
+    block-size: 1.25rem;
+    margin: 0;
   }
 
   .apex-creative-index__pages {
@@ -74,5 +110,6 @@
     display: inline-block;
     padding-block: var(--apex-px8);
     text-decoration: none;
+    font-size: 1.0625rem;
   }
 }
