@@ -34,7 +34,7 @@
 }
 
 /* Footer brand name (css/regions/footer.css sets its size): the footer's heading color, as in the mockup. */
-.hx-sc-footer-logo .site-name-link {
+.hx-sc-site-logo-footer .site-name-link {
   color: var(--r-heading);
 }
 
