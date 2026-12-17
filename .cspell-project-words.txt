@@ -4,18 +4,28 @@
 # Belongs here: APEX machine names and Drupal module names. American English
 # is the house style, so a British spelling is a word to correct, not one to
 # allow.
+coverline
+flipbox
+hatchout
+lede
 loginoverlay
 mainnavigation
 mglaman
 offcanvas
+ostrevane
+pellowick
 robotstxt
 searchoverlay
 selectify
 socialicons
+tavrell
+thistlecap
 useraccountmenu
 utilikit
+verrier
 viewsreference
 vvja
+vvjb
 vvjc
 vvjf
 vvjh

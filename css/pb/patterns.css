@@ -1,0 +1,310 @@
+/* cspell:ignore vvja vvjb vvjf vvjh vvjl vvjp vvjr vvjs vvjt */
+/**
+ * @file
+ * APEX Creative: how the approved mockups set the Paragraphs Bundles and VVJ patterns.
+ *
+ * Ported from the mockup pages' own style rules on 2026-12-15 (round 21): the mockup wrapper classes are left out, the
+ * mockup variables are written as values, fonts stay the site's font settings. Each rule was kept only when it brought
+ * the built pages nearer to their mockups at 1440 and 390 pixels. Colors are in css/scheme. Loaded before
+ * sections.css, which holds the site's own sections and wins where both speak.
+ */
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-band-slideshow-marquee {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-band-tabs-folder {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-band-two-columns {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-broadsheet {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-left-panel {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-masthead {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-mist {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-intro {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-rows-vvjb-switchboard {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-contents {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-index {
+    --apex-region-padding-inline: 0px;
+  }
+}
+
+@media (max-width: 61.99rem) {
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-band-slideshow-marquee {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-broadsheet {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-left-panel {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-masthead {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-mist {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-intro {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-rows-vvjb-switchboard {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-rows-vvjf-figures {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-rows-vvjt-glossary {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-contents {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-index {
+    --apex-region-padding-inline: 0px;
+  }
+}
+
+.apex-page .apex-main .pb-svg--art,
+.apex-page .apex-main .pb-svg--art > :is(svg, img) {
+  width: 100%;
+  height: 100%;
+}
+
+@media (max-width: 61.99rem) {
+  .apex-page .apex-main .paragraphs-bundles:is(.hx-sc-hero-left-panel, .hx-sc-hero-left-panel *) .pb-hero__text-wrapper,
+  .apex-page .apex-main .paragraphs-bundles:is(.hx-sc-hero-left-panel, .hx-sc-hero-left-panel *) .pb-hero__text-inner {
+    position: static;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    transform: none;
+  }
+}
+
+.apex-page .apex-main :is(.pb-layout-col__content, .pb-ui-inner, .pb-content__full, .pb-image__wrapper):is(.hx-sc-features-two-columns-media-row, .hx-sc-features-two-columns-media-row *, .hx-sc-features-two-columns-media-row-reverse, .hx-sc-features-two-columns-media-row-reverse *) {
+  height: 100%;
+}
+
+@media (min-width: 48rem) {
+  .apex-page .apex-main .pb-image:is(.hx-sc-features-two-columns-media-row, .hx-sc-features-two-columns-media-row *, .hx-sc-features-two-columns-media-row-reverse, .hx-sc-features-two-columns-media-row-reverse *) {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+  }
+}
+
+@media (min-width: 45rem) and (max-width: 61.99rem) {
+  .apex-page .apex-main .paragraphs-bundles.pb-slideshow.pb-pattern--slideshow-marquee .pb-slideshow__slide .pb-hero:not(.pb-pattern) .pb-u-image-full {
+    position: relative;
+    block-size: var(--pb-pattern-marquee-h);
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.pb-slideshow.pb-pattern--slideshow-marquee .pb-slideshow__slide .pb-hero:not(.pb-pattern) .pb-hero__text-wrapper {
+    position: relative;
+    height: auto;
+    padding: 0;
+  }
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .pb-sl-carousel--text.pb-sl-carousel--text .pb-carousel__slide {
+    min-width: calc((100% - 48px) / 3);
+    max-width: calc((100% - 48px) / 3);
+  }
+}
+
+.apex-page .apex-main .paragraphs-bundles.pb-sl-modal--planes:is(.hx-sc-band-two-columns, .hx-sc-band-two-columns *) {
+  margin: 0;
+  padding: 48px 0 0;
+}
+
+body:is(.hx-pg-about-this-design, .hx-pg-page-job, .hx-pg-page-location, .hx-pg-page-person) .apex-main .pb-sl-widget--spec .apex-wg-definition-list__title {
+  margin-bottom: 20px;
+}
+
+body.hx-pg-article-tokens .apex-main .pb-sl-two-col--sticky-aside .pb-image p {
+  max-width: none;
+  padding: 10px 0;
+}
+
+body:is(.hx-pg-about-studio, .hx-pg-landing-capabilities, .hx-pg-landing-careers, .hx-pg-landing-journal, .hx-pg-project-tavrell) .apex-main .paragraphs-bundles.pb-sl.pb-sl-tabs--index,
+body:is(.hx-pg-about-studio, .hx-pg-landing-capabilities, .hx-pg-landing-careers, .hx-pg-landing-journal, .hx-pg-project-tavrell) .apex-main .paragraphs-bundles.pb-sl-two-col--broadsheet,
+body:is(.hx-pg-about-studio, .hx-pg-landing-capabilities, .hx-pg-landing-careers, .hx-pg-landing-journal, .hx-pg-project-tavrell) .apex-main .paragraphs-bundles.pb-sl.pb-sl-tabs--contents {
+  padding-block: 0;
+  padding-inline: 0;
+  margin: 0;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-landing-careers, .hx-pg-landing-journal, .hx-pg-listing-case-studies, .hx-pg-listing-work, .hx-pg-page-sitemap, .hx-pg-project-tavrell) .apex-main .paragraphs-bundles:is(.hx-sc-features-two-columns-media-row, .hx-sc-features-two-columns-media-row *, .hx-sc-features-two-columns-media-row-reverse, .hx-sc-features-two-columns-media-row-reverse *, .hx-sc-tabs-index, .hx-sc-tabs-index *) .pb-two-columns {
+  gap: clamp(20px, 4vw, 64px);
+  align-items: stretch;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-listing-case-studies, .hx-pg-listing-work, .hx-pg-page-sitemap, .hx-pg-project-tavrell) .apex-main .pb-grid.paragraphs-bundles.paragraphs-bundles:is(.hx-sc-band-grid, .hx-sc-band-grid *, .hx-sc-band-tabs-folder, .hx-sc-band-tabs-folder *, .hx-sc-features-grid-media-cards, .hx-sc-features-grid-media-cards *) {
+  margin-block: 0;
+  padding-block: 0;
+}
+
+body.hx-pg-contact-start-a-project .apex-main .pb-image:is(.hx-sc-band-two-columns, .hx-sc-band-two-columns *) :is(.pb-ui-inner, .pb-image__wrapper) {
+  position: static;
+  max-width: none;
+}
+
+@media (max-width: 61.99rem) {
+  body.hx-pg-contact-start-a-project .apex-main .paragraphs-bundles:is(.hx-sc-band-two-columns, .hx-sc-band-two-columns *) .pb-two-columns {
+    display: block;
+  }
+}
+
+body.hx-pg-contact-start-a-project .apex-main .pb-image:is(.hx-sc-band-two-columns, .hx-sc-band-two-columns *) {
+  position: relative;
+  overflow: hidden;
+  flex: 1;
+  min-height: 260px;
+  border-radius: var(--apex-radius-lg);
+}
+
+body.hx-pg-contact-start-a-project .apex-main .pb-image:is(.hx-sc-band-two-columns, .hx-sc-band-two-columns *) .pb-svg--art {
+  position: absolute;
+  inset: 0;
+}
+
+@media (min-width: 48rem) {
+  body:is(.hx-pg-error-page, .hx-pg-listing-case-studies, .hx-pg-listing-work, .hx-pg-page-sitemap) .apex-main .pb-sl-three-col--triptych.paragraphs-bundles.paragraphs-bundles .pb-image__wrapper {
+    aspect-ratio: 3/4;
+  }
+}
+
+@media (max-width: 61.99rem) {
+  body:is(.hx-pg-error-page, .hx-pg-listing-case-studies, .hx-pg-listing-work, .hx-pg-page-sitemap) .apex-main .vvj-pattern--vvjb-switchboard.vvjb:is(.hx-sc-rows-vvjb-switchboard, .hx-sc-rows-vvjb-switchboard *) .vvjb-item.vvjb-item .vvj-summary {
+    display: block;
+    flex: 1 0 100%;
+  }
+}
+
+body:is(.hx-pg-error-page, .hx-pg-listing-case-studies, .hx-pg-listing-work, .hx-pg-page-sitemap) .apex-main .pb-3d-flip-box__front:is(.hx-sc-tabs-index, .hx-sc-tabs-index *) .pb-image__inner {
+  display: flex;
+  flex-direction: column;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-listing-case-studies, .hx-pg-listing-work, .hx-pg-page-sitemap) .apex-main .pb-3d-flip-box__front:is(.hx-sc-tabs-index, .hx-sc-tabs-index *) .pb-image__wrapper {
+  flex: 1;
+  min-height: 0;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-page-sitemap) .apex-main :is(.paragraphs-bundles, .paragraph, .pb-ui-inner, .pb-content__full):is(.hx-sc-intro-simple-intro, .hx-sc-intro-simple-intro *, .hx-sc-links-link-contents, .hx-sc-links-link-contents *, .hx-sc-links-link-quick-links, .hx-sc-links-link-quick-links *) {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-page-sitemap) .apex-main .pb-sl-text:is(.hx-sc-intro-simple-intro, .hx-sc-intro-simple-intro *)::before {
+  content: none;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-page-sitemap) .apex-main .pb-link-section:is(.hx-sc-links-link-contents, .hx-sc-links-link-contents *, .hx-sc-links-link-quick-links, .hx-sc-links-link-quick-links *) a {
+  font-size: 1.125rem;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-page-sitemap) .apex-main .pb-sl-links--quick:is(.hx-sc-links-link-quick-links, .hx-sc-links-link-quick-links *) .pb-link-section {
+  display: flex;
+  flex-direction: column;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-page-sitemap) .apex-main .pb-sl-links--quick:is(.hx-sc-links-link-quick-links, .hx-sc-links-link-quick-links *) .field--name-pb-content-link-section-title {
+  order: 1;
+  padding-block-end: 0.75rem;
+  letter-spacing: normal;
+  text-transform: none;
+  font-size: 1.0625rem;
+}
+
+body:is(.hx-pg-home, .hx-pg-listing-services, .hx-pg-service-brand) .apex-main .pb-3d-flip-box__back .pb-simple__inner > .pb-content__full {
+  display: flex;
+  flex-direction: column;
+}
+
+body.hx-pg-home .apex-main .pb-image:is(.hx-sc-features-grid-flip-boxes, .hx-sc-features-grid-flip-boxes *) {
+  position: relative;
+  overflow: hidden;
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--apex-radius-md);
+}
+
+body.hx-pg-home .apex-main .pb-image:is(.hx-sc-features-grid-flip-boxes, .hx-sc-features-grid-flip-boxes *) .pb-svg--art.pb-svg--art {
+  position: absolute;
+  inset: 0;
+}
+
+@media (min-width: 62rem) {
+  body:is(.hx-pg-listing-articles, .hx-pg-listing-locations, .hx-pg-listing-people, .hx-pg-listing-services, .hx-pg-page-job, .hx-pg-page-press) .apex-main .pb-content__full:is(.hx-sc-intro-simple-lede, .hx-sc-intro-simple-lede *) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: end;
+    gap: 64px;
+  }
+
+  body:is(.hx-pg-page-job, .hx-pg-page-press) .apex-main .pb-sl-two-col--sticky-aside.paragraphs-bundles .pb-two-columns {
+    gap: clamp(24px, 4vw, 64px);
+  }
+}
+
+body.hx-pg-page-job .apex-main .pb-sl-two-col--sticky-aside .pb-col-left .pb-svg--art {
+  display: block;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: var(--apex-radius-lg);
+}
+
+body.hx-pg-page-person .apex-main .paragraphs-bundles:is(.hx-sc-features-two-columns-picture-text, .hx-sc-features-two-columns-picture-text *) .pb-two-columns {
+  gap: clamp(24px, 5vw, 88px);
+  align-items: center;
+}
+
+body.hx-pg-page-press .apex-main .pb-sl-two-col--sticky-aside .pb-col-left .pb-svg--art {
+  display: block;
+  aspect-ratio: 4/3;
+  overflow: hidden;
+  border-radius: var(--apex-radius-lg);
+}
