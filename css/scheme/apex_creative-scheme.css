@@ -611,3 +611,9 @@ body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .a
 }
 
 /* End of log in. */
+
+/* Round 38, pages by their mockups */
+.apex-page .apex-main .hx-pg-listing-work .hx-sc-prose-simple.hx-sc-prose-simple p a[href] {
+  color: #d5e0e4;
+  text-decoration-line: none;
+}
