@@ -3322,3 +3322,136 @@ body .apex-page .apex-main .hx-pg-page-location .paragraphs-bundles.paragraphs-b
     padding: 0 19.5px 18px;
   }
 }
+
+/* Round 41 */
+@media (max-width: 47.9375rem) {
+  /* Home hero: the grid gap already gives 20px, so the margins add nothing. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner h1 {
+    margin-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner .pb-hero__action {
+    margin-block-start: 0;
+  }
+
+  /* Home slideshow: no band padding under the controls. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-slideshow-marquee.hx-sc-band-slideshow-marquee.hx-sc-band-slideshow-marquee {
+    padding-block-end: 0;
+  }
+
+  /* Home closing band: one column, text block and button spaced as in the mockup. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns {
+    gap: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-two-columns.hx-sc-band-two-columns .pb-col-left {
+    padding-block-end: 56px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-modal__button {
+    margin-block-end: 55px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-two-columns.hx-sc-band-two-columns .pb-simple__inner > .pb-content__full {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-two-columns.hx-sc-band-two-columns .pb-simple__inner p {
+    margin-block: 0;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  /* Home work rows: the big figure is 48px with its caption under it, and the columns sit 14px apart. */
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.paragraphs-bundles:is(.hx-sc-features-two-columns-media-row, .hx-sc-features-two-columns-media-row-reverse):is(.hx-sc-features-two-columns-media-row, .hx-sc-features-two-columns-media-row-reverse) .pb-two-columns {
+    gap: 14px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.paragraphs-bundles:is(.hx-sc-features-two-columns-media-row, .hx-sc-features-two-columns-media-row-reverse):is(.hx-sc-features-two-columns-media-row, .hx-sc-features-two-columns-media-row-reverse) .pb-simple__inner .field--name-pb-content-body > p:last-child:has(> strong:first-child) {
+    font-size: 18px;
+    line-height: 1.3;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.paragraphs-bundles:is(.hx-sc-features-two-columns-media-row, .hx-sc-features-two-columns-media-row-reverse):is(.hx-sc-features-two-columns-media-row, .hx-sc-features-two-columns-media-row-reverse) .pb-simple__inner .field--name-pb-content-body > p:last-child > strong:first-child {
+    margin-block-end: 8px;
+    font-size: 48px;
+    line-height: 1;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  /* Home "What we do": heading and link share one line, as in the mockup. */
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-features-grid-flip-boxes) {
+    padding-block: 39px 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-features-grid-flip-boxes) .pb-content__full {
+    flex-wrap: nowrap;
+    align-items: baseline;
+    gap: 8px;
+    margin-block-end: 28px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-features-grid-flip-boxes) .pb-content__title {
+    margin-block-end: 11px;
+    font-size: 1.625rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-features-grid-flip-boxes) .field--name-pb-content-body p {
+    margin-block: 0;
+    white-space: nowrap;
+  }
+}
+
+/* Round 41b, phone */
+@media (max-width: 47.9375rem) {
+  /* Home "What changed": heading and link share one line, as in the mockup. */
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjt-glossary) {
+    padding-block: 39px 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjt-glossary) .pb-content__full {
+    flex-wrap: nowrap;
+    align-items: baseline;
+    gap: 8px;
+    margin-block-end: 28px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjt-glossary) .field--name-pb-content-body h2 {
+    margin-block: 0 11px;
+    font-size: 1.75rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjt-glossary) .field--name-pb-content-link {
+    margin-block: 0;
+    white-space: nowrap;
+  }
+
+  /* Home "What we do": a larger heading, closer to the mockup. */
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-features-grid-flip-boxes) .pb-content__title {
+    font-size: 1.875rem;
+  }
+
+  /* Home vvjt tabs: a smaller label so the five tabs wrap as in the mockup. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-rows-vvjt-glossary.hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt.vvj-pattern--vvjt-glossary .tab-buttons .vvjt-button {
+    font-size: 15px;
+  }
+
+  /* Home clients carousel: band padding as in the mockup. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row {
+    padding-block: 39px;
+  }
+
+  /* Home clients carousel: heading gap and card text spacing as in the mockup. */
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.pb-sl-carousel--text.pb-sl-carousel--text.pb-sl-carousel--text .pb-carousel__viewport {
+    margin-block-start: 12px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.pb-sl-carousel--text.pb-sl-carousel--text.pb-sl-carousel--text .pb-image__inner .pb-content__title {
+    margin-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.pb-sl-carousel--text.pb-sl-carousel--text.pb-sl-carousel--text .pb-image__desc p {
+    margin-block: 0;
+  }
+}
