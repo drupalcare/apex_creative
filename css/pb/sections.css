@@ -3455,3 +3455,144 @@ body .apex-page .apex-main .hx-pg-page-location .paragraphs-bundles.paragraphs-b
     margin-block: 0;
   }
 }
+
+/* Round 44, pages by their mockups */
+@media (max-width: 47.9375rem) {
+  /* Contact opening: the picture keeps its 16:9 shape; the words sit a little lower under the button. */
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns:first-child .pb-col-left {
+    padding-block-end: 56px;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns:first-child .pb-col-left .pb-sl-modal + .paragraphs-bundles {
+    margin-block-start: 12px;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns:first-child .pb-col-right .pb-image__wrapper,
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns:first-child .pb-col-right .pb-svg {
+    block-size: auto;
+    min-block-size: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns:first-child .pb-col-right .pb-svg {
+    position: relative;
+    inline-size: 100%;
+    aspect-ratio: 16 / 9;
+  }
+
+  /* Contact form: the frame starts closer to the opening, with even room inside. */
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-form-webform) {
+    padding-block-start: 79px;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-form-webform) > .pb-simple__inner {
+    padding-block-start: 26px;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-form-webform) > .pb-simple__inner > .pb-content__full,
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-form-webform.hx-sc-form-webform.hx-sc-form-webform > .pb-ui-inner > .pb-content__full {
+    padding-inline: 26px;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-form-webform.hx-sc-form-webform.hx-sc-form-webform > .pb-ui-inner {
+    padding-block-end: 26px;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-form-webform.hx-sc-form-webform.hx-sc-form-webform .webform-submission-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-form-webform.hx-sc-form-webform.hx-sc-form-webform .webform-submission-form label {
+    margin-block-end: 8px;
+    font-weight: 600;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-form-webform.hx-sc-form-webform.hx-sc-form-webform .webform-submission-form > * {
+    margin-block-end: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-form-webform.hx-sc-form-webform.hx-sc-form-webform .webform-submission-form input:not([type="submit"], [type="hidden"]) {
+    min-block-size: 48px;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-form-webform.hx-sc-form-webform.hx-sc-form-webform .form-item-change textarea {
+    min-block-size: 127px;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-form-webform.hx-sc-form-webform.hx-sc-form-webform .form-item-agree textarea {
+    block-size: 100px;
+    min-block-size: 100px;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-form-webform.hx-sc-form-webform.hx-sc-form-webform .description {
+    margin-block-start: 8px;
+    font-size: 1.0625rem;
+  }
+}
+
+/* Round 44b, contact page on a phone */
+@media (max-width: 47.9375rem) {
+  /* The heading sits close over the first field, as in the mockup. */
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-form-webform) > .pb-simple__inner > .pb-content__full {
+    margin-block-end: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-form-webform) > .pb-simple__inner > .pb-content__full .pb-content__title {
+    margin-block-end: 12px;
+  }
+
+  /* The demo note sits 20px under the button and has no extra margins. */
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-form-webform.hx-sc-form-webform.hx-sc-form-webform .webform-submission-form .webform-type-webform-markup p {
+    margin-block: 0;
+  }
+
+  /* The button row is as tall as the button. */
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-form-webform.hx-sc-form-webform.hx-sc-form-webform .webform-submission-form .form-actions {
+    display: flex;
+    gap: 0;
+  }
+
+  /* The steps band starts closer to the form card. */
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-form-webform.hx-sc-form-webform + .hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns {
+    padding-block-start: 42px;
+  }
+}
+
+/* Round 44c, contact page on a phone */
+@media (max-width: 47.9375rem) {
+  /* The steps title sits tight over the list; it may wrap in the heading font. */
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) .apex-wg-steps__title {
+    margin-block-end: 0;
+  }
+
+  /* The steps panel pads as in the mockup. */
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) .pb-col-left .paragraphs-bundles {
+    padding-block: 26px;
+  }
+
+  /* The drawing sits 71px under the list. */
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) .pb-col-left {
+    padding-block-end: 45px;
+  }
+
+  /* The drawing is 267px tall, as in the mockup. */
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) .pb-col-right .pb-image__wrapper,
+  .apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) .pb-col-right .pb-svg {
+    block-size: 267px;
+    min-block-size: 0;
+  }
+}
+
+/* Round 45, home page on a phone */
+@media (max-width: 47.9375rem) {
+  /* The cards sit 28px under the heading row, which already has its own gap. */
+  .apex-page .apex-main .hx-pg-home .hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.paragraphs-bundles {
+    padding-block-start: 0;
+  }
+
+  /* The journal list ends 56px above the next band, as in the mockup. */
+  .apex-page .apex-main .hx-pg-home .hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq.paragraphs-bundles {
+    padding-block-end: 56px;
+  }
+}

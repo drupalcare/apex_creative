@@ -617,3 +617,8 @@ body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .a
   color: #d5e0e4;
   text-decoration-line: none;
 }
+
+/* Round 44, pages by their mockups */
+.apex-page .apex-main .hx-pg-contact-start-a-project .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-form-webform.hx-sc-form-webform.hx-sc-form-webform .description {
+  opacity: 1;
+}
