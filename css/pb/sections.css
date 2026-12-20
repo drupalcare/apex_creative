@@ -3432,9 +3432,15 @@ body .apex-page .apex-main .hx-pg-page-location .paragraphs-bundles.paragraphs-b
     font-size: 1.875rem;
   }
 
-  /* Home vvjt tabs: a smaller label so the five tabs wrap as in the mockup. */
+  /* Home vvjt tabs: the mockup's 19px label at natural width, tab block inset 16px. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-rows-vvjt-glossary.hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt.vvj-pattern--vvjt-glossary .tab-nav {
+    padding-inline: 16px;
+  }
+
   body .apex-page .apex-main .hx-pg-home .hx-sc-rows-vvjt-glossary.hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt.vvj-pattern--vvjt-glossary .tab-buttons .vvjt-button {
-    font-size: 15px;
+    inline-size: auto;
+    max-inline-size: none;
+    font-size: 19px;
   }
 
   /* Home clients carousel: band padding as in the mockup. */
