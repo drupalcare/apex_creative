@@ -3596,3 +3596,25 @@ body .apex-page .apex-main .hx-pg-page-location .paragraphs-bundles.paragraphs-b
     padding-block-end: 56px;
   }
 }
+
+/* Round 47, contact studio card on a phone */
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-contact-start-a-project .pb-image .pb-image__desc {
+    padding-block: 8px 24px;
+    padding-inline: 24px;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-start-a-project .pb-image .pb-image__desc p {
+    margin-block: 0;
+    font-size: 18px;
+    line-height: 1.55;
+  }
+}
+
+/* Round 48, contact page on a phone */
+@media (max-width: 47.9375rem) {
+  /* The "Three studios" heading sits as far below "What happens next" as in the mockup. */
+  body.hx-pg-contact-start-a-project .apex-page .apex-main .node__content.node__content > .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(5) {
+    padding-block-start: 62px;
+  }
+}
