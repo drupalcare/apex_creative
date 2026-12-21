@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e54f0496-d598-5950-a744-08fced39a789
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    0808f6d1-f584-5971-a2b4-51cdb26a8e03: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'vehicles and depots, one brand'
+  created:
+    -
+      value: 1796083200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-vehicles-and-depots-one-brand
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '362, Rail, 2023'
+  fw_row_list:
+    -
+      entity: 0808f6d1-f584-5971-a2b4-51cdb26a8e03
+  fw_row_tab:
+    -
+      value: 'Quillander Rail'
+  fw_row_text:
+    -
+      value: '<p>A price range quoted on the first call, and kept to the end.</p>'
+      format: fw_basic

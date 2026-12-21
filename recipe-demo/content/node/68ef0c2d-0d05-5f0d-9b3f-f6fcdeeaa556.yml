@@ -1,0 +1,420 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 68ef0c2d-0d05-5f0d-9b3f-f6fcdeeaa556
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    2538776b-b64c-5140-bfb7-3921d945db7c: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: News
+  created:
+    -
+      value: 1797222863
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-apex-announcements
+  path:
+    -
+      alias: /apex-announcements
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"News from the three APEX Creative studios: a new studio in Lisbon, a shared kit for Kestrel Athletic and a separate page for motion."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1cccd2ec-fb3e-57e3-9a00-485096d7264b
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>What has happened in our three studios lately, newest first. For the facts and a contact if you are writing about us, see Recognition and Press.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: News
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ddcd3b67-bef7-592c-b277-af314d4e78c3
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: aa4fb744-cc50-57a2-b946-05e0728e5fd6
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/apex-announcements/motion-has-its-own-page">Motion has its own page</a></h3><p>October 6, 2026</p><p><strong>Studio news</strong></p><p>Film, title work and rules for how a brand moves now sit beside brand and digital in our list of services.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-apex-announcements-entries-with-date-title-and-summary-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0c5063c8-28e8-518a-a7cb-eb8d2a5d965a
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/apex-announcements/kestrel-athletic-regional-toolkit">Kestrel Athletic regional toolkit</a></h3><p>July 14, 2026</p><p><strong>Studio news</strong></p><p>Kestrel''s regional teams now make their own posters and screens from one shared kit.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-apex-announcements-entries-with-date-title-and-summary-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: dde7a2fe-152d-500e-8ddc-7fcd073d5597
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/apex-announcements/lisbon-studio-opens">The Lisbon studio opens</a></h3><p>March 2, 2026</p><p><strong>Studio news</strong></p><p>Our third studio is open on Rua da Boavista, with the motion team in the back room.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-apex-announcements-entries-with-date-title-and-summary-i3
+          pb_content_title:
+            -
+              value: News
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1fd53e97-da6c-5281-bd12-23a15329608f
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0de8a67f-c18a-501e-9c18-c62b9f9ba080
+                  bundle: modal_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_modal_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d26a7235-b512-5c67-ad8b-6740e7ef9bee
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<dl><dt>What has to change</dt><dd>The one thing you want people to do, buy or believe that they do not today.</dd><dt>Who has to agree</dt><dd>Everyone who can say no, so we can meet them in the first week.</dd><dt>When it matters</dt><dd>The date that cannot move, and what happens if it does.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-apex-announcements-have-a-project-the-four-points-of-a-brief-i1-i1
+                  pb_content_modal_button:
+                    -
+                      value: 'What to put in a brief'
+                  pb_content_modal_title:
+                    -
+                      value: 'Three things a good brief says'
+                  pb_content_title:
+                    -
+                      value: 'Have a project?'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_animated_modal:
+                    -
+                      value: pb__animate_zoom
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-apex-announcements-have-a-project-the-four-points-of-a-brief-i1 pb-sl-modal pb-sl-modal--planes'
+                  pb_display_margin:
+                    -
+                      value: pb__margin
+                  pb_display_padding:
+                    -
+                      value: pb__padding_large
+                  pb_display_text:
+                    -
+                      value: '#ffffff'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a3a67350-7eb7-5006-94c4-d2a540caf2a7
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Tell us what you are trying to change and who has to believe it. We read new briefs on Monday and Thursday mornings and answer every one within a week.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Send a brief'
+                      options: {  }
+                      target_uuid: 2538776b-b64c-5140-bfb7-3921d945db7c
+                      uri: 'internal:/contact-start-a-project'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-apex-announcements-have-a-project-the-four-points-of-a-brief-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5c62561b-e8be-5050-bfe3-545ad80bffbd
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-brief-bfe9f9'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-apex-announcements-have-a-project-the-four-points-of-a-brief-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__768
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

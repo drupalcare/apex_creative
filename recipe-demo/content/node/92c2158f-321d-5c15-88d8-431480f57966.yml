@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 92c2158f-321d-5c15-88d8-431480f57966
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a849413a-40a3-54cc-b554-7532ead4bb4c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Thistlecap Bio'
+  created:
+    -
+      value: 1796047200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-thistlecap-bio
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: a849413a-40a3-54cc-b554-7532ead4bb4c
+  fw_row_text:
+    -
+      value: '<p><strong>6 of 6 decision-makers aligned.</strong> Six people with veto power, and one sentence all six would sign.</p><p>Health. Eight weeks, 2024.</p><p><a href="/case-study/thistlecap-bio">See the Thistlecap Bio work</a></p>'
+      format: fw_basic

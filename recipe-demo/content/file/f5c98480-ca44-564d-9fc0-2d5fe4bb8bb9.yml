@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: f5c98480-ca44-564d-9fc0-2d5fe4bb8bb9
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: creative-ostrevane-art.png
+  uri:
+    -
+      value: 'public://hatchout/creative-ostrevane-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 12182
+  status:
+    -
+      value: true

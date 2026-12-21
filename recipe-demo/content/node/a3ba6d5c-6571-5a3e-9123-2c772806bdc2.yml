@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a3ba6d5c-6571-5a3e-9123-2c772806bdc2
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    3e9d2838-f324-54db-a88f-5d99f01c9f8c: node
+    f24c054a-0452-5e2a-855d-112bab3cda17: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Verrier Health'
+  created:
+    -
+      value: 1796029200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-verrier-health-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'Health, 2025'
+  fw_row_link:
+    -
+      title: 'See the Verrier Health work'
+      options: {  }
+      target_uuid: 3e9d2838-f324-54db-a88f-5d99f01c9f8c
+      uri: 'internal:/case-study/verrier-health'
+  fw_row_list:
+    -
+      entity: f24c054a-0452-5e2a-855d-112bab3cda17
+  fw_row_text:
+    -
+      value: '<p>We took two floors of signs back down at our own cost, and put up better ones.</p>'
+      format: fw_basic

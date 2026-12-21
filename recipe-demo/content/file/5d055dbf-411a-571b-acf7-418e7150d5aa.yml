@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 5d055dbf-411a-571b-acf7-418e7150d5aa
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: creative-tavrell-cover-art.png
+  uri:
+    -
+      value: 'public://hatchout/creative-tavrell-cover-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 21165
+  status:
+    -
+      value: true

@@ -1,0 +1,2708 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e1a46036-9443-5b88-a086-a1b5fb3860b1
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    2538776b-b64c-5140-bfb7-3921d945db7c: node
+    35ffc579-a32e-5773-9075-c430dcf6b7d2: node
+    3e9d2838-f324-54db-a88f-5d99f01c9f8c: node
+    01df39ce-93c5-5ab6-b186-acd013ebd32e: node
+    398cda7e-6569-5797-adb2-31299eb2d565: node
+    3d125c8b-1b0d-5562-893d-29d330dce267: node
+    86befdab-e940-56b9-a944-b9025634d0dd: node
+    8c55303e-cc63-53b9-8e02-a4768a29f7b2: node
+    755a26dd-c7db-519f-9258-1a67751e3510: node
+    44077da7-6f24-5061-8761-72a5614fbe58: node
+    5f467991-a4fa-5688-8a27-34ec508148de: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'APEX Creative'
+  created:
+    -
+      value: 1797222863
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-home
+  path:
+    -
+      alias: /home
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"APEX Creative builds brands that behave: brand, digital and motion design from studios in Portland, Chicago and Lisbon, with ninety-one launches since 2013."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 295d4004-f4c0-5f2e-a429-c7b4af1b43da
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Thirteen years, ninety-one launches, one obsession: making the thing work as well as it looks.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Start a project'
+              options: {  }
+              target_uuid: 2538776b-b64c-5140-bfb7-3921d945db7c
+              uri: 'internal:/contact-start-a-project'
+          pb_content_svg_hero:
+            -
+              value: 'apex_creative:creative-hero-e77246'
+          pb_content_title:
+            -
+              value: 'We build brands that behave.'
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--left-panel hx-sc-hero-left-panel'
+          pb_display_hero:
+            -
+              value: pb__ds_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 57b31846-52b9-5ac7-9df6-03ba82dee6b1
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ecb6bd42-c6cf-54f2-a62e-73a03aa2edfa
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-tavrell-432af2'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-rows-tavrell-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a32914a5-43ac-508a-a1c1-61460110346c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Retail, 2025</p><h3>Tavrell</h3><p>A rebrand that had to survive 4,000 stores, from the sign over the door to the label on the shelf.</p><p>Fourteen months, through 2025</p><p><strong>38%</strong> higher conversion</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the Tavrell work'
+                      options: {  }
+                      target_uuid: 35ffc579-a32e-5773-9075-c430dcf6b7d2
+                      uri: 'internal:/case-study'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-rows-tavrell-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row hx-sc-features-two-columns-media-row'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__768
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bc2b6f8f-a418-5a6a-b4e1-5e05459cdba7
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b6db2039-eebb-52a8-9b65-584242ed23d0
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Health, 2025</p><h3>Verrier Health</h3><p>One identity for eleven hospitals, the wayfinding that goes with it, and the portal patients actually use.</p><p>Fourteen months, 2024 to 2025</p><p><strong>34%</strong> more portal appointments completed</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the Verrier Health work'
+                      options: {  }
+                      target_uuid: 3e9d2838-f324-54db-a88f-5d99f01c9f8c
+                      uri: 'internal:/case-study/verrier-health'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-rows-verrier-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1cdcaf45-3d11-5b08-a363-ce9e867247d8
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-verrier-f712ba'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-rows-verrier-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row pb-sl-two-col--media-row-reverse hx-sc-features-two-columns-media-row-reverse'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__768
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3dd94381-6203-5ba0-b90c-f94bd30f3200
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1808541e-1d4d-5fc9-81ee-cb10c4e68b24
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-pellowick-c76213'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-rows-pellowick-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: dbec6a47-66a2-5ef6-9fa6-88fa689a5219
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Food and Drink, 2024</p><h3>Pellowick Foods</h3><p>Packaging across six categories, built so a new product does not need a designer to launch.</p><p>Nine months, 2024</p><p><strong>11</strong> weeks to print, now 3</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the Pellowick Foods work'
+                      options: {  }
+                      target_uuid: 01df39ce-93c5-5ab6-b186-acd013ebd32e
+                      uri: 'internal:/case-study/pellowick-foods'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-rows-pellowick-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row hx-sc-features-two-columns-media-row'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__768
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 07c780ed-dc3b-5e3d-bdb3-f80742928af9
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9b1cc498-d1cb-5469-a66a-69ecdc4665ec
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Culture, 2024</p><h3>Ostrevane Hall</h3><p>A typeface, an identity built from it, and a cultural institution that stopped looking like a conference.</p><p>Seven months, 2024</p><p><strong>22%</strong> more season-ticket renewals</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the Ostrevane Hall work'
+                      options: {  }
+                      target_uuid: 398cda7e-6569-5797-adb2-31299eb2d565
+                      uri: 'internal:/case-study/ostrevane-hall'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-rows-ostrevane-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c35288d7-36b2-5c29-91a0-5defce9d55c1
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-ostrevane-3da63e'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-rows-ostrevane-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row pb-sl-two-col--media-row-reverse hx-sc-features-two-columns-media-row-reverse'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__768
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9ff1553b-f0d8-5d22-a6db-1183153015e8
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 94fe37e1-576e-5ae7-ae9f-7b9a3fa15f95
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-thistlecap-6e9bc4'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-rows-thistlecap-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 344ee699-363d-5592-833a-4bae8145197e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Health, 2024</p><h3>Thistlecap Bio</h3><p>Six people with veto power, no shared language, and one sentence all six would sign.</p><p>Eight weeks, 2024</p><p><strong>6 of 6</strong> decision-makers aligned</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the Thistlecap Bio work'
+                      options: {  }
+                      target_uuid: 3d125c8b-1b0d-5562-893d-29d330dce267
+                      uri: 'internal:/case-study/thistlecap-bio'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-rows-thistlecap-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row hx-sc-features-two-columns-media-row'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__768
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e18a6209-e868-575e-990d-6c4bbc21d1b8
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/work">All ninety-one launches</a></p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 60279db3-3483-5291-95fa-6b65624f0995
+          bundle: slideshow_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_slideshow_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5544689d-1346-5a75-b0f8-57a46d3385e9
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d0564ccb-9729-5542-895a-e05baf486f6a
+                          bundle: hero_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Thirty-eight people in Portland, Chicago and Lisbon, working side by side since 2013.</p>'
+                              format: fw_basic
+                          pb_content_image_link:
+                            -
+                              title: null
+                              options: {  }
+                              target_uuid: 86befdab-e940-56b9-a944-b9025634d0dd
+                              uri: 'internal:/studio'
+                          pb_content_image_link_title:
+                            -
+                              value: 'Meet the studio'
+                          pb_content_kicker:
+                            -
+                              value: 'The studio'
+                          pb_content_svg_hero:
+                            -
+                              value: 'apex_creative:creative-studio-dd7d5b'
+                          pb_content_title:
+                            -
+                              value: 'Brand and product in the same room'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h2
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-band-studio-i1-i1
+                          pb_display_hero:
+                            -
+                              value: pb__ds_middle
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b555a88b-a28a-5d6f-b0c3-9d9b45e13b05
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 75e086cf-3443-5b78-8fb1-e1681b1739ce
+                          bundle: hero_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Brand and product designers share one floor here, a short walk from the river.</p>'
+                              format: fw_basic
+                          pb_content_image_link:
+                            -
+                              title: null
+                              options: {  }
+                              target_uuid: 8c55303e-cc63-53b9-8e02-a4768a29f7b2
+                              uri: 'internal:/studios/chicago'
+                          pb_content_image_link_title:
+                            -
+                              value: 'See the Chicago studio'
+                          pb_content_kicker:
+                            -
+                              value: Chicago
+                          pb_content_svg_hero:
+                            -
+                              value: 'apex_creative:creative-chicago-7b6be6'
+                          pb_content_title:
+                            -
+                              value: 'Third floor, Fulton Market'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-band-studio-i2-i1
+                          pb_display_hero:
+                            -
+                              value: pb__ds_middle
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9cf4d14e-3ec6-5152-b6d2-a2d89d17dee2
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e3350057-70b3-5175-9cc0-72a8fac2ca5c
+                          bundle: hero_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>There are open roles in Portland, Chicago and Lisbon.</p>'
+                              format: fw_basic
+                          pb_content_image_link:
+                            -
+                              title: null
+                              options: {  }
+                              target_uuid: 755a26dd-c7db-519f-9258-1a67751e3510
+                              uri: 'internal:/careers'
+                          pb_content_image_link_title:
+                            -
+                              value: 'See open roles'
+                          pb_content_kicker:
+                            -
+                              value: Lisbon
+                          pb_content_svg_hero:
+                            -
+                              value: 'apex_creative:creative-lisbon-30d29c'
+                          pb_content_title:
+                            -
+                              value: 'We are hiring in all three cities'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-band-studio-i3-i1
+                          pb_display_hero:
+                            -
+                              value: pb__ds_middle
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_bottom_navigation:
+            -
+              value: nav
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--slideshow-marquee hx-sc-band-slideshow-marquee'
+          pb_display_slide_animated_slides:
+            -
+              value: pb__animate_opacity
+          pb_display_slide_play_label:
+            -
+              value: true
+          pb_display_slide_play_stop:
+            -
+              value: 7000
+          pb_display_slide_prev_next:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 83d9bd4a-31a3-5d30-b2cb-5060372946a1
+          bundle: 3d_carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_3dcar_lheight:
+            -
+              value: '550'
+          pb_content_3dcar_sheight:
+            -
+              value: '400'
+          pb_content_3d_car_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d22eee36-d7f3-558b-aeb3-8e6283554ee0
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Founder and Executive Creative Director</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_creative:creative-lead-mara-1e3097'
+                  pb_content_title:
+                    -
+                      value: 'Mara Delacroix'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-team-leads-i1
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 112ccd7e-61e0-5899-8df9-471c19adc289
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Partner and Strategy Director</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_creative:creative-lead-theo-5fa261'
+                  pb_content_title:
+                    -
+                      value: 'Theo Ansah'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-team-leads-i2
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 78beaff5-45cd-53e7-9e78-4435a7ada347
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Design Director, Brand</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_creative:creative-lead-sadie-a399fd'
+                  pb_content_title:
+                    -
+                      value: 'Sadie Bloom'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-team-leads-i3
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8ebdfa12-2c23-58c1-bac5-98cbceb44fdd
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Design Director, Digital Product</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_creative:creative-lead-priya-545288'
+                  pb_content_title:
+                    -
+                      value: 'Priya Raman'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-team-leads-i4
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b6969535-dd41-58c4-b65b-5465c18e8919
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Motion Director</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_creative:creative-lead-callum-3204cd'
+                  pb_content_title:
+                    -
+                      value: 'Callum Reyes'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-team-leads-i5
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c73cfba4-6540-5519-967f-b3646e21aa66
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Managing Director</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_creative:creative-lead-june-e5ef83'
+                  pb_content_title:
+                    -
+                      value: 'June Park'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-team-leads-i6
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+          pb_content_body:
+            -
+              value: '<p>Big enough to rebrand a 4,000-store retailer, small enough that a founder is on your project rather than only on your pitch.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: Leadership
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_3d_caro_breakpoints:
+            -
+              value: pb__992
+          pb_display_3d_car_style:
+            -
+              value: coverflow
+          pb_display_3d_play_stop:
+            -
+              value: 6000
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-carousel-3d pb-sl-carousel-3d--showcase hx-sc-gallery-carousel-three-d-showcase'
+          pb_display_width:
+            -
+              value: pb__pmw_100
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 37b8f21f-b827-5d42-9df1-cabcf57cd1f1
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/how-we-work-faq">How a project runs</a></p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'What we do'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 82b30632-fd7a-5663-97b6-9beeb61fc645
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fb67109a-e869-51bf-a395-63db44e5acb1
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: fca5594e-5922-5166-9b9e-631aa3d981f7
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><strong>Brand</strong></p><ul><li>Positioning and naming</li><li>Identity systems</li><li>Guidelines someone will follow</li></ul>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-services-does-2-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d9c78d26-5653-567d-9db5-32f2cf880b77
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_creative:creative-verrier-722ede'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-services-does-2-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9471391b-c544-5071-bb78-6e91ffbce94b
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><a href="/capabilities">What brand work involves</a></p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-services-does-2-i1-i4
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2836afb8-1092-53d1-b8c7-71fea1eb4698
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_creative:creative-brand-a94969'
+                          pb_content_title:
+                            -
+                              value: Brand
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-services-does-2-i1-i1
+                  pb_display_3d_height:
+                    -
+                      value: 400
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-services-does-2-i1
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6c4271a9-70e9-528b-aac5-242068de52ac
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d4a2c994-359b-58d1-981f-44aecbadfae7
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><strong>Digital</strong></p><ul><li>Product design</li><li>Design systems</li><li>Sites handed over as code</li></ul>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-services-does-2-i2-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e13014a9-f5f1-5243-b005-0adf1bfdaa96
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_creative:creative-marrowgate-f93b84'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-services-does-2-i2-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 581d8839-5f3c-5324-90af-fc78cfb80f93
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><a href="/capabilities">What digital work involves</a></p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-services-does-2-i2-i4
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b5a124a2-2f19-5597-8bdd-e0707bffb9d1
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_creative:creative-digital-ccdc4f'
+                          pb_content_title:
+                            -
+                              value: Digital
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-services-does-2-i2-i1
+                  pb_display_3d_height:
+                    -
+                      value: 400
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-services-does-2-i2
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f38fc40b-3887-54af-99cf-a77758728dfe
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b415f4bb-e8da-5d96-8900-4f3932eba09c
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><strong>Motion</strong></p><ul><li>Film</li><li>Title work</li><li>Rules for how a brand moves</li></ul>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-services-does-2-i3-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 005491c1-ffdf-59de-8b45-79782f7f0544
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_creative:creative-ostrevane-b2182d'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-services-does-2-i3-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b05894e7-79d7-500a-a021-a7531d712ede
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><a href="/capabilities">What motion work involves</a></p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-services-does-2-i3-i4
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7cd6f73e-bb94-5438-a73e-71d2eff30f83
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_creative:creative-motion-0d895f'
+                          pb_content_title:
+                            -
+                              value: Motion
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-services-does-2-i3-i1
+                  pb_display_3d_height:
+                    -
+                      value: 400
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-services-does-2-i3
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--flip hx-sc-features-grid-flip-boxes'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: cd8cec18-a1ea-587a-bbe8-45157c6f84ec
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 86e5ff6b-dfbd-5cc3-8aa7-4c9672fb64f7
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A retailer with 4,000 stores and, since 2025, one sign over every door.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-mark-tavrell'
+                  pb_content_title:
+                    -
+                      value: Tavrell
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-logos-clients-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 170baf83-3c93-5827-8fc2-2dcbe8d015f3
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Eleven hospitals under one name, with wayfinding that patients can follow.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-mark-verrier'
+                  pb_content_title:
+                    -
+                      value: 'Verrier Health'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-logos-clients-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a8123762-44e4-5fb8-9554-ac8c25651f1b
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Six food categories whose own team now launches new packs.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-mark-pellowick'
+                  pb_content_title:
+                    -
+                      value: 'Pellowick Foods'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-logos-clients-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 846d300c-bb16-5205-9c05-06b3eb61e4b9
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A cultural institution with a typeface nobody else has.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-mark-ostrevane'
+                  pb_content_title:
+                    -
+                      value: 'Ostrevane Hall'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-logos-clients-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d0470ca3-7fa0-52d9-8e2a-0a0e05ac29c9
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A young biotech that can now say what it does in one sentence.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-mark-thistlecap'
+                  pb_content_title:
+                    -
+                      value: 'Thistlecap Bio'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-logos-clients-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 32cbeffb-bf89-5c1e-8d48-85dd6583eab0
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A regulated business with a design system that outlived its launch.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-mark-marrowgate'
+                  pb_content_title:
+                    -
+                      value: 'Marrowgate Bank'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-logos-clients-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 66617594-7bb9-5987-8985-e21b8769e77f
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A rail operator whose brand has to work on the side of a train.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-mark-quillander'
+                  pb_content_title:
+                    -
+                      value: 'Quillander Rail'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-logos-clients-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8afe8029-3077-54ae-9dfe-9e3fb67aa606
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A challenger brand with a campaign built to be made two hundred times.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-mark-kestrel'
+                  pb_content_title:
+                    -
+                      value: 'Kestrel Athletic'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-logos-clients-i8
+          pb_content_title:
+            -
+              value: 'Who we work with'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 3
+          pb_display_carousel_arrows_over:
+            -
+              value: false
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__992
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-carousel pb-sl-carousel--text hx-sc-gallery-carousel-text-row'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: arrows
+          pb_display_slide_gap:
+            -
+              value: 24
+          pb_display_small_screen:
+            -
+              value: 1
+          pb_display_vertical_carousel:
+            -
+              value: horizontal
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d4b5dd2f-7e59-5cdd-8265-e07c9a999e8c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>What changed</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All case studies'
+              options: {  }
+              target_uuid: 44077da7-6f24-5061-8761-72a5614fbe58
+              uri: 'internal:/apex-case-studies'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a4eed2b9-5437-5a37-b360-61b4e83cd4a4
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_tabs_results
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjt-glossary
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d8ca8eb6-a7b1-586b-ba23-457e3492df58
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>From the journal</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Everything in the journal'
+              options: {  }
+              target_uuid: 5f467991-a4fa-5688-8a27-34ec508148de
+              uri: 'internal:/journal'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 04b58aa5-e548-5ff7-9d37-17c15d211cf9
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_links_journal
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvja-faq
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 14231226-bb1c-5f61-8653-26dcdcc73ed6
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 62e25ffc-3e8d-527a-9027-8035c5d34287
+                  bundle: modal_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_modal_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f1faf71c-536d-58cc-99a7-c6731e416819
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<ul><li><strong>What has to change</strong> The one thing you want people to do, buy or believe that they do not today.</li><li><strong>Who has to agree</strong> Everyone who can say no, so we can meet them in the first week.</li><li><strong>When it matters</strong> The date that cannot move, and what happens if it does.</li></ul>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-cta-brief-i1-i1
+                  pb_content_modal_button:
+                    -
+                      value: 'What to put in a brief'
+                  pb_content_modal_footer:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: cd5279f5-eb0c-5b5c-8360-e192918f671a
+                          bundle: link_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-cta-brief-i1-i2
+                          pb_link_section_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 92242578-6c99-5bf4-a20e-204beafee1ee
+                                  bundle: link_section_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_link_section_url:
+                                    -
+                                      title: 'Send a brief'
+                                      options: {  }
+                                      target_uuid: 2538776b-b64c-5140-bfb7-3921d945db7c
+                                      uri: 'internal:/contact-start-a-project'
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-home-cta-brief-i1-i2-i101
+                  pb_content_modal_title:
+                    -
+                      value: 'Three things a good brief says'
+                  pb_content_title:
+                    -
+                      value: 'Have a project?'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_animated_modal:
+                    -
+                      value: pb__animate_zoom
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-home-cta-brief-i1 pb-sl-modal pb-sl-modal--planes'
+                  pb_display_margin:
+                    -
+                      value: pb__margin
+                  pb_display_padding:
+                    -
+                      value: pb__padding_large
+                  pb_display_text:
+                    -
+                      value: '#ffffff'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c12e030e-de39-5a31-9949-8dbef564cf00
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Tell us what you are trying to change and who has to believe it. We read new briefs on Monday and Thursday mornings and answer every one within a week.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Send a brief'
+                      options: {  }
+                      target_uuid: 2538776b-b64c-5140-bfb7-3921d945db7c
+                      uri: 'internal:/contact-start-a-project'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-cta-brief-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1eb74d56-9a12-58b9-a7a2-38a946147788
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-brief-bfe9f9'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-cta-brief-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__768
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

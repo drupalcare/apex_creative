@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6f1e499b-dc92-56f7-aea8-fb12293be53c
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a849413a-40a3-54cc-b554-7532ead4bb4c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Kestrel Athletic'
+  created:
+    -
+      value: 1796050800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-kestrel-athletic
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: a849413a-40a3-54cc-b554-7532ead4bb4c
+  fw_row_text:
+    -
+      value: '<p><strong>17 points more awareness.</strong> One campaign idea, built to be made two hundred times without wearing through.</p><p>Retail. Five months, 2024.</p><p><a href="/case-study/kestrel-athletic">See the Kestrel Athletic work</a></p>'
+      format: fw_basic

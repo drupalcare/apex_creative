@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9c2b9284-231a-5541-b08b-f649d9107cfd
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    59c824a4-2148-53b1-91b8-94070e1a31e6: node
+    c85cd141-edc0-5c8b-8131-42a4a247a070: taxonomy_term
+    36611812-7b24-5ed3-9d33-09c7d2976e8f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Motion has its own page'
+  created:
+    -
+      value: 1795993200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-motion-has-its-own-page
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Motion has its own page'
+      options: {  }
+      target_uuid: 59c824a4-2148-53b1-91b8-94070e1a31e6
+      uri: 'internal:/apex-announcements/motion-has-its-own-page'
+  fw_row_kicker:
+    -
+      value: 'October 6, 2026'
+  fw_row_list:
+    -
+      entity: c85cd141-edc0-5c8b-8131-42a4a247a070
+    -
+      entity: 36611812-7b24-5ed3-9d33-09c7d2976e8f
+  fw_row_text:
+    -
+      value: '<p>Film, title work and rules for how a brand moves now sit beside brand and digital in our list of services.</p>'
+      format: fw_basic

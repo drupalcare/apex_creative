@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ef6a34b3-f0a5-541a-bd2c-ea8ae037a4b4
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    0808f6d1-f584-5971-a2b4-51cdb26a8e03: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'months for 4,000 stores'
+  created:
+    -
+      value: 1796094000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-months-for-4-000-stores
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '14, Retail, 2025'
+  fw_row_list:
+    -
+      entity: 0808f6d1-f584-5971-a2b4-51cdb26a8e03
+  fw_row_tab:
+    -
+      value: Tavrell
+  fw_row_text:
+    -
+      value: '<p>The rebrand paid for itself before the last store changed its sign.</p>'
+      format: fw_basic

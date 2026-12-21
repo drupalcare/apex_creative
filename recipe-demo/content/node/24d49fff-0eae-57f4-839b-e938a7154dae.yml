@@ -1,0 +1,1039 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 24d49fff-0eae-57f4-839b-e938a7154dae
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    b170dda8-56be-5f27-a65b-c6715e35214d: node
+    2538776b-b64c-5140-bfb7-3921d945db7c: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Capabilities
+  created:
+    -
+      value: 1797222863
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-capabilities
+  path:
+    -
+      alias: /capabilities
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Brand, digital and motion design from one studio: what each discipline makes, how a project runs and the numbers behind the work."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8d5e168d-0581-5028-9691-ae7d9b2499cb
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Brand, digital and motion design, in one studio. The people who draw your logo sit beside the people who put it on a screen and the people who make it move, so nothing gets lost on the way from one to the next.</p>'
+              format: fw_basic
+          pb_content_image_link:
+            -
+              title: null
+              options: {  }
+              target_uuid: b170dda8-56be-5f27-a65b-c6715e35214d
+              uri: 'internal:/how-we-work-faq'
+          pb_content_image_link_title:
+            -
+              value: 'See how a project runs'
+          pb_content_kicker:
+            -
+              value: 'Brand, digital and motion'
+          pb_content_svg_hero:
+            -
+              value: 'apex_creative:creative-disciplines-e38329'
+          pb_content_title:
+            -
+              value: Capabilities
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-masthead hx-sc-hero-masthead'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 589eda0a-a482-5cf0-9862-5eba9d888933
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5aac6505-ed77-56a4-92f0-76e6c014bf92
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b570bf8d-5efd-5c6b-a260-1ace2d87c47b
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 1cc91c21-4a28-5ade-85ac-0af4a0e964fd
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Brand work decides what you are called, what you stand for and how anyone can tell it is you with the logo covered up. We start with the sentence, because a company that cannot say what it does in one line will not be saved by a typeface. Then we draw the system that says it without words.</p><ul><li><strong>Positioning and naming:</strong> the sentence, the name and the reasons behind both</li><li><strong>Identity systems:</strong> the mark, type, color and pictures, and how they work as a set</li><li><strong>Guidelines someone will follow:</strong> short enough to read, with the files attached</li></ul><p><a href="/apex-services/brand">What brand work involves</a></p>'
+                                      format: fw_basic
+                                  pb_content_title:
+                                    -
+                                      value: 'A brand people can repeat'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-capabilities-tabs-disciplines-i1-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 35905f79-5e4a-5f01-9733-5ea5f5bf1daf
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-brand-a94969'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-capabilities-tabs-disciplines-i1-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-capabilities-tabs-disciplines-i1-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__768
+                          pb_display_two_columns:
+                            -
+                              value: l8_l4
+                  pb_content_tab_name:
+                    -
+                      value: Brand
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 66d63e82-6e12-5f07-b32a-20169956f55c
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c697a001-521b-5f31-92a7-97616b30bd38
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: eb0341b7-c067-5d5a-8ece-75e696791f76
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Digital work is the part your customers use: the site, the app, the account page, the form. We design it in the browser, test it with people who have never seen it, and hand it over as working code with a design system your own developers helped write.</p><ul><li><strong>Product design:</strong> the screens people use every day, tested before they are built</li><li><strong>Design systems:</strong> one set of parts that your team keeps adding to</li><li><strong>Sites handed over as code:</strong> working pages, not pictures of pages</li></ul><p><a href="/apex-services/digital">What digital work involves</a></p>'
+                                      format: fw_basic
+                                  pb_content_title:
+                                    -
+                                      value: 'A product your team can run'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-capabilities-tabs-disciplines-i2-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 95e85958-b665-5b83-b419-abb080888705
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-digital-ccdc4f'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-capabilities-tabs-disciplines-i2-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-capabilities-tabs-disciplines-i2-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__768
+                          pb_display_two_columns:
+                            -
+                              value: l8_l4
+                  pb_content_tab_name:
+                    -
+                      value: Digital
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 486ef818-c352-50e7-8e65-f5e766db7489
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 02a01860-29d3-5a83-a722-6c6fc67b5d5a
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: f90635d1-5493-5590-b96d-b206cf55b4b9
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Motion work shows people what just happened and what comes next. It covers films and titles, and also the half second after a button is pressed, which your customers see far more often. We write the rules once so that every screen moves in the same way.</p><ul><li><strong>Film:</strong> from a ten-second loop to a launch film</li><li><strong>Title work:</strong> names and captions that belong to the picture</li><li><strong>Rules for how a brand moves:</strong> speed, weight and direction, written down once</li></ul><p><a href="/apex-services/motion">What motion work involves</a></p>'
+                                      format: fw_basic
+                                  pb_content_title:
+                                    -
+                                      value: 'Movement that explains'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-capabilities-tabs-disciplines-i3-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 275537b3-992f-5ad7-bc7a-dbe738c7410d
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-motion-0d895f'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-capabilities-tabs-disciplines-i3-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-capabilities-tabs-disciplines-i3-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__768
+                          pb_display_two_columns:
+                            -
+                              value: l8_l4
+                  pb_content_tab_name:
+                    -
+                      value: Motion
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Three disciplines'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--contents hx-sc-tabs-contents'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_opacity
+          pb_display_tab_stack_narrow:
+            -
+              value: true
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2589211d-8ab9-5540-864f-11f32861aa8c
+          bundle: wg_steps_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--steps hx-sc-facts-widget-steps'
+          wg_content_steps_items:
+            -
+              label: Listen
+              uri: ''
+              note: 'We read your brief, then meet everyone who can say no. That happens in the first week, so the hard objections arrive while they are still easy to answer. You get back one page: what has to change, who has to agree and when it matters.'
+              tone: ''
+            -
+              label: Choose
+              uri: ''
+              note: 'We show two routes, not three, and say which one we would pick. You choose one in the room. If neither is right we would rather hear it now, and we go back to the page from the first week together.'
+              tone: ''
+            -
+              label: Make
+              uri: ''
+              note: 'Brand, digital and motion work at the same table and share one wall. You see real things early: a sign, a screen, ten seconds of film. Each one is tried by a person who has never heard of the project.'
+              tone: ''
+            -
+              label: 'Hand over'
+              uri: ''
+              note: 'Your team runs the last launch while we watch. We fix whatever confused them, write down the rules that turned out to matter, and leave you with files you can open without us.'
+              tone: ''
+          wg_content_steps_layout:
+            -
+              value: connected
+          wg_content_steps_title:
+            -
+              value: 'How a project runs'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 94633f0d-2e7a-5b29-bb35-f9ca180b3eb1
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/how-we-work-faq">Questions people ask before they start</a></p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d60d99e6-7dad-586c-a101-a1a7b1a4f55d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a tile to read the rest.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'The studio in numbers'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0ac55a10-894b-5070-becf-cc9a0d4b939e
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_stats_studio_capabilities
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-figures
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 114f5157-0075-5c82-ab41-9832dc0d7b0b
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8827dcfc-7fb0-5d34-824b-fb95360a7f44
+                  bundle: modal_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_modal_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 696ec094-b2a3-54ca-9600-6173a989a045
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<ul><li><strong>What has to change</strong> The one thing you want people to do, buy or believe that they do not today.</li><li><strong>Who has to agree</strong> Everyone who can say no, so we can meet them in the first week.</li><li><strong>When it matters</strong> The date that cannot move, and what happens if it does.</li></ul>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-capabilities-cta-brief-i1-i1
+                  pb_content_modal_button:
+                    -
+                      value: 'What to put in a brief'
+                  pb_content_modal_footer:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8297d1fc-a0e1-5e8f-9531-81dcf78fc5a5
+                          bundle: link_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-capabilities-cta-brief-i1-i2
+                          pb_link_section_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: d33c1a95-d2df-5ca5-9e63-fdded5765036
+                                  bundle: link_section_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_link_section_url:
+                                    -
+                                      title: 'Send a brief'
+                                      options: {  }
+                                      target_uuid: 2538776b-b64c-5140-bfb7-3921d945db7c
+                                      uri: 'internal:/contact-start-a-project'
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-capabilities-cta-brief-i1-i2-i101
+                  pb_content_modal_title:
+                    -
+                      value: 'Three things a good brief says'
+                  pb_content_title:
+                    -
+                      value: 'Have a project?'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_animated_modal:
+                    -
+                      value: pb__animate_zoom
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-capabilities-cta-brief-i1 pb-sl-modal pb-sl-modal--planes'
+                  pb_display_margin:
+                    -
+                      value: pb__margin
+                  pb_display_padding:
+                    -
+                      value: pb__padding_large
+                  pb_display_text:
+                    -
+                      value: '#ffffff'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f0ec8624-b0b3-5929-a95b-c618c2e72fec
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Tell us what you are trying to change and who has to believe it. We read new briefs on Monday and Thursday mornings and answer every one within a week.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Send a brief'
+                      options: {  }
+                      target_uuid: 2538776b-b64c-5140-bfb7-3921d945db7c
+                      uri: 'internal:/contact-start-a-project'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-capabilities-cta-brief-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ecb1ca81-078e-57e3-bbaf-89263934c863
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-brief-bfe9f9'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-capabilities-cta-brief-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__768
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

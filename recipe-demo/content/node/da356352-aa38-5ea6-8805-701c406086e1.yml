@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: da356352-aa38-5ea6-8805-701c406086e1
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a849413a-40a3-54cc-b554-7532ead4bb4c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Quarter Mile Coffee'
+  created:
+    -
+      value: 1796036400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-quarter-mile-coffee
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: a849413a-40a3-54cc-b554-7532ead4bb4c
+  fw_row_text:
+    -
+      value: '<p><strong>11 shops on one system.</strong> Eleven shops, one identity, and a decision not to look like a chain.</p><p>Food and Drink. Six months, 2022.</p><p><a href="/case-study/quarter-mile-coffee">See the Quarter Mile Coffee work</a></p>'
+      format: fw_basic

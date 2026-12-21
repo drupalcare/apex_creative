@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 741c9492-3725-5ae6-9fd2-0dc3a0a3a4f8
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: creative-quillander-art.png
+  uri:
+    -
+      value: 'public://hatchout/creative-quillander-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14174
+  status:
+    -
+      value: true

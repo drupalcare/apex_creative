@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 85e4f34f-4345-5c39-a355-ba480238088a
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: creative-digital-art.png
+  uri:
+    -
+      value: 'public://hatchout/creative-digital-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 34555
+  status:
+    -
+      value: true

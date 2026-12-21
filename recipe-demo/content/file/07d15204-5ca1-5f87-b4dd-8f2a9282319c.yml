@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 07d15204-5ca1-5f87-b4dd-8f2a9282319c
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: creative-article-motion-art.png
+  uri:
+    -
+      value: 'public://hatchout/creative-article-motion-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 20873
+  status:
+    -
+      value: true

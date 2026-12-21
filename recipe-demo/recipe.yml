@@ -1,0 +1,33 @@
+name: 'APEX Creative demo content'
+description: 'Sub-theme of APEX Theme for design agencies and creative studios. <a href="https://docs.flashwebcenter.com/apex-creative">Documentation</a>, <a href="https://creative.flashwebcenter.com">Live demo</a>'
+type: Content
+recipes:
+  - recipe
+install:
+  - system
+  - user
+  - block
+  - filter
+  - views
+  - field
+  - text
+  - block_content
+  - file
+  - image
+  - node
+  - datetime
+  - link
+  - menu_link_content
+  - path_alias
+  - taxonomy
+  - apex
+  - apex_theme_settings
+  - apex_block
+  - apex_copyright
+  - vvj_core
+  - vvja
+  - vvjb
+  - vvjf
+  - vvjt
+config:
+  strict: true

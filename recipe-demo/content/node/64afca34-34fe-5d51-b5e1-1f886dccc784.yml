@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 64afca34-34fe-5d51-b5e1-1f886dccc784
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ce06d23c-3e67-5cd1-854b-340c2ea9b7b4: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'launches since 2013'
+  created:
+    -
+      value: 1796122800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-launches-since-2013
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '91'
+  fw_row_list:
+    -
+      entity: ce06d23c-3e67-5cd1-854b-340c2ea9b7b4
+  fw_row_text:
+    -
+      value: '<p>Nine of them are on this site, because those are the ones where we can say what changed.</p>'
+      format: fw_basic

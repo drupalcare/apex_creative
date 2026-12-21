@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 9577df68-91ef-5436-9cf3-57e4bd5f18b9
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: creative-article-two-routes-art.png
+  uri:
+    -
+      value: 'public://hatchout/creative-article-two-routes-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 19639
+  status:
+    -
+      value: true

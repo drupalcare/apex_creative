@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 4eaf103c-6a56-5626-b6f2-5e481cfaef01
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    d454344f-704f-534e-9429-91ddf36c1b67: menu_link_content
+    68ef0c2d-0d05-5f0d-9b3f-f6fcdeeaa556: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: News
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: 68ef0c2d-0d05-5f0d-9b3f-f6fcdeeaa556
+      uri: 'internal:/apex-announcements'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 11
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:d454344f-704f-534e-9429-91ddf36c1b67'
+  revision_translation_affected:
+    -
+      value: true

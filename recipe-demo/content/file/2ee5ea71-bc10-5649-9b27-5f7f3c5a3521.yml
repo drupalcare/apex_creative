@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 2ee5ea71-bc10-5649-9b27-5f7f3c5a3521
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: creative-lead-june-art.png
+  uri:
+    -
+      value: 'public://hatchout/creative-lead-june-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 24013
+  status:
+    -
+      value: true

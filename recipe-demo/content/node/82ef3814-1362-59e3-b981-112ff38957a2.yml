@@ -1,0 +1,1669 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 82ef3814-1362-59e3-b981-112ff38957a2
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    7d867496-be22-57ad-b63f-f4716e25221e: node
+    44077da7-6f24-5061-8761-72a5614fbe58: node
+    35ffc579-a32e-5773-9075-c430dcf6b7d2: node
+    3e9d2838-f324-54db-a88f-5d99f01c9f8c: node
+    01df39ce-93c5-5ab6-b186-acd013ebd32e: node
+    398cda7e-6569-5797-adb2-31299eb2d565: node
+    5cb03b74-4dbb-5b46-8a37-e23f34d70240: node
+    3d125c8b-1b0d-5562-893d-29d330dce267: node
+    eaba2c98-8567-576c-94e6-187891924831: node
+    9ef102da-2517-5073-9e5b-2b3bf791a188: node
+    a8947458-d9d1-517a-b97f-d1bc360f9bc9: node
+    24d49fff-0eae-57f4-839b-e938a7154dae: node
+    c9ecf43f-e97c-519f-b347-d4a66fa0c4e2: node
+    6d6f2cdc-7d81-51c7-8271-6d4c19916385: node
+    b053c8a4-7e69-5168-af0d-adc885a0b1ac: node
+    783c59aa-f196-5371-97ad-77bf50da6c3f: node
+    86befdab-e940-56b9-a944-b9025634d0dd: node
+    b170dda8-56be-5f27-a65b-c6715e35214d: node
+    dd0d7885-02c1-5697-b9b2-7a4e8acd6bd9: node
+    0ba2ee12-3c9d-5f7d-83b5-9d28f2b79ec0: node
+    63bf5951-98a6-58d7-8b67-dd09331d5224: node
+    406b16e9-1729-5f9e-92cb-d5ff132bf967: node
+    b6b41191-052a-5c38-800c-2a6425de8a14: node
+    db98940c-2341-5cb2-bf1f-6ff97191afd0: node
+    c24ad1de-2431-5191-8bdf-7b16ae424f55: node
+    5f467991-a4fa-5688-8a27-34ec508148de: node
+    60037dc2-e076-56e5-bcd5-c727e6bfa73b: node
+    08d7c3e1-26ed-5db9-be33-1e0d88bc013e: node
+    e33b75d9-c4d7-5cb5-a5a0-9732ef672a32: node
+    2211dded-534c-5576-ad00-8cd489740421: node
+    32337a7f-13e7-5c36-bb6e-57296e940af8: node
+    54d7e339-cb28-5e0b-8a35-9f3a3efbe4ef: node
+    68ef0c2d-0d05-5f0d-9b3f-f6fcdeeaa556: node
+    286e8728-1403-548c-9fe3-1c046c1c3481: node
+    6e580c05-7e7e-57e3-b4b9-960bd0b64489: node
+    59c824a4-2148-53b1-91b8-94070e1a31e6: node
+    755a26dd-c7db-519f-9258-1a67751e3510: node
+    52822805-313c-55c9-b33d-9ccc1d401157: node
+    a37c4201-4ed0-5604-a6c2-d8d9c60004dc: node
+    f4e0f1e9-59d8-5fa2-8a66-8f895c0c049d: node
+    2538776b-b64c-5140-bfb7-3921d945db7c: node
+    efc63dc4-1894-5486-b725-a4cb0b55f9ee: node
+    7d8170b7-5eb7-5878-9d9a-9aaed421c7cd: node
+    8c55303e-cc63-53b9-8e02-a4768a29f7b2: node
+    1d891e8f-4015-5ce6-a2ad-762400b4c481: node
+    8eb53ba2-bcff-5c25-8f70-7b2ce225771d: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Site map'
+  created:
+    -
+      value: 1797222863
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-sitemap
+  path:
+    -
+      alias: /sitemap
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Every page of APEX Creative in one list, grouped by section, with a link to each page of the site."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 13aef244-f610-5f89-8079-8b015783805e
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Every page of APEX Creative, by section.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Site map'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--intro hx-sc-intro-simple-intro'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 13dbf7ed-5bd3-57f2-8d82-4962fbc342ff
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Work
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b74e806a-0396-501d-a9e6-de2fd6eb56da
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Work
+                      options: {  }
+                      target_uuid: 7d867496-be22-57ad-b63f-f4716e25221e
+                      uri: 'internal:/work'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-work-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b5b04e97-103d-5aa2-8c34-ea294eeab105
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'All case studies'
+                      options: {  }
+                      target_uuid: 44077da7-6f24-5061-8761-72a5614fbe58
+                      uri: 'internal:/apex-case-studies'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-work-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1013b4a7-5d29-5d00-9d88-f021ebf4c88b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Tavrell
+                      options: {  }
+                      target_uuid: 35ffc579-a32e-5773-9075-c430dcf6b7d2
+                      uri: 'internal:/case-study'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-work-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1e4a480a-e76b-5b5b-87ab-494b11bd0c87
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Verrier Health'
+                      options: {  }
+                      target_uuid: 3e9d2838-f324-54db-a88f-5d99f01c9f8c
+                      uri: 'internal:/case-study/verrier-health'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-work-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 55f2e4e9-56e6-52bf-b529-41eba1264916
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Pellowick Foods'
+                      options: {  }
+                      target_uuid: 01df39ce-93c5-5ab6-b186-acd013ebd32e
+                      uri: 'internal:/case-study/pellowick-foods'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-work-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e7a75525-96c4-57cb-a03a-c6003ca663bf
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Ostrevane Hall'
+                      options: {  }
+                      target_uuid: 398cda7e-6569-5797-adb2-31299eb2d565
+                      uri: 'internal:/case-study/ostrevane-hall'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-work-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a6408538-a4b7-5c4e-b8fd-2d904901eb00
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Kestrel Athletic'
+                      options: {  }
+                      target_uuid: 5cb03b74-4dbb-5b46-8a37-e23f34d70240
+                      uri: 'internal:/case-study/kestrel-athletic'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-work-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: eeb3efbb-b82f-5098-be43-ae81f4451468
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Thistlecap Bio'
+                      options: {  }
+                      target_uuid: 3d125c8b-1b0d-5562-893d-29d330dce267
+                      uri: 'internal:/case-study/thistlecap-bio'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-work-i8
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 75af718d-8a62-5a2e-b0ed-542208589b57
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Marrowgate Bank'
+                      options: {  }
+                      target_uuid: eaba2c98-8567-576c-94e6-187891924831
+                      uri: 'internal:/case-study/marrowgate-bank'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-work-i9
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 87958cfd-9a3a-570e-8d0b-bfef7933ca95
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Quillander Rail'
+                      options: {  }
+                      target_uuid: 9ef102da-2517-5073-9e5b-2b3bf791a188
+                      uri: 'internal:/case-study/quillander-rail'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-work-i10
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 93dffc0d-c899-550e-8106-c6c594fa00bd
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Quarter Mile Coffee'
+                      options: {  }
+                      target_uuid: a8947458-d9d1-517a-b97f-d1bc360f9bc9
+                      uri: 'internal:/case-study/quarter-mile-coffee'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-work-i11
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 60bd7b51-4fff-58d4-9895-a7a3ead23282
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Capabilities
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 55994a7f-a408-5514-8326-add41caa9b8b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Capabilities
+                      options: {  }
+                      target_uuid: 24d49fff-0eae-57f4-839b-e938a7154dae
+                      uri: 'internal:/capabilities'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-capabilities-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b8a5aa66-e538-5602-b332-c91584d0734a
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'All services'
+                      options: {  }
+                      target_uuid: c9ecf43f-e97c-519f-b347-d4a66fa0c4e2
+                      uri: 'internal:/apex-services'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-capabilities-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3aa7d3f6-6fb1-5950-b817-1f938b7fb46c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Brand
+                      options: {  }
+                      target_uuid: 6d6f2cdc-7d81-51c7-8271-6d4c19916385
+                      uri: 'internal:/apex-services/brand'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-capabilities-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c353bfbd-f7ab-5e99-8601-68642ef7d5c6
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Digital
+                      options: {  }
+                      target_uuid: b053c8a4-7e69-5168-af0d-adc885a0b1ac
+                      uri: 'internal:/apex-services/digital'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-capabilities-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 03b32ce4-0e2d-5fb1-b256-217c6c8c119e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Motion
+                      options: {  }
+                      target_uuid: 783c59aa-f196-5371-97ad-77bf50da6c3f
+                      uri: 'internal:/apex-services/motion'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-capabilities-i5
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c35e137a-f1a0-5b98-94df-bdcb6b2689bb
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Studio
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9fc3fc8c-5b86-5db5-9edb-30f94c2868e6
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Studio
+                      options: {  }
+                      target_uuid: 86befdab-e940-56b9-a944-b9025634d0dd
+                      uri: 'internal:/studio'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-studio-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d6eed14a-ab17-5234-abc0-fa6df796b839
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'How we work'
+                      options: {  }
+                      target_uuid: b170dda8-56be-5f27-a65b-c6715e35214d
+                      uri: 'internal:/how-we-work-faq'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-studio-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 86672151-b194-5a77-b650-84675a9ba452
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The team'
+                      options: {  }
+                      target_uuid: dd0d7885-02c1-5697-b9b2-7a4e8acd6bd9
+                      uri: 'internal:/apex-people'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-studio-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3e3cfb43-46ca-52e8-b05a-40e647da9cf2
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Mara Delacroix'
+                      options: {  }
+                      target_uuid: 0ba2ee12-3c9d-5f7d-83b5-9d28f2b79ec0
+                      uri: 'internal:/apex-people/mara-delacroix'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-studio-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: aa969a89-8348-55cd-9675-fb60d0cbd559
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Theo Ansah'
+                      options: {  }
+                      target_uuid: 63bf5951-98a6-58d7-8b67-dd09331d5224
+                      uri: 'internal:/apex-people/theo-ansah'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-studio-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b17e75bc-0bdb-5f73-8931-f7eeae764626
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Sadie Bloom'
+                      options: {  }
+                      target_uuid: 406b16e9-1729-5f9e-92cb-d5ff132bf967
+                      uri: 'internal:/apex-people/sadie-bloom'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-studio-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 38b6eaa7-b94b-59f6-bf17-958314c91e79
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Priya Raman'
+                      options: {  }
+                      target_uuid: b6b41191-052a-5c38-800c-2a6425de8a14
+                      uri: 'internal:/apex-people/priya-raman'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-studio-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fa0472c1-e8db-5561-832f-9e4e03e0be9d
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Callum Reyes'
+                      options: {  }
+                      target_uuid: db98940c-2341-5cb2-bf1f-6ff97191afd0
+                      uri: 'internal:/apex-people/callum-reyes'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-studio-i8
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 80d7f2e0-440f-5dce-87c2-668ffb7bc939
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'June Park'
+                      options: {  }
+                      target_uuid: c24ad1de-2431-5191-8bdf-7b16ae424f55
+                      uri: 'internal:/apex-people/june-park'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-studio-i9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bec4366d-5ba3-559c-a4e6-3bd299aba5e2
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Journal
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 26d4d674-6dae-5968-b279-833d85df943c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Journal
+                      options: {  }
+                      target_uuid: 5f467991-a4fa-5688-8a27-34ec508148de
+                      uri: 'internal:/journal'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-journal-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: be78fbd1-115b-517c-956a-a937d11eb22f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'All articles'
+                      options: {  }
+                      target_uuid: 60037dc2-e076-56e5-bcd5-c727e6bfa73b
+                      uri: 'internal:/apex-articles'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-journal-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 810f0ebb-60e4-5010-9d06-3359a93b0fed
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The brand guideline is dead. Long live the design token.'
+                      options: {  }
+                      target_uuid: 08d7c3e1-26ed-5db9-be33-1e0d88bc013e
+                      uri: 'internal:/journal-article'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-journal-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b7d43b53-4f7f-5b69-9469-329b67de9e4e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Two routes, not three.'
+                      options: {  }
+                      target_uuid: e33b75d9-c4d7-5cb5-a5a0-9732ef672a32
+                      uri: 'internal:/journal/two-routes-not-three'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-journal-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6891dab6-229a-5ac4-8f0a-bd3561c2a07c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'What a motion system is actually for.'
+                      options: {  }
+                      target_uuid: 2211dded-534c-5576-ad00-8cd489740421
+                      uri: 'internal:/journal/what-a-motion-system-is-for'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-journal-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4a8e796b-8e74-5326-a589-c5b9c2341951
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'How to brief a studio'
+                      options: {  }
+                      target_uuid: 32337a7f-13e7-5c36-bb6e-57296e940af8
+                      uri: 'internal:/journal/how-to-brief-a-studio'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-journal-i6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: eacaa090-281c-5003-b5ec-fc56cdf62026
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'News and press'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 097543aa-e6b1-57d1-ace6-3734b64fa468
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Recognition and Press'
+                      options: {  }
+                      target_uuid: 54d7e339-cb28-5e0b-8a35-9f3a3efbe4ef
+                      uri: 'internal:/recognition-and-press'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-press-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 29567e82-a50d-5873-af69-c443b85d0451
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: News
+                      options: {  }
+                      target_uuid: 68ef0c2d-0d05-5f0d-9b3f-f6fcdeeaa556
+                      uri: 'internal:/apex-announcements'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-press-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 59e3e342-dd06-5f97-b402-2757bfa215be
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The Lisbon studio opens'
+                      options: {  }
+                      target_uuid: 286e8728-1403-548c-9fe3-1c046c1c3481
+                      uri: 'internal:/apex-announcements/lisbon-studio-opens'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-press-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b3c53549-acd7-5f50-a1ad-7733dd3b6696
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Kestrel Athletic regional toolkit'
+                      options: {  }
+                      target_uuid: 6e580c05-7e7e-57e3-b4b9-960bd0b64489
+                      uri: 'internal:/apex-announcements/kestrel-athletic-regional-toolkit'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-press-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c2a34c17-eb0c-528a-8c25-1765951b75c1
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Motion has its own page'
+                      options: {  }
+                      target_uuid: 59c824a4-2148-53b1-91b8-94070e1a31e6
+                      uri: 'internal:/apex-announcements/motion-has-its-own-page'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-press-i5
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: df2e55dd-0e7c-5aca-aae0-bd21019e6455
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Careers
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 743f5ebb-98a5-570e-a2c3-980f43eb0246
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Careers
+                      options: {  }
+                      target_uuid: 755a26dd-c7db-519f-9258-1a67751e3510
+                      uri: 'internal:/careers'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-careers-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 100b54e8-73f4-55e2-9b9c-acee8d56f2ea
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Senior Brand Designer'
+                      options: {  }
+                      target_uuid: 52822805-313c-55c9-b33d-9ccc1d401157
+                      uri: 'internal:/careers/senior-brand-designer'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-careers-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f5cc5c4f-2be6-5e51-9c29-e45142225b10
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Product Designer, Chicago'
+                      options: {  }
+                      target_uuid: a37c4201-4ed0-5604-a6c2-d8d9c60004dc
+                      uri: 'internal:/careers/product-designer-chicago'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-careers-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 163011f6-3a74-5f1f-8a04-e9b0b6337d27
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Motion Designer, Lisbon'
+                      options: {  }
+                      target_uuid: f4e0f1e9-59d8-5fa2-8a66-8f895c0c049d
+                      uri: 'internal:/careers/motion-designer-lisbon'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-careers-i4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fd23f7ec-fe16-52f8-af66-ea763e3fa629
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Contact and studios'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a82d0c48-7582-5f3e-98ac-9b73dd76162d
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Contact
+                      options: {  }
+                      target_uuid: 2538776b-b64c-5140-bfb7-3921d945db7c
+                      uri: 'internal:/contact-start-a-project'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-contact-and-studios-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3c8c3c1e-a52e-5098-a585-b97220d62bc1
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Studios
+                      options: {  }
+                      target_uuid: efc63dc4-1894-5486-b725-a4cb0b55f9ee
+                      uri: 'internal:/studios-locations'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-contact-and-studios-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 187042a7-c7bc-535d-a19a-8fbe8618b1a7
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Portland
+                      options: {  }
+                      target_uuid: 7d8170b7-5eb7-5878-9d9a-9aaed421c7cd
+                      uri: 'internal:/studios/portland'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-contact-and-studios-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cf44a9f6-ea5e-5013-8eda-f7ca5b819fd0
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Chicago
+                      options: {  }
+                      target_uuid: 8c55303e-cc63-53b9-8e02-a4768a29f7b2
+                      uri: 'internal:/studios/chicago'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-contact-and-studios-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ac5b29e0-abdc-5bcc-86e4-7d8325f312c3
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Lisbon
+                      options: {  }
+                      target_uuid: 1d891e8f-4015-5ce6-a2ad-762400b4c481
+                      uri: 'internal:/studios/lisbon'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-contact-and-studios-i5
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6985e514-148a-521a-9a95-16f3526e8f5d
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'This site'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c02dedc7-45ec-5191-ae26-914ac627a7e6
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      uri: 'internal:/'
+                      title: Home
+                      options: {  }
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-this-site-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 72a0e708-a955-5c14-b876-8a33f5d4536b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'About this design'
+                      options: {  }
+                      target_uuid: 8eb53ba2-bcff-5c25-8f70-7b2ce225771d
+                      uri: 'internal:/about-this-design'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-this-site-i2
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

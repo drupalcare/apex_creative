@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ce79b420-11cd-5479-bf2f-b127c3f176d5
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e33b75d9-c4d7-5cb5-a5a0-9732ef672a32: node
+    36611812-7b24-5ed3-9d33-09c7d2976e8f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Two routes, not three.'
+  created:
+    -
+      value: 1795986000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-two-routes-not-three-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Two routes, not three.'
+      options: {  }
+      target_uuid: e33b75d9-c4d7-5cb5-a5a0-9732ef672a32
+      uri: 'internal:/journal/two-routes-not-three'
+  fw_row_kicker:
+    -
+      value: 'September 30, 2026'
+  fw_row_list:
+    -
+      entity: 36611812-7b24-5ed3-9d33-09c7d2976e8f
+  fw_row_text:
+    -
+      value: '<p>The third route is usually there to make the second look brave. We show two, say which one we would pick, and spend the time we saved on making it better.</p>'
+      format: fw_basic

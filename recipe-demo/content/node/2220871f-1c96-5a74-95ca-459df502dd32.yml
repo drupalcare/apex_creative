@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2220871f-1c96-5a74-95ca-459df502dd32
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    885f9b5f-8a16-5963-8c42-64d8603843fb: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What a motion system is actually for.'
+  created:
+    -
+      value: 1796068800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-a-motion-system-is-actually-for
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 885f9b5f-8a16-5963-8c42-64d8603843fb
+  fw_row_text:
+    -
+      value: '<p>A motion system tells people what just happened and what comes next, in the same way on every screen. Everything else is decoration.</p><p><a href="/journal/what-a-motion-system-is-for">Read the article</a></p>'
+      format: fw_basic

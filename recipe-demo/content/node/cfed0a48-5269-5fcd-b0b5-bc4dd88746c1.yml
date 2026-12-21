@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: cfed0a48-5269-5fcd-b0b5-bc4dd88746c1
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    01df39ce-93c5-5ab6-b186-acd013ebd32e: node
+    f24c054a-0452-5e2a-855d-112bab3cda17: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Pellowick Foods'
+  created:
+    -
+      value: 1796025600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-pellowick-foods-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'Food and Drink, 2024'
+  fw_row_link:
+    -
+      title: 'See the Pellowick Foods work'
+      options: {  }
+      target_uuid: 01df39ce-93c5-5ab6-b186-acd013ebd32e
+      uri: 'internal:/case-study/pellowick-foods'
+  fw_row_list:
+    -
+      entity: f24c054a-0452-5e2a-855d-112bab3cda17
+  fw_row_text:
+    -
+      value: '<p>A team of three now launches every new pack without calling us.</p>'
+      format: fw_basic

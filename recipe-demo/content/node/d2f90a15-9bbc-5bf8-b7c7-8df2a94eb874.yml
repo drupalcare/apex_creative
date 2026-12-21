@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d2f90a15-9bbc-5bf8-b7c7-8df2a94eb874
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a849413a-40a3-54cc-b554-7532ead4bb4c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Quillander Rail'
+  created:
+    -
+      value: 1796040000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-quillander-rail
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: a849413a-40a3-54cc-b554-7532ead4bb4c
+  fw_row_text:
+    -
+      value: '<p><strong>362 vehicles and depots.</strong> A brand that had to work on the side of a train.</p><p>Rail. Ten months, 2023.</p><p><a href="/case-study/quillander-rail">See the Quillander Rail work</a></p>'
+      format: fw_basic

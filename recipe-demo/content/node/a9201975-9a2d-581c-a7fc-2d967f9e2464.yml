@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a9201975-9a2d-581c-a7fc-2d967f9e2464
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2211dded-534c-5576-ad00-8cd489740421: node
+    5b932b5e-a805-5d53-830e-162ddc412b95: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What a motion system is actually for.'
+  created:
+    -
+      value: 1795982400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-a-motion-system-is-actually-for-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'What a motion system is actually for.'
+      options: {  }
+      target_uuid: 2211dded-534c-5576-ad00-8cd489740421
+      uri: 'internal:/journal/what-a-motion-system-is-for'
+  fw_row_kicker:
+    -
+      value: 'August 12, 2026'
+  fw_row_list:
+    -
+      entity: 5b932b5e-a805-5d53-830e-162ddc412b95
+  fw_row_text:
+    -
+      value: '<p>Movement tells people what just happened and what comes next. Most brands need five rules for it, and they fit on one page.</p>'
+      format: fw_basic

@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9ff025f5-d43a-5dc4-9371-bc10d876cf9b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a849413a-40a3-54cc-b554-7532ead4bb4c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Tavrell
+  created:
+    -
+      value: 1796065200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-tavrell
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: a849413a-40a3-54cc-b554-7532ead4bb4c
+  fw_row_text:
+    -
+      value: '<p><strong>38% higher conversion.</strong> A rebrand that had to survive 4,000 stores.</p><p>Retail. Fourteen months, 2025.</p><p><a href="/case-study">See the Tavrell work</a></p>'
+      format: fw_basic

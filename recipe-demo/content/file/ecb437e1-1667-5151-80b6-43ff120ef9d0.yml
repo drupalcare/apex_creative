@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: ecb437e1-1667-5151-80b6-43ff120ef9d0
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: creative-lead-callum-art.png
+  uri:
+    -
+      value: 'public://hatchout/creative-lead-callum-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 24745
+  status:
+    -
+      value: true

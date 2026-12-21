@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 56bec73d-1c5b-5551-b5f0-8a4e1b0accfe
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    eaba2c98-8567-576c-94e6-187891924831: node
+    f24c054a-0452-5e2a-855d-112bab3cda17: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Marrowgate Bank'
+  created:
+    -
+      value: 1796011200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-marrowgate-bank-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'Finance, 2023'
+  fw_row_link:
+    -
+      title: 'See the Marrowgate Bank work'
+      options: {  }
+      target_uuid: eaba2c98-8567-576c-94e6-187891924831
+      uri: 'internal:/case-study/marrowgate-bank'
+  fw_row_list:
+    -
+      entity: f24c054a-0452-5e2a-855d-112bab3cda17
+  fw_row_text:
+    -
+      value: '<p>Sixty-three contributions to the system, and an answer to each inside two days.</p>'
+      format: fw_basic

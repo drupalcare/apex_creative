@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 15dc7465-590c-5be7-92b6-9212eeee6596
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    584ab66d-0114-5d75-aeca-f97241804e2d: menu_link_content
+    44077da7-6f24-5061-8761-72a5614fbe58: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'All case studies'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: 44077da7-6f24-5061-8761-72a5614fbe58
+      uri: 'internal:/apex-case-studies'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 2
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:584ab66d-0114-5d75-aeca-f97241804e2d'
+  revision_translation_affected:
+    -
+      value: true

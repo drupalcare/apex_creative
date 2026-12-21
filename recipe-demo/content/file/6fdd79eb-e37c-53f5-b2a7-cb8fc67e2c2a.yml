@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 6fdd79eb-e37c-53f5-b2a7-cb8fc67e2c2a
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: creative-quartermile-art.png
+  uri:
+    -
+      value: 'public://hatchout/creative-quartermile-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 24436
+  status:
+    -
+      value: true

@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 47f41b8f-2726-51d0-aa3c-7462bc7146e2
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    b7da56c3-ef35-5a26-a98e-3e7d91546590: menu_link_content
+    52822805-313c-55c9-b33d-9ccc1d401157: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Senior Brand Designer'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: 52822805-313c-55c9-b33d-9ccc1d401157
+      uri: 'internal:/careers/senior-brand-designer'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 13
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:b7da56c3-ef35-5a26-a98e-3e7d91546590'
+  revision_translation_affected:
+    -
+      value: true

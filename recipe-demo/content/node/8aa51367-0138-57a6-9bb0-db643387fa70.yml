@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8aa51367-0138-57a6-9bb0-db643387fa70
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a849413a-40a3-54cc-b554-7532ead4bb4c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Pellowick Foods'
+  created:
+    -
+      value: 1796058000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-pellowick-foods
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: a849413a-40a3-54cc-b554-7532ead4bb4c
+  fw_row_text:
+    -
+      value: '<p><strong>11 weeks to print, now 3.</strong> Packaging across six categories, built so a new product launches without a designer.</p><p>Food and Drink. Nine months, 2024.</p><p><a href="/case-study/pellowick-foods">See the Pellowick Foods work</a></p>'
+      format: fw_basic

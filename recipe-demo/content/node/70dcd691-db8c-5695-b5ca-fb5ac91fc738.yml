@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 70dcd691-db8c-5695-b5ca-fb5ac91fc738
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    9ef102da-2517-5073-9e5b-2b3bf791a188: node
+    f24c054a-0452-5e2a-855d-112bab3cda17: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Quillander Rail'
+  created:
+    -
+      value: 1796007600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-quillander-rail-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'Rail, 2023'
+  fw_row_link:
+    -
+      title: 'See the Quillander Rail work'
+      options: {  }
+      target_uuid: 9ef102da-2517-5073-9e5b-2b3bf791a188
+      uri: 'internal:/case-study/quillander-rail'
+  fw_row_list:
+    -
+      entity: f24c054a-0452-5e2a-855d-112bab3cda17
+  fw_row_text:
+    -
+      value: '<p>A price range quoted on the first call, and kept to the end.</p>'
+      format: fw_basic

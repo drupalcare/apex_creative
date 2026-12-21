@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: e9a4a7dc-b927-58d0-8b20-7647e5c282c6
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: creative-chicago-art.png
+  uri:
+    -
+      value: 'public://hatchout/creative-chicago-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 10903
+  status:
+    -
+      value: true

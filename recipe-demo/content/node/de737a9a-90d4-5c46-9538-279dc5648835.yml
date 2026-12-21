@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: de737a9a-90d4-5c46-9538-279dc5648835
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    398cda7e-6569-5797-adb2-31299eb2d565: node
+    f24c054a-0452-5e2a-855d-112bab3cda17: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Ostrevane Hall'
+  created:
+    -
+      value: 1796022000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-ostrevane-hall-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'Culture, 2024'
+  fw_row_link:
+    -
+      title: 'See the Ostrevane Hall work'
+      options: {  }
+      target_uuid: 398cda7e-6569-5797-adb2-31299eb2d565
+      uri: 'internal:/case-study/ostrevane-hall'
+  fw_row_list:
+    -
+      entity: f24c054a-0452-5e2a-855d-112bab3cda17
+  fw_row_text:
+    -
+      value: '<p>They asked for something contemporary and got a typeface nobody else has.</p>'
+      format: fw_basic

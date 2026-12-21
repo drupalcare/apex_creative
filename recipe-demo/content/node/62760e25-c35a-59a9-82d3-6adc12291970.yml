@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 62760e25-c35a-59a9-82d3-6adc12291970
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ce06d23c-3e67-5cd1-854b-340c2ea9b7b4: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: studios
+  created:
+    -
+      value: 1796112000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-studios
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '3'
+  fw_row_list:
+    -
+      entity: ce06d23c-3e67-5cd1-854b-340c2ea9b7b4
+  fw_row_text:
+    -
+      value: '<p>Portland, Chicago and Lisbon. One project team, whichever door you walk in by.</p>'
+      format: fw_basic

@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c455f8e9-a034-58a2-ae1b-d7ee65640c48
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    35ffc579-a32e-5773-9075-c430dcf6b7d2: node
+    f24c054a-0452-5e2a-855d-112bab3cda17: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Tavrell
+  created:
+    -
+      value: 1796032800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-tavrell-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'Retail, 2025'
+  fw_row_link:
+    -
+      title: 'See the Tavrell work'
+      options: {  }
+      target_uuid: 35ffc579-a32e-5773-9075-c430dcf6b7d2
+      uri: 'internal:/case-study'
+  fw_row_list:
+    -
+      entity: f24c054a-0452-5e2a-855d-112bab3cda17
+  fw_row_text:
+    -
+      value: '<p>The rebrand paid for itself before the last store changed its sign.</p>'
+      format: fw_basic

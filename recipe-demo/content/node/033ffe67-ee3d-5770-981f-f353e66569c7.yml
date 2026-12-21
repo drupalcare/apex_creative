@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 033ffe67-ee3d-5770-981f-f353e66569c7
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    5cb03b74-4dbb-5b46-8a37-e23f34d70240: node
+    f24c054a-0452-5e2a-855d-112bab3cda17: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Kestrel Athletic'
+  created:
+    -
+      value: 1796018400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-kestrel-athletic-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'Retail, 2024'
+  fw_row_link:
+    -
+      title: 'See the Kestrel Athletic work'
+      options: {  }
+      target_uuid: 5cb03b74-4dbb-5b46-8a37-e23f34d70240
+      uri: 'internal:/case-study/kestrel-athletic'
+  fw_row_list:
+    -
+      entity: f24c054a-0452-5e2a-855d-112bab3cda17
+  fw_row_text:
+    -
+      value: '<p>The most useful page we wrote was the list of what the campaign rules out.</p>'
+      format: fw_basic

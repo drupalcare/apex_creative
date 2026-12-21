@@ -1,0 +1,1818 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7d867496-be22-57ad-b63f-f4716e25221e
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    5cb03b74-4dbb-5b46-8a37-e23f34d70240: node
+    eaba2c98-8567-576c-94e6-187891924831: node
+    9ef102da-2517-5073-9e5b-2b3bf791a188: node
+    35ffc579-a32e-5773-9075-c430dcf6b7d2: node
+    3e9d2838-f324-54db-a88f-5d99f01c9f8c: node
+    01df39ce-93c5-5ab6-b186-acd013ebd32e: node
+    398cda7e-6569-5797-adb2-31299eb2d565: node
+    3d125c8b-1b0d-5562-893d-29d330dce267: node
+    a8947458-d9d1-517a-b97f-d1bc360f9bc9: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Work
+  created:
+    -
+      value: 1797222863
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-work
+  path:
+    -
+      alias: /work
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Nine selected projects by APEX Creative: brand, digital product, web, motion and campaign work, each with the change it made for the client."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7f579e41-8331-5e9d-bb3a-6c50be14a958
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e4da50f0-13ad-515d-b71f-017c902aeccd
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Nine selected projects. Brand, digital product, web, motion and campaign work for clients from a young biotech to a 4,000-store retailer.</p><p>Each one is here because we can say what changed, not because it looked good in a deck.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Work
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-work-pagehead-work-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5847381c-560e-5fca-96f9-9bcb7094d281
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-work-a03a24'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-work-pagehead-work-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row pb-sl-two-col--media-row-reverse hx-sc-features-two-columns-media-row-reverse'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__768
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3e58d324-5d29-5da6-831f-2a898d62b4ce
+          bundle: three_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 347cffee-9a35-5298-b008-10ffbb69be65
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 5cb03b74-4dbb-5b46-8a37-e23f34d70240
+                      uri: 'internal:/case-study/kestrel-athletic'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-kestrel-e49c42'
+                  pb_content_title:
+                    -
+                      value: 'Kestrel Athletic: one runner, two hundred posters'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-work-gallery-featured-i1
+          pb_content_middle_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9740ee6d-f518-5e59-815c-9c911b60fffa
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: eaba2c98-8567-576c-94e6-187891924831
+                      uri: 'internal:/case-study/marrowgate-bank'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-marrowgate-f54b54'
+                  pb_content_title:
+                    -
+                      value: 'Marrowgate Bank: five buttons became one'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-work-gallery-featured-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b6e24c04-fc98-5a1e-9b04-c8b492e3fd6c
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 9ef102da-2517-5073-9e5b-2b3bf791a188
+                      uri: 'internal:/case-study/quillander-rail'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-quillander-430cd2'
+                  pb_content_title:
+                    -
+                      value: 'Quillander Rail: a brand that fits a train'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-work-gallery-featured-i3
+          pb_content_title:
+            -
+              value: 'Three to start with'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_3c_anim:
+            -
+              value: slide
+          pb_display_3c_anim_ms:
+            -
+              value: 300
+          pb_display_3c_expand:
+            -
+              value: true
+          pb_display_3c_icn:
+            -
+              value: chevron
+          pb_display_3c_icn_pos:
+            -
+              value: edge
+          pb_display_3c_l_def:
+            -
+              value: open
+          pb_display_3c_l_stk:
+            -
+              value: false
+          pb_display_3c_l_tgl:
+            -
+              value: false
+          pb_display_3c_m_def:
+            -
+              value: open
+          pb_display_3c_m_stk:
+            -
+              value: false
+          pb_display_3c_m_tgl:
+            -
+              value: false
+          pb_display_3c_r_def:
+            -
+              value: open
+          pb_display_3c_r_stk:
+            -
+              value: false
+          pb_display_3c_r_tgl:
+            -
+              value: false
+          pb_display_3c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-three-col pb-sl-three-col--triptych hx-sc-features-three-columns-triptych'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_three_columns:
+            -
+              value: l4_l4_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ff77a9f1-5deb-57e4-a3f6-45b629041fee
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/apex-case-studies">All case studies</a></p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Selected projects'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 899c0190-0be0-5a5c-ae02-d0fe3160ea70
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 36adf889-7bb3-5be1-bbe2-ed31635b823f
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a992962f-23b7-52d0-b577-663322b80d90
+                          bundle: grid_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_grid_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: ef9ef3b7-4538-5420-9005-2c80ea1ec489
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Retail, 2025</p>'
+                                      format: fw_basic
+                                  pb_content_image_link:
+                                    -
+                                      title: null
+                                      options: {  }
+                                      target_uuid: 35ffc579-a32e-5773-9075-c430dcf6b7d2
+                                      uri: 'internal:/case-study'
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-tavrell-432af2'
+                                  pb_content_title:
+                                    -
+                                      value: Tavrell
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-work-cards-projects-2-i1-i1-i1
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 46de7dfb-7e9f-5aa7-8738-ee781fee05b8
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Health, 2025</p>'
+                                      format: fw_basic
+                                  pb_content_image_link:
+                                    -
+                                      title: null
+                                      options: {  }
+                                      target_uuid: 3e9d2838-f324-54db-a88f-5d99f01c9f8c
+                                      uri: 'internal:/case-study/verrier-health'
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-verrier-f712ba'
+                                  pb_content_title:
+                                    -
+                                      value: 'Verrier Health'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-work-cards-projects-2-i1-i1-i2
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: bcee8b51-4b08-566b-9b58-3796f1acda7e
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Food and Drink, 2024</p>'
+                                      format: fw_basic
+                                  pb_content_image_link:
+                                    -
+                                      title: null
+                                      options: {  }
+                                      target_uuid: 01df39ce-93c5-5ab6-b186-acd013ebd32e
+                                      uri: 'internal:/case-study/pellowick-foods'
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-pellowick-c76213'
+                                  pb_content_title:
+                                    -
+                                      value: 'Pellowick Foods'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-work-cards-projects-2-i1-i1-i3
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: c861ea96-33c3-5283-97da-affe9c59dd31
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Culture, 2024</p>'
+                                      format: fw_basic
+                                  pb_content_image_link:
+                                    -
+                                      title: null
+                                      options: {  }
+                                      target_uuid: 398cda7e-6569-5797-adb2-31299eb2d565
+                                      uri: 'internal:/case-study/ostrevane-hall'
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-ostrevane-3da63e'
+                                  pb_content_title:
+                                    -
+                                      value: 'Ostrevane Hall'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-work-cards-projects-2-i1-i1-i4
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: d00b3fa5-4160-5a71-a900-3aa330d44a17
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Retail, 2024</p>'
+                                      format: fw_basic
+                                  pb_content_image_link:
+                                    -
+                                      title: null
+                                      options: {  }
+                                      target_uuid: 5cb03b74-4dbb-5b46-8a37-e23f34d70240
+                                      uri: 'internal:/case-study/kestrel-athletic'
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-kestrel-e49c42'
+                                  pb_content_title:
+                                    -
+                                      value: 'Kestrel Athletic'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-work-cards-projects-2-i1-i1-i5
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 7b8f6508-39c1-5e73-b801-b2fd55656083
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Health, 2024</p>'
+                                      format: fw_basic
+                                  pb_content_image_link:
+                                    -
+                                      title: null
+                                      options: {  }
+                                      target_uuid: 3d125c8b-1b0d-5562-893d-29d330dce267
+                                      uri: 'internal:/case-study/thistlecap-bio'
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-thistlecap-6e9bc4'
+                                  pb_content_title:
+                                    -
+                                      value: 'Thistlecap Bio'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-work-cards-projects-2-i1-i1-i6
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: fa7e3548-f9c6-5986-8767-4f446f3e0c1e
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Finance, 2023</p>'
+                                      format: fw_basic
+                                  pb_content_image_link:
+                                    -
+                                      title: null
+                                      options: {  }
+                                      target_uuid: eaba2c98-8567-576c-94e6-187891924831
+                                      uri: 'internal:/case-study/marrowgate-bank'
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-marrowgate-8ad18d'
+                                  pb_content_title:
+                                    -
+                                      value: 'Marrowgate Bank'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-work-cards-projects-2-i1-i1-i7
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 011e7430-85d2-5ab3-b550-7a9962ab4cc7
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Rail, 2023</p>'
+                                      format: fw_basic
+                                  pb_content_image_link:
+                                    -
+                                      title: null
+                                      options: {  }
+                                      target_uuid: 9ef102da-2517-5073-9e5b-2b3bf791a188
+                                      uri: 'internal:/case-study/quillander-rail'
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-quillander-356839'
+                                  pb_content_title:
+                                    -
+                                      value: 'Quillander Rail'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-work-cards-projects-2-i1-i1-i8
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 6b999633-3b22-534e-9b99-bdf3f85f83da
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Food and Drink, 2022</p>'
+                                      format: fw_basic
+                                  pb_content_image_link:
+                                    -
+                                      title: null
+                                      options: {  }
+                                      target_uuid: a8947458-d9d1-517a-b97f-d1bc360f9bc9
+                                      uri: 'internal:/case-study/quarter-mile-coffee'
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-quartermile-7e5244'
+                                  pb_content_title:
+                                    -
+                                      value: 'Quarter Mile Coffee'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-work-cards-projects-2-i1-i1-i9
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: 'hx-it-content-listing-work-cards-projects-2-i1-i1 pb-sl-grid pb-sl-grid--media-cards'
+                          pb_display_grid_breakpoints:
+                            -
+                              value: pb__768
+                          pb_display_grid_columns:
+                            -
+                              value: 3
+                          pb_display_grid_gap:
+                            -
+                              value: 20
+                  pb_content_tab_name:
+                    -
+                      value: 'All nine'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1b9c885a-4790-55a8-9630-1de114012632
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a40f2b29-7d6a-572c-bdcf-b340223d19b9
+                          bundle: grid_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_grid_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: ca116575-3e19-5b68-9efb-37b8fcd71576
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Retail, 2025</p>'
+                                      format: fw_basic
+                                  pb_content_image_link:
+                                    -
+                                      title: null
+                                      options: {  }
+                                      target_uuid: 35ffc579-a32e-5773-9075-c430dcf6b7d2
+                                      uri: 'internal:/case-study'
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-tavrell-432af2'
+                                  pb_content_title:
+                                    -
+                                      value: Tavrell
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-work-cards-projects-2-i2-i1-i1
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 17375009-44bd-5027-953c-b69f0f2e09f4
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Retail, 2024</p>'
+                                      format: fw_basic
+                                  pb_content_image_link:
+                                    -
+                                      title: null
+                                      options: {  }
+                                      target_uuid: 5cb03b74-4dbb-5b46-8a37-e23f34d70240
+                                      uri: 'internal:/case-study/kestrel-athletic'
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-kestrel-e49c42'
+                                  pb_content_title:
+                                    -
+                                      value: 'Kestrel Athletic'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-work-cards-projects-2-i2-i1-i2
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: 'hx-it-content-listing-work-cards-projects-2-i2-i1 pb-sl-grid pb-sl-grid--media-cards'
+                          pb_display_grid_breakpoints:
+                            -
+                              value: pb__768
+                          pb_display_grid_columns:
+                            -
+                              value: 2
+                          pb_display_grid_gap:
+                            -
+                              value: 20
+                  pb_content_tab_name:
+                    -
+                      value: Retail
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 523efde5-6eb7-52b2-83f6-5ac1bca5291f
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: aa67b032-1e34-54fe-ac98-e7c256dd8eaf
+                          bundle: grid_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_grid_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: d802792e-2b02-57c6-829c-75d9f0855314
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Health, 2025</p>'
+                                      format: fw_basic
+                                  pb_content_image_link:
+                                    -
+                                      title: null
+                                      options: {  }
+                                      target_uuid: 3e9d2838-f324-54db-a88f-5d99f01c9f8c
+                                      uri: 'internal:/case-study/verrier-health'
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-verrier-f712ba'
+                                  pb_content_title:
+                                    -
+                                      value: 'Verrier Health'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-work-cards-projects-2-i3-i1-i1
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 88b0d669-39dd-5bda-8d92-cd46561037f9
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Health, 2024</p>'
+                                      format: fw_basic
+                                  pb_content_image_link:
+                                    -
+                                      title: null
+                                      options: {  }
+                                      target_uuid: 3d125c8b-1b0d-5562-893d-29d330dce267
+                                      uri: 'internal:/case-study/thistlecap-bio'
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-thistlecap-6e9bc4'
+                                  pb_content_title:
+                                    -
+                                      value: 'Thistlecap Bio'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-work-cards-projects-2-i3-i1-i2
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: 'hx-it-content-listing-work-cards-projects-2-i3-i1 pb-sl-grid pb-sl-grid--media-cards'
+                          pb_display_grid_breakpoints:
+                            -
+                              value: pb__768
+                          pb_display_grid_columns:
+                            -
+                              value: 2
+                          pb_display_grid_gap:
+                            -
+                              value: 20
+                  pb_content_tab_name:
+                    -
+                      value: Health
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6f8ec038-906e-5e9b-acb8-7e47697558d1
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 542a9070-76dc-5913-a8af-b8cdb0e61600
+                          bundle: grid_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_grid_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: e09192fa-44a4-56d6-9f1d-468722d6258c
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Food and Drink, 2024</p>'
+                                      format: fw_basic
+                                  pb_content_image_link:
+                                    -
+                                      title: null
+                                      options: {  }
+                                      target_uuid: 01df39ce-93c5-5ab6-b186-acd013ebd32e
+                                      uri: 'internal:/case-study/pellowick-foods'
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-pellowick-c76213'
+                                  pb_content_title:
+                                    -
+                                      value: 'Pellowick Foods'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-work-cards-projects-2-i4-i1-i1
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 81b49170-ca68-59bf-bc4d-4832f4ae2a05
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Food and Drink, 2022</p>'
+                                      format: fw_basic
+                                  pb_content_image_link:
+                                    -
+                                      title: null
+                                      options: {  }
+                                      target_uuid: a8947458-d9d1-517a-b97f-d1bc360f9bc9
+                                      uri: 'internal:/case-study/quarter-mile-coffee'
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-quartermile-7e5244'
+                                  pb_content_title:
+                                    -
+                                      value: 'Quarter Mile Coffee'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-work-cards-projects-2-i4-i1-i2
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: 'hx-it-content-listing-work-cards-projects-2-i4-i1 pb-sl-grid pb-sl-grid--media-cards'
+                          pb_display_grid_breakpoints:
+                            -
+                              value: pb__768
+                          pb_display_grid_columns:
+                            -
+                              value: 2
+                          pb_display_grid_gap:
+                            -
+                              value: 20
+                  pb_content_tab_name:
+                    -
+                      value: 'Food and Drink'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9895d1f0-56c2-51ed-9187-c58f04d591c0
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 519950f7-cb96-5f8e-b417-d72eba0e7d2b
+                          bundle: grid_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_grid_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: b22ce6d3-1bc5-590b-9e33-49e794c578d7
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Culture, 2024</p>'
+                                      format: fw_basic
+                                  pb_content_image_link:
+                                    -
+                                      title: null
+                                      options: {  }
+                                      target_uuid: 398cda7e-6569-5797-adb2-31299eb2d565
+                                      uri: 'internal:/case-study/ostrevane-hall'
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-ostrevane-3da63e'
+                                  pb_content_title:
+                                    -
+                                      value: 'Ostrevane Hall'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-work-cards-projects-2-i5-i1-i1
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 2c6e037a-230d-57ab-808a-3200886ab1bb
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Finance, 2023</p>'
+                                      format: fw_basic
+                                  pb_content_image_link:
+                                    -
+                                      title: null
+                                      options: {  }
+                                      target_uuid: eaba2c98-8567-576c-94e6-187891924831
+                                      uri: 'internal:/case-study/marrowgate-bank'
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-marrowgate-8ad18d'
+                                  pb_content_title:
+                                    -
+                                      value: 'Marrowgate Bank'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-work-cards-projects-2-i5-i1-i2
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: c63fc2a6-33e9-5686-bde5-8875d260445a
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Rail, 2023</p>'
+                                      format: fw_basic
+                                  pb_content_image_link:
+                                    -
+                                      title: null
+                                      options: {  }
+                                      target_uuid: 9ef102da-2517-5073-9e5b-2b3bf791a188
+                                      uri: 'internal:/case-study/quillander-rail'
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_creative:creative-quillander-356839'
+                                  pb_content_title:
+                                    -
+                                      value: 'Quillander Rail'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-work-cards-projects-2-i5-i1-i3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: 'hx-it-content-listing-work-cards-projects-2-i5-i1 pb-sl-grid pb-sl-grid--media-cards'
+                          pb_display_grid_breakpoints:
+                            -
+                              value: pb__768
+                          pb_display_grid_columns:
+                            -
+                              value: 3
+                          pb_display_grid_gap:
+                            -
+                              value: 20
+                  pb_content_tab_name:
+                    -
+                      value: 'Culture, Finance, Rail'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--tabs-folder hx-sc-band-tabs-folder'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_opacity
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7dc05069-8c59-5c3b-a8e0-cf6102487609
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 676a2748-dbda-5811-ac67-928688e560c8
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-coffee-shop-faaa7f'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-work-quote-client-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 385786a7-0944-5314-b64a-9056ed1c5c49
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Sample client words</p><blockquote><p>We were afraid of looking like a chain, and we said so early and often. The cup, the bag and the menu are the same in all eleven shops; the tiles, the paint and the pictures are not. The rules fit on one page, which is why the managers read them.</p></blockquote><p><strong>Dilan Mercer</strong><br>Co-founder, Quarter Mile Coffee</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-work-quote-client-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row hx-sc-features-two-columns-media-row'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__768
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 18e6eef6-ddff-53af-9041-4282bd8c69e6
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'What each client got'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_content_views:
+            -
+              target_id: fw_rows_voices
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjb-switchboard
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

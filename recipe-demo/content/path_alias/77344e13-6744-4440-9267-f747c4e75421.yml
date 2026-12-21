@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 77344e13-6744-4440-9267-f747c4e75421
+  default_langcode: und
+default:
+  path:
+    -
+      value: /webform/fw_brief
+  alias:
+    -
+      value: /form/fw-brief
+  status:
+    -
+      value: true

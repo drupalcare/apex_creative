@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 1a285ece-be12-5f67-b957-f89357b6c32d
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    53523248-4eca-51ae-be66-cc3da22ce9d4: menu_link_content
+    efc63dc4-1894-5486-b725-a4cb0b55f9ee: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: Studios
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: efc63dc4-1894-5486-b725-a4cb0b55f9ee
+      uri: 'internal:/studios-locations'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 15
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:53523248-4eca-51ae-be66-cc3da22ce9d4'
+  revision_translation_affected:
+    -
+      value: true

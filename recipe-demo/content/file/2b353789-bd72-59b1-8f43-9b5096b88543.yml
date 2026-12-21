@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 2b353789-bd72-59b1-8f43-9b5096b88543
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: creative-kestrel-art.png
+  uri:
+    -
+      value: 'public://hatchout/creative-kestrel-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 16022
+  status:
+    -
+      value: true

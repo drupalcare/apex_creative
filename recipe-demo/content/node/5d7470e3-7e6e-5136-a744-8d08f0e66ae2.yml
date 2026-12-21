@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5d7470e3-7e6e-5136-a744-8d08f0e66ae2
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    286e8728-1403-548c-9fe3-1c046c1c3481: node
+    36611812-7b24-5ed3-9d33-09c7d2976e8f: taxonomy_term
+    5b932b5e-a805-5d53-830e-162ddc412b95: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The Lisbon studio opens'
+  created:
+    -
+      value: 1796000400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-lisbon-studio-opens
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'The Lisbon studio opens'
+      options: {  }
+      target_uuid: 286e8728-1403-548c-9fe3-1c046c1c3481
+      uri: 'internal:/apex-announcements/lisbon-studio-opens'
+  fw_row_kicker:
+    -
+      value: 'March 2, 2026'
+  fw_row_list:
+    -
+      entity: 36611812-7b24-5ed3-9d33-09c7d2976e8f
+    -
+      entity: 5b932b5e-a805-5d53-830e-162ddc412b95
+  fw_row_text:
+    -
+      value: '<p>Our third studio is open on Rua da Boavista, with the motion team in the back room.</p>'
+      format: fw_basic

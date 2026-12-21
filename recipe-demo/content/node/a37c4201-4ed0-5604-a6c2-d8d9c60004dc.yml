@@ -1,0 +1,371 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a37c4201-4ed0-5604-a6c2-d8d9c60004dc
+  bundle: apex_landing_page
+  default_langcode: en
+  depends:
+    755a26dd-c7db-519f-9258-1a67751e3510: node
+    2538776b-b64c-5140-bfb7-3921d945db7c: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Product Designer, Chicago'
+  created:
+    -
+      value: 1797222863
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-product-chicago
+  path:
+    -
+      alias: /careers/product-designer-chicago
+      langcode: en
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 410afbf4-fed1-5803-bc80-5d858819b102
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Chicago, on the digital team with Priya Raman. You would design the screens people use on a bad day, test them with strangers and hand them over as working code.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Product Designer, Chicago'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2952e02a-7159-56a0-9392-1fdae00d6c50
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4b5c02c7-51a6-5c21-9be9-289f2ae3f9c4
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-digital-da107c'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-product-chicago-description-beside-facts-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d2389be0-5ba3-5290-a8c9-c701543b2ebf
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<dl><dt>Studio</dt><dd><a href="/studios/chicago">Chicago</a></dd><dt>Team</dt><dd>Digital</dd><dt>Desk</dt><dd>Third floor, Fulton Market, beside the shelf of old phones</dd><dt>Works with</dt><dd><a href="/apex-people">Priya Raman</a></dd><dt>Hours</dt><dd>Full time</dd><dt>You would join</dt><dd>Thirty-eight people in three cities</dd></dl>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'All open roles'
+                      options: {  }
+                      target_uuid: 755a26dd-c7db-519f-9258-1a67751e3510
+                      uri: 'internal:/careers'
+                  pb_content_title:
+                    -
+                      value: 'The role'
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-product-chicago-description-beside-facts-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d912ead0-754d-581b-9b28-9d0b9aba4851
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: "<p>You would work on two or three products at a time, from a banking app to a patient portal. The screens you draw have to work on a cracked phone, on a slow connection, for someone in a hurry.</p><p>Every project ends the same way: the client's developers ship the next change on their own, using the components and decisions you left them.</p>"
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The job'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-product-chicago-description-beside-facts-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 08ca0e50-ceb6-5d90-9215-40ea6bc1b8f5
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li>Sit with the people who use the product every day and write down where they give up.</li><li>Draw the main tasks on an old phone and try each screen with strangers before drawing the next.</li><li>Name every color, size and space that repeats, and store each one once.</li><li>Work with developers on components in code, and rewrite the guide wherever they hesitate.</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What you will do'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-product-chicago-description-beside-facts-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c54e7fbb-78a2-5e5f-a609-77413f6dc19c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: "<ul><li>A product you designed that is in use today, and an honest account of what you would change.</li><li>A habit of testing with people who have never heard of the company.</li><li>Enough code to read a developer's pull request and say what you would change.</li><li>Clear writing. Half of this job is one good page.</li></ul>"
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What you bring'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-product-chicago-description-beside-facts-i6
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 154e38ac-dd5b-52f2-a524-4293ff7b4038
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Send one thing you made and tell us what you would change about it now. A few lines are enough.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Send us a note'
+              options: {  }
+              target_uuid: 2538776b-b64c-5140-bfb7-3921d945db7c
+              uri: 'internal:/contact-start-a-project'
+          pb_content_title:
+            -
+              value: 'Is this you?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  field_meta_tags:
+    -
+      value: '{"description":"Product Designer in Chicago, on the digital team with Priya Raman. Design the screens people use on a bad day and hand them over as working code."}'

@@ -1,0 +1,306 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: efc63dc4-1894-5486-b725-a4cb0b55f9ee
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    7d8170b7-5eb7-5878-9d9a-9aaed421c7cd: node
+    8c55303e-cc63-53b9-8e02-a4768a29f7b2: node
+    1d891e8f-4015-5ce6-a2ad-762400b4c481: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Studios
+  created:
+    -
+      value: 1797222863
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-locations
+  path:
+    -
+      alias: /studios-locations
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"APEX Creative has three studios, in Portland, Chicago and Lisbon. Addresses, phone numbers and what each one is known for."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 40034851-8df1-5c1e-a49e-afb8f7ccad31
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Three cities, one long table in each. <strong>Portland</strong> is where it started, <strong>Chicago</strong> builds the digital work, and <strong>Lisbon</strong> makes things move.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: Studios
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5b81cd8b-c64d-556c-b89b-9dd3f8322da6
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a7745f5a-8f5c-5f20-ad94-eb1abe7f2642
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Our first studio, with a wall where every current project is pinned up.</p><p>118 SE Ash Street, Suite 400<br>Portland, OR 97214</p><p><a href="tel:+15035550148">+1 503 555-0148</a></p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 7d8170b7-5eb7-5878-9d9a-9aaed421c7cd
+                      uri: 'internal:/studios/portland'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-portland-67def7'
+                  pb_content_title:
+                    -
+                      value: Portland
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-locations-cards-studios-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b040b29d-430d-505b-ad10-c7672f6a7937
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Digital product and strategy, and a shelf of old phones to test on.</p><p>1440 W Fulton Market, 3rd Floor<br>Chicago, IL 60607</p><p><a href="tel:+13125550173">+1 312 555-0173</a></p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 8c55303e-cc63-53b9-8e02-a4768a29f7b2
+                      uri: 'internal:/studios/chicago'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-chicago-7b6be6'
+                  pb_content_title:
+                    -
+                      value: Chicago
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-locations-cards-studios-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9b8e1c08-1b79-590d-ac9b-770f1335d1b0
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The newest studio and the home of motion. The edit room is at the back.</p><p>Rua da Boavista 84<br>1200-068 Lisbon</p><p><a href="tel:+351215550190">+351 21 555-0190</a></p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 1d891e8f-4015-5ce6-a2ad-762400b4c481
+                      uri: 'internal:/studios/lisbon'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-lisbon-30d29c'
+                  pb_content_title:
+                    -
+                      value: Lisbon
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-locations-cards-studios-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2bd3ad94-5f00-5acc-a989-aa887c1ddadd
+          bundle: image_wide_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image_wide:
+            -
+              value: 'apex_creative:creative-studios-map-f2c9f8'
+          pb_content_title:
+            -
+              value: 'Work sent west from Lisbon at six is back with notes by morning.'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_position:
+            -
+              value: above
+          pb_content_title_tag:
+            -
+              value: div
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-image pb-sl-image--wide hx-sc-gallery-image-wide'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

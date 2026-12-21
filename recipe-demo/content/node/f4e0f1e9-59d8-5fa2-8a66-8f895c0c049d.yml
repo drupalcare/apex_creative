@@ -1,0 +1,371 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f4e0f1e9-59d8-5fa2-8a66-8f895c0c049d
+  bundle: apex_landing_page
+  default_langcode: en
+  depends:
+    755a26dd-c7db-519f-9258-1a67751e3510: node
+    2538776b-b64c-5140-bfb7-3921d945db7c: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Motion Designer, Lisbon'
+  created:
+    -
+      value: 1797222863
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-motion-lisbon
+  path:
+    -
+      alias: /careers/motion-designer-lisbon
+      langcode: en
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 012cca32-22ed-5eca-8668-33020fcf1fef
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Lisbon, on the motion team with Callum Reyes. You would decide how a brand moves, make the film that shows it and write the rules the next person will follow.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Motion Designer, Lisbon'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f6f410ea-bbf4-5a94-87b7-8324bca9cd1e
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 274627c3-b273-521a-aff4-a3f6868f0ee8
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-motion-e975b9'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-motion-lisbon-description-beside-facts-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 19389746-1c03-5eeb-8336-eda2427b2a94
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<dl><dt>Studio</dt><dd><a href="/studios/lisbon">Lisbon</a></dd><dt>Team</dt><dd>Motion</dd><dt>Desk</dt><dd>The edit room at the back, with the good chairs</dd><dt>Works with</dt><dd><a href="/apex-people">Callum Reyes</a></dd><dt>Hours</dt><dd>Full time</dd><dt>You would join</dt><dd>Thirty-eight people in three cities</dd></dl>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'All open roles'
+                      options: {  }
+                      target_uuid: 755a26dd-c7db-519f-9258-1a67751e3510
+                      uri: 'internal:/careers'
+                  pb_content_title:
+                    -
+                      value: 'The role'
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-motion-lisbon-description-beside-facts-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e047b775-a06f-532c-a97c-25e54f62a16e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: "<p>You would work on a film or a motion system at a time, for clients from a rail operator to a concert hall. Some pieces run for thirty seconds. Some have to work on every screen of an app.</p><p>Every project ends the same way: the client's own team makes a small piece with your rules, and it moves the way the film does.</p>"
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The job'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-motion-lisbon-description-beside-facts-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 81e4057d-47c0-579f-a3ea-3c2068617329
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: "<ul><li>Read the brief and watch how the brand already moves, in ads, on the web and in the app.</li><li>Draw the film as stills first, and say which version you would make.</li><li>Decide speed, weight and direction early, and write each one as a sentence with a short clip beside it.</li><li>Hand the files to the client's team and rewrite the rules wherever they hesitate.</li></ul>"
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What you will do'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-motion-lisbon-description-beside-facts-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e607ae89-7c70-5d28-b4f3-143732a8ac4b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li>A film or motion system you made that is in use today, and an honest account of what you would change.</li><li>A feel for timing that shows up in half a second as much as in a whole film.</li><li>Enough patience to test each move on the smallest screen it will appear on.</li><li>Clear writing. Half of this job is one good page.</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What you bring'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-motion-lisbon-description-beside-facts-i6
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8a051a7e-394f-598b-9f6f-2539d57afadd
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Send one thing you made and tell us what you would change about it now. A few lines are enough.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Send us a note'
+              options: {  }
+              target_uuid: 2538776b-b64c-5140-bfb7-3921d945db7c
+              uri: 'internal:/contact-start-a-project'
+          pb_content_title:
+            -
+              value: 'Is this you?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  field_meta_tags:
+    -
+      value: '{"description":"Motion Designer in Lisbon, on the motion team with Callum Reyes. Decide how a brand moves, make the film and write the rules the next person will follow."}'

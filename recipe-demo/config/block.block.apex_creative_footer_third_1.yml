@@ -1,0 +1,28 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:f8a4f712-2614-55a3-bf67-0551e0e9b3a5'
+  module:
+    - apex_block
+    - block_content
+  theme:
+    - apex_creative
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-footer-block-block-footer-third-one
+id: apex_creative_footer_third_1
+theme: apex_creative
+region: footer_third
+weight: 0
+provider: null
+plugin: 'block_content:f8a4f712-2614-55a3-bf67-0551e0e9b3a5'
+settings:
+  id: 'block_content:f8a4f712-2614-55a3-bf67-0551e0e9b3a5'
+  label: Studios
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 18f51876-aeb8-5553-a31c-2f81d8c6ede7
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: creative-lisbon-art.png
+  uri:
+    -
+      value: 'public://hatchout/creative-lisbon-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 24624
+  status:
+    -
+      value: true

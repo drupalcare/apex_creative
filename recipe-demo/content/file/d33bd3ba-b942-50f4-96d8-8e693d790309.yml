@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: d33bd3ba-b942-50f4-96d8-8e693d790309
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: creative-lead-mara-art.png
+  uri:
+    -
+      value: 'public://hatchout/creative-lead-mara-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 24942
+  status:
+    -
+      value: true

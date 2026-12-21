@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a4b96024-3475-5a4d-86d2-b2038713b2bc
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    08d7c3e1-26ed-5db9-be33-1e0d88bc013e: node
+    c85cd141-edc0-5c8b-8131-42a4a247a070: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The brand guideline is dead. Long live the design token.'
+  created:
+    -
+      value: 1795989600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-brand-guideline-is-dead-long-live-the-design-token-2
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"The brand guideline is dead. Long live the design token."}'
+  fw_row_address:
+    -
+      title: 'The brand guideline is dead. Long live the design token.'
+      options: {  }
+      target_uuid: 08d7c3e1-26ed-5db9-be33-1e0d88bc013e
+      uri: 'internal:/journal-article'
+  fw_row_kicker:
+    -
+      value: 'November 18, 2026'
+  fw_row_list:
+    -
+      entity: c85cd141-edc0-5c8b-8131-42a4a247a070
+  fw_row_text:
+    -
+      value: '<p>A guideline asks people to choose the right blue. A design token makes it the only blue they can choose. Here is how to move from one to the other.</p>'
+      format: fw_basic

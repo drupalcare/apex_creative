@@ -1,0 +1,136 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8eb53ba2-bcff-5c25-8f70-7b2ce225771d
+  bundle: pb_content
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'About this design'
+  created:
+    -
+      value: 1797222863
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-about-this-design
+  path:
+    -
+      alias: /about-this-design
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"This site is a demo of APEX Creative, a free Drupal theme for design agencies and creative studios. The agency is invented."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bd41cd46-b2e7-5e9c-87d5-b1e494c2bebb
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>This is a demo of the APEX Creative theme for Drupal. The agency, its people, prices and results are invented. Nothing here is an offer, and no form sends or keeps your data.</p><p>We wrote a whole agency instead of filler text, so you can see how the theme holds real headlines, long articles and a wall of projects.</p><p>It was made by <a href="https://flashwebcenter.com/">Flash Web Center</a>, which builds Drupal sites like this. Good pages to start with are <a href="/work">Work</a>, <a href="/case-study">a case study</a> and <a href="/capabilities">Capabilities</a>.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              uri: 'https://www.drupal.org/project/apex_creative'
+              title: 'APEX Creative, free on Drupal.org'
+              options: {  }
+          pb_content_title:
+            -
+              value: 'A real theme, an invented agency'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b7272f19-0ed9-535f-b116-c11e8cd4f61a
+          bundle: wg_spec_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--spec hx-sc-facts-widget-spec'
+          wg_content_spec_items:
+            -
+              term: Theme
+              description: 'APEX Creative, a sub-theme of APEX Theme for design agencies and creative studios'
+            -
+              term: 'Runs on'
+              description: 'Drupal 11.3 or later, or Drupal 12, with PHP 8.3'
+            -
+              term: Sections
+              description: 'Ready-made patterns first: APEX patterns, Paragraphs Bundles and VVJ views'
+            -
+              term: 'Page regions'
+              description: '28, the same as APEX Theme'
+            -
+              term: 'Colors on this site'
+              description: 'Cyan, amber and coral from the logo, on a near-black ground'
+            -
+              term: 'Letters on this site'
+              description: 'Work Sans for headings and Source Sans 3 for everything else'
+            -
+              term: Pictures
+              description: 'Drawn for this site as SVG, so they stay sharp at any size'
+            -
+              term: 'Helper module'
+              description: 'APEX Subtheme Helper holds the PHP, so the theme itself has none'
+          wg_content_spec_title:
+            -
+              value: 'What the site is made of'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

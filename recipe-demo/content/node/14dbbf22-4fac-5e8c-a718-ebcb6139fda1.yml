@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 14dbbf22-4fac-5e8c-a718-ebcb6139fda1
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ce06d23c-3e67-5cd1-854b-340c2ea9b7b4: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'years in business'
+  created:
+    -
+      value: 1796119200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-years-in-business
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '13'
+  fw_row_list:
+    -
+      entity: ce06d23c-3e67-5cd1-854b-340c2ea9b7b4
+  fw_row_text:
+    -
+      value: '<p>The first project was one shop. The largest so far is a retailer with 4,000.</p>'
+      format: fw_basic

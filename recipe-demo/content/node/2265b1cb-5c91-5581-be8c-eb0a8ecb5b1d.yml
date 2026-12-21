@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2265b1cb-5c91-5581-be8c-eb0a8ecb5b1d
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    6e580c05-7e7e-57e3-b4b9-960bd0b64489: node
+    c85cd141-edc0-5c8b-8131-42a4a247a070: taxonomy_term
+    5b932b5e-a805-5d53-830e-162ddc412b95: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Kestrel Athletic regional toolkit'
+  created:
+    -
+      value: 1795996800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-kestrel-athletic-regional-toolkit
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Kestrel Athletic regional toolkit'
+      options: {  }
+      target_uuid: 6e580c05-7e7e-57e3-b4b9-960bd0b64489
+      uri: 'internal:/apex-announcements/kestrel-athletic-regional-toolkit'
+  fw_row_kicker:
+    -
+      value: 'July 14, 2026'
+  fw_row_list:
+    -
+      entity: c85cd141-edc0-5c8b-8131-42a4a247a070
+    -
+      entity: 5b932b5e-a805-5d53-830e-162ddc412b95
+  fw_row_text:
+    -
+      value: "<p>Kestrel's regional teams now make their own posters and screens from one shared kit.</p>"
+      format: fw_basic

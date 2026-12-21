@@ -1,0 +1,741 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2211dded-534c-5576-ad00-8cd489740421
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    db98940c-2341-5cb2-bf1f-6ff97191afd0: node
+    94681819-15c7-5270-ab6c-48c4f21fd550: taxonomy_term
+    07d15204-5ca1-5f87-b4dd-8f2a9282319c: file
+    5f467991-a4fa-5688-8a27-34ec508148de: node
+    2538776b-b64c-5140-bfb7-3921d945db7c: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What a motion system is actually for.'
+  created:
+    -
+      value: 1796140800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-what-a-motion-for
+  path:
+    -
+      alias: /journal/what-a-motion-system-is-for
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 2
+  apex_author:
+    -
+      entity: db98940c-2341-5cb2-bf1f-6ff97191afd0
+  apex_body:
+    -
+      value: '<p>Movement tells people what just happened and what comes next. Most brands need five rules for it, and they fit on one page.</p><h2>Movement is information</h2><p>When a button presses in, the screen says that the tap worked. When a panel slides from the right, it says that you went forward. When a list closes up after a delete, it says the item is gone. None of this is decoration.</p><p>A brand with no rules for it ends up with a different half second on every screen, chosen by whoever built that screen. People notice, even if they cannot say what is wrong.</p><h2>Five rules, one page</h2><p>Speed: how long a move takes, and why. Weight: whether things feel light or heavy. Direction: where things come from and go to. Order: what moves first. Stillness: what never moves, so the moving things stand out.</p><p>Write each rule as one sentence with one clip beside it. If it needs a paragraph, it is not a rule yet. Most brands we work with end up with a page they can read in two minutes.</p><h2>Decide before launch</h2><p>Speed, weight and direction are decisions, like type and color. Write them down early and every screen will agree. Leave them until launch and each developer will choose a different half second.</p><p>The best time to write the page is after the first film and before the first screen. The film shows how the brand moves. The page tells everyone else how to do it without asking.</p><p>Leave motion until launch and each developer will choose a different half second.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: 94681819-15c7-5270-ab6c-48c4f21fd550
+  apex_featured_image:
+    -
+      alt: 'A ball bouncing toward a button in three arcs, above an animation timeline'
+      title: ''
+      width: 1600
+      height: 900
+      entity: 07d15204-5ca1-5f87-b4dd-8f2a9282319c
+  apex_published_date:
+    -
+      value: '2026-08-12T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f69d1b0d-494a-5097-b88f-576fc40bab44
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Movement tells people what just happened and what comes next. Most brands need five rules for it, and they fit on one page.</p><p>Callum Reyes, Motion Director</p><p>August 12, 2026</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'More from the journal'
+              options: {  }
+              target_uuid: 5f467991-a4fa-5688-8a27-34ec508148de
+              uri: 'internal:/journal'
+          pb_content_title:
+            -
+              value: 'What a motion system is actually for.'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b28b9b96-33c3-5bcb-af13-abb7f394a7ee
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1c46ea6f-04a4-55cd-a620-2eee7e2b6b62
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: 'On this page'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-what-a-motion-for-body-beside-a-sticky-aside-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 09e0ba5e-856f-5399-b748-dd52e0fe7e97
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#movement-is-information'
+                              title: 'Movement is information'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-what-a-motion-for-body-beside-a-sticky-aside-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 80142ee8-6e22-56e7-8862-683e97ce361d
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#five-rules-one-page'
+                              title: 'Five rules, one page'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-what-a-motion-for-body-beside-a-sticky-aside-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d8f09a71-efb6-5f2c-bf30-b18399b0f3c8
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#decide-before-launch'
+                              title: 'Decide before launch'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-what-a-motion-for-body-beside-a-sticky-aside-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 557bb400-c942-549c-986e-77266f3b85c5
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'mailto:?subject=From%20the%20APEX%20Creative%20journal'
+                              title: 'Share by email'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-what-a-motion-for-body-beside-a-sticky-aside-i1-i5-share
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 72593140-2a27-5f2f-80a1-1cd9fa074e4c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="movement-is-information">Movement is information</h2><p>When a button presses in, the screen says that the tap worked. When a panel slides from the right, it says that you went forward. When a list closes up after a delete, it says the item is gone. None of this is decoration.</p><p>A brand with no rules for it ends up with a different half second on every screen, chosen by whoever built that screen. People notice, even if they cannot say what is wrong.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-what-a-motion-for-body-beside-a-sticky-aside-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ae40c93a-3d95-53db-8ec3-a99f8a21cb22
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>One ball, three arcs, one timeline. The same rule on every screen.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-article-motion-710fe1'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-what-a-motion-for-body-beside-a-sticky-aside-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ec1d200b-be25-5902-a195-c4d33c245181
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="five-rules-one-page">Five rules, one page</h2><p>Speed: how long a move takes, and why. Weight: whether things feel light or heavy. Direction: where things come from and go to. Order: what moves first. Stillness: what never moves, so the moving things stand out.</p><p>Write each rule as one sentence with one clip beside it. If it needs a paragraph, it is not a rule yet. Most brands we work with end up with a page they can read in two minutes.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-what-a-motion-for-body-beside-a-sticky-aside-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 928aa18d-865b-59aa-bed3-cb72bdb15157
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="decide-before-launch">Decide before launch</h2><p>Speed, weight and direction are decisions, like type and color. Write them down early and every screen will agree. Leave them until launch and each developer will choose a different half second.</p><p>The best time to write the page is after the first film and before the first screen. The film shows how the brand moves. The page tells everyone else how to do it without asking.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-what-a-motion-for-body-beside-a-sticky-aside-i5
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bb96c2a2-8cf5-5587-9f8d-7fbd05a55d7c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<blockquote><p>Leave motion until launch and each developer will choose a different half second.</p>Callum Reyes, Motion Director</blockquote>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--quote hx-sc-intro-simple-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 240aeeba-6c1f-5f55-919e-0b8ec777c460
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Read next</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Everything in the journal'
+              options: {  }
+              target_uuid: 5f467991-a4fa-5688-8a27-34ec508148de
+              uri: 'internal:/journal'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b694ff8d-149e-535e-9056-17ff72ad8aa3
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_related_2
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: cc065fb3-6ff1-55e3-92f5-8e886875332e
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4f615790-1d2d-5ce9-b879-9192381ab2d7
+                  bundle: modal_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_modal_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d7bb8364-5bf7-5a8b-963d-cb4fb7151608
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<dl><dt>What has to change</dt><dd>The one thing you want people to do, buy or believe that they do not today.</dd><dt>Who has to agree</dt><dd>Everyone who can say no, so we can meet them in the first week.</dd><dt>When it matters</dt><dd>The date that cannot move, and what happens if it does.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-what-a-motion-for-have-a-project-the-four-points-of-a-brief-i1-i1
+                  pb_content_modal_button:
+                    -
+                      value: 'What to put in a brief'
+                  pb_content_modal_title:
+                    -
+                      value: 'Three things a good brief says'
+                  pb_content_title:
+                    -
+                      value: 'Have a project?'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_animated_modal:
+                    -
+                      value: pb__animate_zoom
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-article-what-a-motion-for-have-a-project-the-four-points-of-a-brief-i1 pb-sl-modal pb-sl-modal--planes'
+                  pb_display_margin:
+                    -
+                      value: pb__margin
+                  pb_display_padding:
+                    -
+                      value: pb__padding_large
+                  pb_display_text:
+                    -
+                      value: '#ffffff'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 088d4883-10f2-52f0-8def-ba6c6c616ec2
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Tell us what you are trying to change and who has to believe it. We read new briefs on Monday and Thursday mornings and answer every one within a week.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Send a brief'
+                      options: {  }
+                      target_uuid: 2538776b-b64c-5140-bfb7-3921d945db7c
+                      uri: 'internal:/contact-start-a-project'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-what-a-motion-for-have-a-project-the-four-points-of-a-brief-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6dada49c-3f14-5cdc-bb34-2ab2ebd820be
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-brief-bfe9f9'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-what-a-motion-for-have-a-project-the-four-points-of-a-brief-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__768
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  apex_summary:
+    -
+      value: 'Movement tells people what just happened and what comes next. Most brands need five rules for it, and they fit on one page.'
+  field_meta_tags:
+    -
+      value: '{"description":"Movement tells people what just happened and what comes next. Why most brands need five motion rules, and why they should fit on one page."}'

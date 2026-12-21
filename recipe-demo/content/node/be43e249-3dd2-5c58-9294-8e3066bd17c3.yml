@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: be43e249-3dd2-5c58-9294-8e3066bd17c3
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    56ae63d9-78ca-554e-82da-100ba8d2ac8f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'people on the team'
+  created:
+    -
+      value: 1796101200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-people-on-the-team-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '38'
+  fw_row_list:
+    -
+      entity: 56ae63d9-78ca-554e-82da-100ba8d2ac8f
+  fw_row_text:
+    -
+      value: '<p>Six of them lead, and one of those six is on every project we take.</p>'
+      format: fw_basic

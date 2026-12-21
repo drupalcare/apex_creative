@@ -1,0 +1,461 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: dd0d7885-02c1-5697-b9b2-7a4e8acd6bd9
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    0ba2ee12-3c9d-5f7d-83b5-9d28f2b79ec0: node
+    63bf5951-98a6-58d7-8b67-dd09331d5224: node
+    406b16e9-1729-5f9e-92cb-d5ff132bf967: node
+    b6b41191-052a-5c38-800c-2a6425de8a14: node
+    db98940c-2341-5cb2-bf1f-6ff97191afd0: node
+    c24ad1de-2431-5191-8bdf-7b16ae424f55: node
+    755a26dd-c7db-519f-9258-1a67751e3510: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The team'
+  created:
+    -
+      value: 1797222863
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-people
+  path:
+    -
+      alias: /apex-people
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Meet the six people who lead APEX Creative: strategy, brand, digital product, motion and the person who runs the studio."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 019dcb18-6972-5692-831a-9caddcc99cec
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Six people lead the studio, and one of them is on every project we take. Between them they cover <strong>strategy, brand, digital product and motion</strong>, and June keeps the calendar honest.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'The team'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1a566704-0cf0-56ab-bf0e-1ad4f3524850
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 39c9fc7f-9a26-5540-8ebd-91400e390bec
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Founder and Executive Creative Director</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 0ba2ee12-3c9d-5f7d-83b5-9d28f2b79ec0
+                      uri: 'internal:/apex-people/mara-delacroix'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-lead-mara-1e3097'
+                  pb_content_title:
+                    -
+                      value: 'Mara Delacroix'
+                  pb_content_title_alignment:
+                    -
+                      value: center
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-people-team-people-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0b917c4f-c4e7-5658-9833-54280fbb3813
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Partner and Strategy Director</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 63bf5951-98a6-58d7-8b67-dd09331d5224
+                      uri: 'internal:/apex-people/theo-ansah'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-lead-theo-5fa261'
+                  pb_content_title:
+                    -
+                      value: 'Theo Ansah'
+                  pb_content_title_alignment:
+                    -
+                      value: center
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-people-team-people-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e4b1f9e4-c42b-58c5-81f4-216771fb07ac
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Design Director, Brand</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 406b16e9-1729-5f9e-92cb-d5ff132bf967
+                      uri: 'internal:/apex-people/sadie-bloom'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-lead-sadie-a399fd'
+                  pb_content_title:
+                    -
+                      value: 'Sadie Bloom'
+                  pb_content_title_alignment:
+                    -
+                      value: center
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-people-team-people-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 07601eec-b594-51fd-8103-17d2e9eae4ff
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Design Director, Digital Product</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: b6b41191-052a-5c38-800c-2a6425de8a14
+                      uri: 'internal:/apex-people/priya-raman'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-lead-priya-545288'
+                  pb_content_title:
+                    -
+                      value: 'Priya Raman'
+                  pb_content_title_alignment:
+                    -
+                      value: center
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-people-team-people-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ceed1f51-8643-52bf-861c-d574eaca2c3c
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Motion Director</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: db98940c-2341-5cb2-bf1f-6ff97191afd0
+                      uri: 'internal:/apex-people/callum-reyes'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-lead-callum-3204cd'
+                  pb_content_title:
+                    -
+                      value: 'Callum Reyes'
+                  pb_content_title_alignment:
+                    -
+                      value: center
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-people-team-people-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 45e089b5-fbb8-5885-80e3-fbd667bd75ef
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Managing Director</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: c24ad1de-2431-5191-8bdf-7b16ae424f55
+                      uri: 'internal:/apex-people/june-park'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-lead-june-e5ef83'
+                  pb_content_title:
+                    -
+                      value: 'June Park'
+                  pb_content_title_alignment:
+                    -
+                      value: center
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-people-team-people-i6
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--shaped hx-sc-features-grid-shaped'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 24
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9710877c-38a0-550f-97f7-667c374251af
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>We hire for Portland, Chicago and Lisbon. Show us one thing you made and tell us what you would change about it now.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'See open roles'
+              options: {  }
+              target_uuid: 755a26dd-c7db-519f-9258-1a67751e3510
+              uri: 'internal:/careers'
+          pb_content_title:
+            -
+              value: 'Would you like a desk here?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 8116795f-e2d2-5be4-b679-13735768423b
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    693459bf-cc95-58b7-86fe-db48f4ff15b6: menu_link_content
+    dd0d7885-02c1-5697-b9b2-7a4e8acd6bd9: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'The team'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: dd0d7885-02c1-5697-b9b2-7a4e8acd6bd9
+      uri: 'internal:/apex-people'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 7
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:693459bf-cc95-58b7-86fe-db48f4ff15b6'
+  revision_translation_affected:
+    -
+      value: true

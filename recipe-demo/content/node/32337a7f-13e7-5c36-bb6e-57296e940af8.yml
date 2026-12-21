@@ -1,0 +1,795 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 32337a7f-13e7-5c36-bb6e-57296e940af8
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    63bf5951-98a6-58d7-8b67-dd09331d5224: node
+    17f1daff-68f1-58d7-88fb-742263dd3825: taxonomy_term
+    ff919f40-1efc-5125-9610-621d5c30439c: file
+    5f467991-a4fa-5688-8a27-34ec508148de: node
+    2538776b-b64c-5140-bfb7-3921d945db7c: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'How to brief a studio'
+  created:
+    -
+      value: 1796137200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-how-to-studio
+  path:
+    -
+      alias: /journal/how-to-brief-a-studio
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 2
+  apex_author:
+    -
+      entity: 63bf5951-98a6-58d7-8b67-dd09331d5224
+  apex_body:
+    -
+      value: "<p>A good brief is one page and says three things. A long one is often a committee that has not agreed yet.</p><h2>What has to change</h2><p>Say the one thing you want people to do, buy or believe that they do not today. Leave out the logo you already half like. If you cannot say it in a sentence, the project is not ready for a studio.</p><p>If three people in your company would write three different sentences, you do not need a studio yet. You need a meeting.</p><h2>Who has to agree</h2><p>List everyone who can say no. Include the person who pays, the person who has to use the result every day and the person who will find out last. We want to meet all of them in the first week.</p><p>A name on the list that nobody wants to ask is a warning, and it is much cheaper to find that out now.</p><h2>When it matters</h2><p>Name the date that cannot move and say what happens if it does. A season, a funding round, a store opening and a printer's slot are all real dates. A launch that merely feels soon is not.</p><p>The date decides the order of the work. We draw the rollout plan before we draw the final design, and if the date is tight we say what we would cut.</p><h2>Then stop</h2><p>One page is enough. Send it with one thing you have made and tell us what you would change about it now. We read new briefs on Monday and Thursday mornings and answer every one within a week.</p><p>A long brief is often a committee that has not agreed yet.</p>"
+      format: fw_basic
+  apex_category:
+    -
+      entity: 17f1daff-68f1-58d7-88fb-742263dd3825
+  apex_featured_image:
+    -
+      alt: 'Two people at a table with a one-page brief between them'
+      title: ''
+      width: 1600
+      height: 900
+      entity: ff919f40-1efc-5125-9610-621d5c30439c
+  apex_published_date:
+    -
+      value: '2026-06-24T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 71969240-7b0e-5cf7-9b99-846ce51646dd
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>A good brief is one page and says three things. A long one is often a committee that has not agreed yet.</p><p>Theo Ansah, Partner and Strategy Director</p><p>June 24, 2026</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'More from the journal'
+              options: {  }
+              target_uuid: 5f467991-a4fa-5688-8a27-34ec508148de
+              uri: 'internal:/journal'
+          pb_content_title:
+            -
+              value: 'How to brief a studio'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 185aca2a-1782-5f00-8328-9a03d0ebaa38
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 27c04f77-6fa8-5e40-a6bb-fd85e885bc25
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: 'On this page'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-how-to-studio-body-beside-a-sticky-aside-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1092910e-dd93-57e9-a7e8-e9099f5c2fe0
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#what-has-to-change'
+                              title: 'What has to change'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-how-to-studio-body-beside-a-sticky-aside-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f9744010-4a1d-5c65-8b8c-3f3bd7ddf158
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#who-has-to-agree'
+                              title: 'Who has to agree'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-how-to-studio-body-beside-a-sticky-aside-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ca53157c-9451-5adc-b62e-aac3628abc32
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#when-it-matters'
+                              title: 'When it matters'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-how-to-studio-body-beside-a-sticky-aside-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8e46ab2c-8ad9-5bb8-af57-ca2fca26005f
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#then-stop'
+                              title: 'Then stop'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-how-to-studio-body-beside-a-sticky-aside-i1-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 273e39b1-514a-5f10-86e0-bf9a0a8c46ba
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'mailto:?subject=From%20the%20APEX%20Creative%20journal'
+                              title: 'Share by email'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-how-to-studio-body-beside-a-sticky-aside-i1-i5-share
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c3a2571f-896f-50b5-8f64-55ef2db3c21f
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="what-has-to-change">What has to change</h2><p>Say the one thing you want people to do, buy or believe that they do not today. Leave out the logo you already half like. If you cannot say it in a sentence, the project is not ready for a studio.</p><p>If three people in your company would write three different sentences, you do not need a studio yet. You need a meeting.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-how-to-studio-body-beside-a-sticky-aside-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 07557cfe-aac3-5c54-82a3-b13f0257a069
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>One page between two people is a brief.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-article-brief-cebf06'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-how-to-studio-body-beside-a-sticky-aside-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a23da2fd-e055-5635-93ba-e64ede58748c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="who-has-to-agree">Who has to agree</h2><p>List everyone who can say no. Include the person who pays, the person who has to use the result every day and the person who will find out last. We want to meet all of them in the first week.</p><p>A name on the list that nobody wants to ask is a warning, and it is much cheaper to find that out now.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-how-to-studio-body-beside-a-sticky-aside-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 20f23d66-9520-5ee1-b7c5-0541dacc98da
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="when-it-matters">When it matters</h2><p>Name the date that cannot move and say what happens if it does. A season, a funding round, a store opening and a printer''s slot are all real dates. A launch that merely feels soon is not.</p><p>The date decides the order of the work. We draw the rollout plan before we draw the final design, and if the date is tight we say what we would cut.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-how-to-studio-body-beside-a-sticky-aside-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 89653fb6-3680-5519-afc3-2873ebe69208
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="then-stop">Then stop</h2><p>One page is enough. Send it with one thing you have made and tell us what you would change about it now. We read new briefs on Monday and Thursday mornings and answer every one within a week.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-how-to-studio-body-beside-a-sticky-aside-i6
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ef5666ba-66f4-5e75-a358-96de1573500d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<blockquote><p>A long brief is often a committee that has not agreed yet.</p>Theo Ansah, Partner and Strategy Director</blockquote>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--quote hx-sc-intro-simple-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5eab2a0a-57df-5243-b112-77046bdc3895
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Read next</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Everything in the journal'
+              options: {  }
+              target_uuid: 5f467991-a4fa-5688-8a27-34ec508148de
+              uri: 'internal:/journal'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 83557154-e5a8-5605-82b5-4476112363e0
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_related_3
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 678fd2c1-ee52-5e8c-b6b8-6dcc50a344b2
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 04ef10e9-afed-57c4-a2ec-89d937b5721d
+                  bundle: modal_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_modal_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 16cf4485-2d85-5126-b0ea-d83c1b27c9e7
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<dl><dt>What has to change</dt><dd>The one thing you want people to do, buy or believe that they do not today.</dd><dt>Who has to agree</dt><dd>Everyone who can say no, so we can meet them in the first week.</dd><dt>When it matters</dt><dd>The date that cannot move, and what happens if it does.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-how-to-studio-have-a-project-the-four-points-of-a-brief-i1-i1
+                  pb_content_modal_button:
+                    -
+                      value: 'What to put in a brief'
+                  pb_content_modal_title:
+                    -
+                      value: 'Three things a good brief says'
+                  pb_content_title:
+                    -
+                      value: 'Have a project?'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_animated_modal:
+                    -
+                      value: pb__animate_zoom
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-article-how-to-studio-have-a-project-the-four-points-of-a-brief-i1 pb-sl-modal pb-sl-modal--planes'
+                  pb_display_margin:
+                    -
+                      value: pb__margin
+                  pb_display_padding:
+                    -
+                      value: pb__padding_large
+                  pb_display_text:
+                    -
+                      value: '#ffffff'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4df407bc-3819-58f7-9c07-d4f28a3c58de
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Tell us what you are trying to change and who has to believe it. We read new briefs on Monday and Thursday mornings and answer every one within a week.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Send a brief'
+                      options: {  }
+                      target_uuid: 2538776b-b64c-5140-bfb7-3921d945db7c
+                      uri: 'internal:/contact-start-a-project'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-how-to-studio-have-a-project-the-four-points-of-a-brief-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ddac8987-b9a5-5c94-93b7-4e2199e8d239
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-brief-bfe9f9'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-how-to-studio-have-a-project-the-four-points-of-a-brief-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__768
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  apex_summary:
+    -
+      value: 'A good brief is one page and says three things. A long one is often a committee that has not agreed yet.'
+  field_meta_tags:
+    -
+      value: '{"description":"A good brief is one page and says three things: what has to change, who has to agree and when it matters. How to write one before you call a studio."}'

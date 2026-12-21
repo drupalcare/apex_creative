@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: fdda8fb8-ccad-5872-af20-c3e42fe3a703
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: creative-service-brand-art.png
+  uri:
+    -
+      value: 'public://hatchout/creative-service-brand-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 20529
+  status:
+    -
+      value: true

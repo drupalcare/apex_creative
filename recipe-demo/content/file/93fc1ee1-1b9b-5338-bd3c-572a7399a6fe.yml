@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 93fc1ee1-1b9b-5338-bd3c-572a7399a6fe
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: creative-verrier-art.png
+  uri:
+    -
+      value: 'public://hatchout/creative-verrier-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 12517
+  status:
+    -
+      value: true

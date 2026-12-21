@@ -1,0 +1,75 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - apex_block
+    - system
+  theme:
+    - apex_creative
+third_party_settings:
+  apex_block:
+    block__classes: hx-sc-page-title
+id: apex_creative_page_title
+theme: apex_creative
+region: title
+weight: -7
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: |-
+      <front>
+      /about-this-design
+      /apex-announcements
+      /apex-announcements/kestrel-athletic-regional-toolkit
+      /apex-announcements/lisbon-studio-opens
+      /apex-announcements/motion-has-its-own-page
+      /apex-articles
+      /apex-case-studies
+      /apex-people
+      /apex-people/callum-reyes
+      /apex-people/june-park
+      /apex-people/mara-delacroix
+      /apex-people/priya-raman
+      /apex-people/sadie-bloom
+      /apex-people/theo-ansah
+      /apex-services
+      /apex-services/brand
+      /apex-services/digital
+      /apex-services/motion
+      /capabilities
+      /careers
+      /careers/motion-designer-lisbon
+      /careers/product-designer-chicago
+      /careers/senior-brand-designer
+      /case-study
+      /case-study/kestrel-athletic
+      /case-study/marrowgate-bank
+      /case-study/ostrevane-hall
+      /case-study/pellowick-foods
+      /case-study/quarter-mile-coffee
+      /case-study/quillander-rail
+      /case-study/thistlecap-bio
+      /case-study/verrier-health
+      /contact-start-a-project
+      /journal
+      /journal-article
+      /journal/how-to-brief-a-studio
+      /journal/two-routes-not-three
+      /journal/what-a-motion-system-is-for
+      /not-found
+      /recognition-and-press
+      /search
+      /sitemap
+      /studio
+      /studios-locations
+      /studios/chicago
+      /user/login
+      /work

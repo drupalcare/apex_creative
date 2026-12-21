@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: e3adfcb2-ca07-5397-bf52-0581989197dd
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    693459bf-cc95-58b7-86fe-db48f4ff15b6: menu_link_content
+    b170dda8-56be-5f27-a65b-c6715e35214d: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'How we work'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: b170dda8-56be-5f27-a65b-c6715e35214d
+      uri: 'internal:/how-we-work-faq'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 6
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:693459bf-cc95-58b7-86fe-db48f4ff15b6'
+  revision_translation_affected:
+    -
+      value: true

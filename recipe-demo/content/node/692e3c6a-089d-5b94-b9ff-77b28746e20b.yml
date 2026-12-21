@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 692e3c6a-089d-5b94-b9ff-77b28746e20b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a8947458-d9d1-517a-b97f-d1bc360f9bc9: node
+    f24c054a-0452-5e2a-855d-112bab3cda17: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Quarter Mile Coffee'
+  created:
+    -
+      value: 1796004000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-quarter-mile-coffee-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'Food and Drink, 2022'
+  fw_row_link:
+    -
+      title: 'See the Quarter Mile Coffee work'
+      options: {  }
+      target_uuid: a8947458-d9d1-517a-b97f-d1bc360f9bc9
+      uri: 'internal:/case-study/quarter-mile-coffee'
+  fw_row_list:
+    -
+      entity: f24c054a-0452-5e2a-855d-112bab3cda17
+  fw_row_text:
+    -
+      value: '<p>Eleven shops that share a cup and a menu, and still do not look like a chain.</p>'
+      format: fw_basic

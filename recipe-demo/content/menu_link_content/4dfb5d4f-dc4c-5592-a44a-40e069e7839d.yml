@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 4dfb5d4f-dc4c-5592-a44a-40e069e7839d
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    66c54ea6-27f9-5b42-84cf-f5e0001181bd: menu_link_content
+    c9ecf43f-e97c-519f-b347-d4a66fa0c4e2: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'All services'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: c9ecf43f-e97c-519f-b347-d4a66fa0c4e2
+      uri: 'internal:/apex-services'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 4
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:66c54ea6-27f9-5b42-84cf-f5e0001181bd'
+  revision_translation_affected:
+    -
+      value: true

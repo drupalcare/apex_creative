@@ -1,0 +1,844 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 08d7c3e1-26ed-5db9-be33-1e0d88bc013e
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    1633cba8-77ce-5d06-a169-d32884c8d37e: taxonomy_term
+    276a953d-41e3-5e1c-acbc-4cf05024f968: file
+    5f467991-a4fa-5688-8a27-34ec508148de: node
+    2538776b-b64c-5140-bfb7-3921d945db7c: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The brand guideline is dead. Long live the design token.'
+  created:
+    -
+      value: 1796148000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-tokens
+  path:
+    -
+      alias: /journal-article
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 3
+  apex_body:
+    -
+      value: '<p>A guideline asks people to choose the right blue. A design token makes it the only blue they can choose. Here is how to move from one to the other.</p><p>By Priya Raman, Design Director, Digital Product</p><h2>The document nobody opens</h2><p>Every brand we have ever inherited came with a guideline. The handsome ones run past a hundred pages. They explain the clear space around the logo, the exact blue and the photographs the company admires. They took months to agree and were sent to everybody.</p><p>Then we ask to see the last ten things the company made. Most of them use a blue that is nearly right. Nobody rebelled. Someone was late, opened last month’s file and picked the color with the dropper. A guideline asks a busy person to stop, find a rule and obey it. That is three chances to carry on without it.</p><p>One decision, stored once. The sign, the page and the phone all ask for the same blue.</p><h2>What a token is</h2><p>A design token is a decision with a name. Instead of writing that links are a certain blue, you store the blue once, call it “link color”, and have the website, the app and the slide template all ask for it by name. Nobody types the blue again.</p><p>The name is the useful half. “Blue 500” describes paint. “Link color” says what the paint is for, so a designer who wants to use it on a warning can tell at once that it is the wrong one. Change the value in one place and everything that asked for it changes too.</p><h2>How to move in four steps</h2><p>Collect the last ten things you made. Ignore the document. Write down the colors, type sizes and spaces that are really in use.</p><p>Name what repeats. If a value appears three times it is a decision. Give it a name that says what it does.</p><p>Store each one once. Put the list where your developers already keep their code and your designers already keep their files.</p><p>Delete the page. Each time a token goes live, remove the paragraph it replaced. The shrinking document is how everyone else can see it working.</p><p>Start with ten. At Marrowgate Bank the first one was the button. There had been five designs for it, and after that there was one, because there was only one to ask for.</p><h2>What the guideline is still for</h2><p>Tokens cannot hold a point of view. They will not tell a writer how the company sounds when it apologizes, or a photographer why nobody in the pictures is laughing at a salad. Those things need sentences, and sentences need a reader.</p><p>So keep the guideline, and cut it to what only a person can judge: what you believe, how you speak, and six examples you are proud of. Ours usually end up at twelve pages. People read twelve pages.</p><p>A rule in a document needs someone to remember it. A rule in the code is already there when they arrive.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: 1633cba8-77ce-5d06-a169-d32884c8d37e
+  apex_featured_image:
+    -
+      alt: 'One blue chip wired to a sign, a web page and a phone, which all use the same blue'
+      title: ''
+      width: 1600
+      height: 900
+      entity: 276a953d-41e3-5e1c-acbc-4cf05024f968
+  apex_published_date:
+    -
+      value: '2026-11-18T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e572ad31-f80b-5b96-8e02-618ce013f899
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>A guideline asks people to choose the right blue. A design token makes it the only blue they can choose. Here is how to move from one to the other.</p><p><strong>By Priya Raman</strong>, Design Director, Digital Product</p><p>November 18, 2026</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'More from the journal'
+              options: {  }
+              target_uuid: 5f467991-a4fa-5688-8a27-34ec508148de
+              uri: 'internal:/journal'
+          pb_content_title:
+            -
+              value: 'The brand guideline is dead. Long live the design token.'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: edcca89e-4834-59e5-a57e-0c265c91d2ad
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4576be16-de3e-5263-bfc5-61989afa3b92
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: 'On this page'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-tokens-prose-article-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8994a7b0-d9c1-5033-a546-e36b82bb0206
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#unread'
+                              title: 'The document nobody opens'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-tokens-prose-article-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2e188043-43e5-5110-8cd5-b2c52da8d653
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#token'
+                              title: 'What a token is'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-tokens-prose-article-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8c32fea3-9692-5915-8dd6-2b74923ef9b1
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#move'
+                              title: 'How to move in four steps'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-tokens-prose-article-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 06ec68eb-3225-5417-b1fb-b1c37222522f
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#keep'
+                              title: 'What the guideline is still for'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-tokens-prose-article-i1-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1174bed3-41ca-591b-becd-d0923f48d008
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'mailto:?subject=From%20the%20APEX%20Creative%20journal'
+                              title: 'Share by email'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-tokens-prose-article-i1-i5
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d14a4880-231a-5399-a72f-7d8817976536
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="unread">The document nobody opens</h2><p>Every brand we have ever inherited came with a guideline. The handsome ones run past a hundred pages. They explain the clear space around the logo, the exact blue and the photographs the company admires. They took months to agree and were sent to everybody.</p><p>Then we ask to see the last ten things the company made. Most of them use a blue that is nearly right. Nobody rebelled. Someone was late, opened last month’s file and picked the color with the dropper. A guideline asks a busy person to stop, find a rule and obey it. That is three chances to carry on without it.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-tokens-prose-article-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ddef1130-d547-5904-97ad-78d6719b3a4e
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>One decision, stored once. The sign, the page and the phone all ask for the same blue.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-article-tokens-320ecc'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-tokens-prose-article-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 532561ce-969f-53af-82a4-6d8e2fdc7989
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="token">What a token is</h2><p>A design token is a decision with a name. Instead of writing that links are a certain blue, you store the blue once, call it “link color”, and have the website, the app and the slide template all ask for it by name. Nobody types the blue again.</p><p>The name is the useful half. “Blue 500” describes paint. “Link color” says what the paint is for, so a designer who wants to use it on a warning can tell at once that it is the wrong one. Change the value in one place and everything that asked for it changes too.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-tokens-prose-article-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8729aa43-2c36-5a96-b950-3a98dba10b3f
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="move">How to move in four steps</h2><ol><li><strong>Collect the last ten things you made.</strong> Ignore the document. Write down the colors, type sizes and spaces that are really in use.</li><li><strong>Name what repeats.</strong> If a value appears three times it is a decision. Give it a name that says what it does.</li><li><strong>Store each one once.</strong> Put the list where your developers already keep their code and your designers already keep their files.</li><li><strong>Delete the page.</strong> Each time a token goes live, remove the paragraph it replaced. The shrinking document is how everyone else can see it working.</li></ol><p>Start with ten. At Marrowgate Bank the first one was the button. There had been five designs for it, and after that there was one, because there was only one to ask for.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-tokens-prose-article-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4d120bcd-ab7c-5e65-af85-c5f1f563eddf
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="keep">What the guideline is still for</h2><p>Tokens cannot hold a point of view. They will not tell a writer how the company sounds when it apologizes, or a photographer why nobody in the pictures is laughing at a salad. Those things need sentences, and sentences need a reader.</p><p>So keep the guideline, and cut it to what only a person can judge: what you believe, how you speak, and six examples you are proud of. Ours usually end up at twelve pages. People read twelve pages.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-tokens-prose-article-i6
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 87b424c7-daea-5d61-b913-910ef3d6f0df
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<blockquote><p>A rule in a document needs someone to remember it. A rule in the code is already there when they arrive.</p>Priya Raman, Design Director, Digital Product</blockquote>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--quote hx-sc-intro-simple-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 13895692-d395-5cd6-85f5-e7b7911832e9
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Read next</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Everything in the journal'
+              options: {  }
+              target_uuid: 5f467991-a4fa-5688-8a27-34ec508148de
+              uri: 'internal:/journal'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 772abf75-2df3-5f1d-801b-54ade835eaec
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_cards_related
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 35fe56fc-3859-59e4-9030-6f5a7a45e414
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cb498cf3-35fa-5cea-adc2-53e11b060192
+                  bundle: modal_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_modal_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 01133d91-e097-56a0-93b7-fb93892ae591
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<ul><li><strong>What has to change</strong> The one thing you want people to do, buy or believe that they do not today.</li><li><strong>Who has to agree</strong> Everyone who can say no, so we can meet them in the first week.</li><li><strong>When it matters</strong> The date that cannot move, and what happens if it does.</li></ul>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-tokens-cta-brief-i1-i1
+                  pb_content_modal_button:
+                    -
+                      value: 'What to put in a brief'
+                  pb_content_modal_footer:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 677912b3-3e6b-5c79-860a-1326a2630d4f
+                          bundle: link_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-tokens-cta-brief-i1-i2
+                          pb_link_section_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: a92cc215-b3e3-5596-8088-abb268345bef
+                                  bundle: link_section_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_link_section_url:
+                                    -
+                                      title: 'Send a brief'
+                                      options: {  }
+                                      target_uuid: 2538776b-b64c-5140-bfb7-3921d945db7c
+                                      uri: 'internal:/contact-start-a-project'
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-article-tokens-cta-brief-i1-i2-i101
+                  pb_content_modal_title:
+                    -
+                      value: 'Three things a good brief says'
+                  pb_content_title:
+                    -
+                      value: 'Have a project?'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_animated_modal:
+                    -
+                      value: pb__animate_zoom
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-article-tokens-cta-brief-i1 pb-sl-modal pb-sl-modal--planes'
+                  pb_display_margin:
+                    -
+                      value: pb__margin
+                  pb_display_padding:
+                    -
+                      value: pb__padding_large
+                  pb_display_text:
+                    -
+                      value: '#ffffff'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 14667905-5137-5bae-9ba3-ae494e8c749a
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Tell us what you are trying to change and who has to believe it. We read new briefs on Monday and Thursday mornings and answer every one within a week.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Send a brief'
+                      options: {  }
+                      target_uuid: 2538776b-b64c-5140-bfb7-3921d945db7c
+                      uri: 'internal:/contact-start-a-project'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-tokens-cta-brief-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ad538f12-b50c-546f-8dda-bfd64846a62f
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_creative:creative-brief-bfe9f9'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-tokens-cta-brief-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__768
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  apex_summary:
+    -
+      value: 'A guideline asks people to choose the right blue. A design token makes it the only blue they can choose. Here is how to move from one to the other.'
+  field_meta_tags:
+    -
+      value: '{"description":"A guideline asks people to choose the right blue. A design token makes it the only blue they can choose. How to move from one to the other in four steps.","title":"The brand guideline is dead. Long live the design token."}'

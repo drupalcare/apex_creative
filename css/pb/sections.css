@@ -3727,3 +3727,10 @@ body .apex-page .apex-main .hx-pg-page-location .paragraphs-bundles.paragraphs-b
     padding-block: 0.575em;
   }
 }
+
+/* Round 70, no empty gaps: job page, the two-column section ends 120px above the closing band, as in the mockup. */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-page-job .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+    padding-block-end: 7.5rem;
+  }
+}
