@@ -444,6 +444,7 @@
 .hx-pg-home .hx-sc-features-grid-flip-boxes + .hx-sc-gallery-carousel-text-row.paragraphs-bundles.pb-sl {
   padding-block-start: 72px;
 }
+
 .hx-pg-home .hx-sc-gallery-carousel-text-row .pb-carousel__track-inner {
   padding-block: 48px;
 }
@@ -3013,6 +3014,7 @@ body .apex-page .apex-main :is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-
   padding-block-end: 8px;
   border-block-end: 1px solid var(--r-border);
 }
+
 @media (max-width: 61.99rem) {
   body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption .pb-hero__text-wrapper.pb-hero__text-wrapper {
     position: static;
