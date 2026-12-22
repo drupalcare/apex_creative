@@ -393,6 +393,20 @@
   background: var(--r-background) center / cover no-repeat;
 }
 
+/* The result's figure sits on the art, as in the mockup. */
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvj-fig {
+  margin: 0;
+  padding: 0.16em 0.22em 0.12em;
+  letter-spacing: -0.05em;
+  color: var(--r-heading);
+  background: var(--r-background);
+  font-family: var(--apex-font-heading);
+  font-size: clamp(3.5rem, 2rem + 5vw, 7rem);
+  font-weight: var(--apex-font-extrabold, 800);
+  line-height: 0.9;
+  border-start-end-radius: var(--apex-radius-lg);
+}
+
 .hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvj-text {
   grid-template-columns: 1fr;
   align-content: center;
@@ -789,11 +803,41 @@
 }
 
 @media (max-width: 61.99rem) {
-  main {
+  body:not(.path-admin) .apex-page main.apex-main__slot--content {
     --apex-text-base: 1.0625rem;
 
     font-size: var(--apex-text-base);
   }
+}
+
+/* Tinted bands bleed to the viewport edges; their background and box-shadow live in the scheme file. */
+.apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .hx-sc-intro-simple-quote,
+.apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .hx-sc-band-two-columns,
+.apex-page .hx-pg-project-tavrell .hx-sc-features-grid-icon-stats,
+.apex-page .hx-pg-project-tavrell .hx-sc-band-two-columns,
+.apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .hx-sc-band-two-columns,
+.apex-page .hx-pg-page-press .hx-sc-band-two-columns,
+.apex-page .hx-pg-service-brand .hx-sc-band-two-columns,
+.apex-page .hx-pg-about-studio .hx-sc-features-grid-figures,
+.apex-page .hx-pg-about-this-design .hx-sc-facts-widget-spec,
+.apex-page .hx-pg-landing-capabilities .hx-sc-facts-widget-steps,
+.apex-page .hx-pg-landing-capabilities .hx-sc-prose-simple:nth-child(4),
+.apex-page .hx-pg-landing-careers .hx-sc-prose-simple:nth-child(4),
+.apex-page .hx-pg-landing-careers .hx-sc-tabs-index,
+.apex-page .hx-pg-project-tavrell .hx-sc-prose-simple:nth-child(4),
+.apex-page .hx-pg-project-tavrell .hx-sc-tabs-index,
+.apex-page .hx-pg-guide-how-we-work .hx-sc-facts-widget-steps,
+.apex-page .hx-pg-guide-how-we-work .hx-sc-prose-simple,
+.apex-page .hx-pg-listing-services .hx-sc-links-link-quick-links,
+.apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .hx-sc-prose-simple:nth-child(2),
+.apex-page .hx-pg-page-press .hx-sc-prose-simple,
+.apex-page .hx-pg-page-press .hx-sc-rows-vvjf-figures,
+.apex-page .hx-pg-project-tavrell .hx-sc-prose-simple-pull-quote,
+.apex-page .hx-pg-about-this-design .hx-sc-intro-simple-essay,
+.apex-page .hx-pg-contact-start-a-project .hx-sc-band-two-columns:nth-child(4),
+.apex-page .hx-pg-listing-people .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-about-studio .hx-sc-prose-simple-action-band {
+  clip-path: inset(0 -100vmax);
 }
 
 .apex-page .vvj-pattern.vvj-pattern.vvj-pattern {
