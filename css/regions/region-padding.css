@@ -1,24 +1,13 @@
 /**
  * @file
- * APEX Creative: region padding the approved mockup leaves out.
- *
- * Moved here from the package theme settings on 2026-12-13: Hatchout locks region padding settings to the theme's
- * defaults (hatchout library/layout-rules.yml locked_settings, owner rule 2026-11-18), so the package may not set them.
- * Same result as the settings it replaces: APEX adds .apex-padding-inline-off / .apex-padding-block-off for them
- * (apex_theme partials/_footer-container.html.twig, _nav-primary.html.twig, _top-container.html.twig), which skips
- * apex_theme/css/layout/apex-layout.css:173-181. Layer apex.subtheme comes after apex.layout, so these win.
+ * APEX Creative: extra region padding.
  */
 
 @layer apex.subtheme {
-  /* Pages whose body is a list of sections on a content type other than the section page (locations, people, events):
-     APEX pads the main container and its content slot both, so these pages sat one gutter further in than the
-     mockup's single page gutter (mockups/view/creative/v001, measured 2026-12-13). The content slot keeps its padding;
-     the container's is removed. */
   body:not(.page-node-type-pb-content) .apex-main:has(.node.apex-ct-sections, .node--view-mode-full > .node__content > .paragraphs-bundles:first-child) > .apex-main__inner {
     padding: 0;
   }
 
-  /* The footer columns have no padding of their own; the footer row carries the 48px above and below and 32px between columns, as the mockup's footer grid does. */
   .apex-footer__slot-inner--1,
   .apex-footer__slot-inner--2,
   .apex-footer__slot-inner--3 {
@@ -30,7 +19,6 @@
     padding-block: var(--apex-px48);
   }
 
-  /* The footer menu row and the copyright row have 14px above and below their 26px line (54px), as in the mockup. */
   .apex-nav-footer__inner,
   .apex-copyright__inner {
     padding-block: var(--apex-px14);

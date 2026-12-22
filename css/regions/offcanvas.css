@@ -1,15 +1,9 @@
 /**
  * @file
  * APEX Creative: the "Menu" button and the full Index in the off-canvas panel.
- *
- * Source: the approved mockup, mockups/view/creative/v001/home.html (.menu-btn,
- * .idx__list). Layout and type only; colors are in
- * css/scheme/apex_creative-scheme.css (CSS-87).
- * The words on the buttons come from this theme's partials (partials/).
  */
 
 @layer apex.subtheme {
-  /* "Menu" and "Close": bold words on a 3px underline, 44px high, in the header and at the top of the Index alike. */
   :is(.apex-header__utility, .apex-offcanvas) .apex-creative-menu-button {
     inline-size: auto;
     block-size: auto;
@@ -24,9 +18,6 @@
     line-height: var(--apex-leading-tight);
   }
 
-  /* The Index fills the screen, as the mockup's dialog does: the off-canvas
-     width settings stop at 1000px, so the panel's own width variables are set
-     to the full viewport here. */
   .apex-offcanvas {
     --apex-offcanvas-width-sm-min: 100vw;
     --apex-offcanvas-width-sm-max: 100vw;
@@ -34,9 +25,6 @@
     --apex-offcanvas-width-lg-max: 100vw;
   }
 
-  /* The Index's top row is 76px: "Close" at the end, 16px from the top, the
-     "Index" title at the start of the same row in 17px bold, as in the mockup
-     (.idx__top min-height 76px). The sections start under it. */
   .apex-offcanvas .apex-offcanvas__inner {
     padding-block-start: var(--apex-px16);
   }
@@ -63,8 +51,6 @@
     line-height: var(--apex-leading-tight);
   }
 
-  /* The Index (templates/navigation/menu--main.html.twig): every section on
-     its own line under a rule, its pages open in a row beside it. */
   .apex-creative-index,
   .apex-creative-index__pages {
     margin: 0;
@@ -93,7 +79,6 @@
     line-height: 1.1;
   }
 
-  /* Section icons 20px, 18px before the name, as in the mockup (.idx__list > li > a, [data-icon]::before). */
   .apex-creative-index__section > .apex-creative-index__link :is(.apex-menu__icon, .apex-menu__icon svg) {
     inline-size: 1.25rem;
     block-size: 1.25rem;

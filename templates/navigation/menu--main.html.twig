@@ -1,28 +1,7 @@
 {#
 /**
  * @file
- * APEX Creative: the main menu as the full-screen Index.
- *
- * Used by the off-canvas "Index" block (core menu block, every item
- * expanded). Each section's pages sit open beside it, as in the mockup, so
- * there are no fold buttons and no script. Icons come from apex_menu_icon's
- * preprocess (item.icon); the icon is decorative and the title names the link.
- *
- * Index preview (feature CR2, library apex_creative/index_preview): each
- * section carries its page count in data-index-count, and one empty,
- * aria-hidden preview box follows the list. On wide screens
- * js/index-preview.js writes the section's name and page count into it while
- * the pointer or focus is on that section. Without JavaScript the box stays
- * empty and hidden, and the Index is as before.
- *
- * Available variables:
- * - menu_name: The machine name of the menu.
- * - items: A nested list of menu items. Each item contains:
- *   - attributes: HTML attributes for the menu item.
- *   - below: The menu item child items.
- *   - title: The menu link title.
- *   - url: The menu link URL, instance of \Drupal\Core\Url.
- *   - icon: Optional icon data (svg, width, height, color).
+ * APEX Creative: the main menu as the full-screen Index, every item expanded, with no script needed.
  */
 #}
 {% import _self as menus %}

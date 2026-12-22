@@ -1,15 +1,6 @@
 /**
  * @file
- * APEX Creative: the Index typographic preview (feature CR2).
- *
- * In the full-screen Index (templates/navigation/menu--main.html.twig), when
- * the pointer or keyboard focus is on a section, its name and page count are
- * shown in large type in the preview box that follows the list, like a wall
- * label in a gallery. The box is aria-hidden: link names are unchanged and
- * screen readers read the Index as before. Wide screens only (the APEX "l"
- * breakpoint, 62rem); on narrow screens and without JavaScript the box stays
- * empty and hidden. The fade uses --apex-duration-normal, which APEX sets to
- * 0ms for reduced motion.
+ * APEX Creative: shows a section's name and page count in the Index preview on wide screens.
  *
  * @requires core/drupal
  * @requires core/once
@@ -114,7 +105,6 @@
             section.addEventListener('pointerenter', () => show(section));
           });
 
-          // Leaving the list returns to the focused section, if any.
           list.addEventListener('pointerleave', () => {
             const focused = sectionOf(document.activeElement);
             if (focused && list.contains(focused)) {
@@ -135,8 +125,7 @@
             }
           });
 
-          // Escape hides the preview. The event is not stopped, so whatever
-          // closes the Index on Escape still gets it.
+          // The event is not stopped, so Escape still closes the Index.
           list.addEventListener('keydown', (event) => {
             if (event.key === 'Escape') {
               clear();

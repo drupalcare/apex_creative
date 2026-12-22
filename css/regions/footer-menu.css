@@ -1,19 +1,14 @@
 /**
  * @file
- * APEX Creative: the footer menu row (the nav_footer region), layout only.
- *
- * Source: the approved mockup, mockups/view/creative/v001/home.html.
- * Verdicts (CSS-10): SUB; APEX has no setting for the row spacing.
+ * APEX Creative: the footer menu row, layout only.
  */
 
 @layer apex.subtheme {
-  /* One row from the left, 24px between links and 4px between wrapped rows, as in the mockup. */
   .hx-sc-menu-block-footer-menu .apex-menu__menubar {
     justify-content: flex-start;
     gap: var(--apex-px4) var(--apex-px24);
   }
 
-  /* Links: 17px regular (the current page too), 26px line, no side padding, 8px between icon and label, labels underlined, as in the mockup. */
   .hx-sc-menu-block-footer-menu .apex-menu__link {
     gap: var(--apex-px8);
     padding: 0;
@@ -27,7 +22,6 @@
     line-height: inherit;
   }
 
-  /* Menu icons 20px with no extra space after them (the link gap sets it), as in the mockup. */
   .hx-sc-menu-block-footer-menu .apex-menu__icon {
     inline-size: calc(var(--apex-px12) + var(--apex-px8));
     block-size: calc(var(--apex-px12) + var(--apex-px8));

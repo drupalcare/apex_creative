@@ -1,11 +1,9 @@
 /**
  * @file
  * APEX Creative: the breadcrumb row on inner pages, layout and type only.
- * Values from the mockup's own breadcrumb rules (hatchout_eggs/mockups/sites/c/creative/_work, every inner page).
  */
 
 @layer apex.subtheme {
-  /* A line above and below, 16px text, 44px link rows, 18px separators 8px apart, as in the mockup. */
   .apex-breadcrumb {
     border-block: var(--apex-border-thin) solid var(--r-border);
   }
@@ -30,7 +28,6 @@
     block-size: calc(var(--apex-px16) + var(--apex-px2));
   }
 
-  /* The row is as tall as its links: no padding above or below, as in the mockup. */
   .apex-breadcrumb > .apex-container__inner {
     padding-block: 0;
   }

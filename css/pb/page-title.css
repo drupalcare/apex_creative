@@ -1,59 +1,43 @@
 /* cspell:ignore pagehead */
 /**
  * @file
- * APEX Creative: the page heading (h1) of inner pages built from Paragraphs Bundles sections, drawn as in the mockup.
- *
- * Source: the approved mockup, mockups/view/creative/v001/*.html: `.hero h1` (3rem to 5.5rem, 800, 0.98 line),
- * `.lead .pb-simple h1` (2.75rem to 6.5rem; 3rem to 8rem on listing-people), `.split h1` on listing-work (4rem to
- * 8.5rem, 0.95 line), `.in .pb-sl-text--essay h1` on article (2.5rem to 4.5rem, 1 line) and `.sys h1.sys__title` on
- * the system pages (2.1rem to 3.2rem, 1.1 line, the same on all 12 sites).
- * Outside any cascade layer: apex_patterns sets these titles outside any layer (css/pb-sl-base.css at 0,3,0,
- * css/pb-sl-two-col.css at 0,5,0), so a layered rule loses whatever its specificity (measured on hx-creative.test
- * 2026-12-13). Each selector names `.paragraphs-bundles` and the section's own class (CSS-88 exception for css/pb/).
+ * APEX Creative: the page heading of inner pages built from Paragraphs Bundles sections.
  */
 
-/* Listing and page heads (services, rows, locations, press, job): the lede section. */
 .paragraphs-bundles.pb-sl.hx-sc-intro-simple-lede h1.pb-content__title {
   font-size: clamp(2.75rem, 1.6rem + 5vw, 6.5rem);
   font-weight: 800;
   line-height: 0.98;
 }
 
-/* The people listing uses the largest lede. */
 .hx-pg-listing-people .paragraphs-bundles.pb-sl.hx-sc-intro-simple-lede h1.pb-content__title {
   font-size: clamp(3rem, 1.6rem + 6vw, 8rem);
 }
 
-/* The work listing head (two columns; apex_patterns css/pb-sl-two-col.css sets this title at 0,5,0). */
+/* Beats the two-column pattern's title rule (0,5,0) with a doubled class. */
 .hx-pg-listing-work .paragraphs-bundles.pb-sl-two-col .pb-simple__inner h1.pb-content__title.pb-content__title {
   font-size: clamp(4rem, 2rem + 7vw, 8.5rem);
   font-weight: 800;
   line-height: 0.95;
 }
 
-/* Hero heads (service, studio location): the mockup's `.hero h1`. apex_patterns css/pb-sl-hero.css sets this title at
-   0,4,0 and css/patterns/pb-sl-hero/pb-sl-hero--caption.css likewise. */
+/* Beats apex_patterns, which sets this title at 0,4,0. */
 .paragraphs-bundles:is(.hx-sc-hero-left-panel, .hx-sc-hero-caption) .pb-hero__text-inner h1.pb-content__title {
   font-size: clamp(3rem, 1.6rem + 4.2vw, 5.5rem);
   font-weight: 800;
   line-height: 0.98;
 }
 
-/* Person head (portrait beside the text, two columns): the same `.hero h1` size. */
 .paragraphs-bundles.pb-sl-two-col .paragraphs-bundles.hx-it-content-page-person-team-person-i2 h1.pb-content__title {
   font-size: clamp(3rem, 1.6rem + 4.2vw, 5.5rem);
   font-weight: 800;
   line-height: 0.98;
 }
 
-/* Masthead hero head (capabilities): mockup capabilities.html
-   `.paragraphs-bundles.pb-hero.pb-pattern--hero-masthead .pb-content__title`, 3rem to 8rem (112px at 1440, 49px at 390). */
 .apex-main .paragraphs-bundles.pb-hero.pb-pattern--hero-masthead .pb-hero__text-inner h1.pb-content__title.pb-content__title {
   font-size: clamp(3rem, 1.6rem + 6vw, 8rem);
 }
 
-/* Below 62rem the mockup lowers the floor of the left-panel and person heads to 2.75rem (the caption head keeps 3rem) (`@media (max-width:61.99rem) .hero h1`,
-   clamp(2.75rem, 1.6rem + 4.2vw, 4.5rem); 44px at 390). */
 @media (max-width: 61.99rem) {
   .paragraphs-bundles.hx-sc-hero-left-panel .pb-hero__text-inner h1.pb-content__title,
   .paragraphs-bundles.pb-sl-two-col .paragraphs-bundles.hx-it-content-page-person-team-person-i2 h1.pb-content__title {
@@ -61,27 +45,22 @@
   }
 }
 
-/* Article heads (Essay pattern placed in the hero region, where APEX scales every h1). */
 .paragraphs-bundles.pb-sl.pb-sl-text--essay h1.pb-content__title {
   font-size: clamp(2.5rem, 1.4rem + 3.4vw, 4.5rem);
   font-weight: 800;
   line-height: 1;
 }
 
-/* The system pages (page not found, site map). */
 :is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-page-not-found) .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro h1.pb-content__title {
   font-size: clamp(2.1rem, 1.6rem + 2vw, 3.2rem);
   line-height: 1.1;
 }
 
-/* The journal: size already the mockup's; its line is 1 (76px on 76px). */
 .paragraphs-bundles.hx-sc-rows-views-gazette h1.pb-content__title {
   line-height: 1;
 }
 
-/* The questions page keeps its title in the page title region; the mockup draws it at the people-listing size
-   (how-we-work-faq.html `.page-h1`: 3rem to 8rem, 800, 0.98 line). APEX sizes that title from --apex-title-sm and
-   --apex-title-lg with a rule outside any layer, so the size goes through those two values. */
+/* APEX sets this title size in a rule outside any cascade layer, so it is set through the two custom properties. */
 .hx-pg-guide-how-we-work .apex-title {
   --apex-title-sm: clamp(3rem, 1.6rem + 6vw, 8rem);
   --apex-title-lg: clamp(3rem, 1.6rem + 6vw, 8rem);

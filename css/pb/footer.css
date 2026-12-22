@@ -1,27 +1,19 @@
 /**
  * @file
- * APEX Creative: the footer text blocks made from Paragraphs Bundles sections (brand text, email, studios).
- *
- * Outside any layer because Paragraphs Bundles styles its paragraphs, links and icons outside the layers
- * (website rule CSS-88). Every selector is scoped with the footer block class.
- * Source: the approved mockup, mockups/view/creative/v001/home.html (the footer block, .foot).
+ * APEX Creative: the footer text blocks made from Paragraphs Bundles sections.
  */
 
-/* The brand text block: no section-head flex or bottom space (the home page section-head rule in sections.css reaches here too). */
 .apex-footer :is(.hx-sc-footer-block-block-footer-first-one, .hx-sc-footer-block-block-footer-third-one) .hx-sc-prose-simple .pb-content__full {
   display: block;
   margin: 0;
 }
 
-/* Footer text: 17px lines of 1.55, no paragraph margins, as in the mockup (26px for one line). */
 .apex-footer :is(.hx-sc-footer-block-block-footer-first-one, .hx-sc-footer-block-block-footer-third-one) :is(p, .pb-icon p) {
   margin: 0;
   font-size: inherit;
   line-height: 1.55;
 }
 
-/* The logo, 44x48, at the start of the name line and 12px before the name, as in the mockup brand link (.brand img, gap
- * 12px). It lies over the line, out of the flow, so the block keeps the mockup's spacing. */
 .apex-footer .hx-sc-footer-block-block-footer-first-one {
   position: relative;
 }
@@ -49,7 +41,6 @@
   padding-inline-start: 56px;
 }
 
-/* The site name line: 22px bold, 48px high, no underline, as in the mockup brand link. */
 .apex-footer .hx-sc-footer-block-block-footer-first-one .hx-sc-prose-simple p:first-child a {
   display: inline-flex;
   align-items: center;
@@ -61,12 +52,10 @@
   line-height: 1;
 }
 
-/* 16px between the name line and the sentence under it, as in the mockup. */
 .apex-footer .hx-sc-footer-block-block-footer-first-one .hx-sc-prose-simple p + p {
   margin-block-start: var(--apex-px16);
 }
 
-/* The studios heading: 20px bold with 12px under it, not the 56px home page section head, as in the mockup (.foot h2). */
 .apex-footer .hx-sc-footer-block-block-footer-third-one .hx-sc-prose-simple.paragraphs-bundles .pb-simple__inner h2 {
   margin: 0 0 var(--apex-px12);
   letter-spacing: -0.025em;
@@ -77,7 +66,6 @@
   line-height: 1.06;
 }
 
-/* An icon line: the icon sits 20px wide at the start of the first line (the link), the text lines below start at the edge, as in the mockup. */
 .apex-footer :is(.hx-sc-footer-block-block-footer-first-one, .hx-sc-footer-block-block-footer-third-one) .pb-icon .pb-content__full {
   position: relative;
   min-block-size: 0;
@@ -103,13 +91,11 @@
   font-size: calc(var(--apex-px12) + var(--apex-px8));
 }
 
-/* The icon line starts at the left edge and fills the column (the section aligns it to the middle by default). */
 .apex-footer :is(.hx-sc-footer-block-block-footer-first-one, .hx-sc-footer-block-block-footer-third-one) .pb-icon .pb-icon__inner {
   align-items: flex-start;
   justify-content: flex-start;
 }
 
-/* The first link of an icon line is 44px high with 8px after the icon, as in the mockup. */
 .apex-footer :is(.hx-sc-footer-block-block-footer-first-one, .hx-sc-footer-block-block-footer-third-one) .pb-icon .field a:first-child {
   display: inline-flex;
   align-items: center;
@@ -117,7 +103,6 @@
   padding-inline-start: calc(var(--apex-px16) + var(--apex-px12));
 }
 
-/* On a phone the studios stack with 14px between them, as in the mockup. */
 @media (max-width: 61.99rem) {
   .apex-footer .hx-sc-footer-block-block-footer-third-one .pb-icon + .pb-icon {
     margin-block-start: var(--apex-px14);
