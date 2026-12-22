@@ -183,11 +183,11 @@
 
 /* Band grounds of the inner pages (round 19), generated from the mockups by lead_tones.py: the colors each band draws,
    as the region's own roles on that section; the ground runs to both screen edges. */
-.apex-page .hx-pg-article-tokens .hx-sc-intro-simple-quote,
-.apex-page .hx-pg-article-tokens .hx-sc-band-two-columns,
+.apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .hx-sc-intro-simple-quote,
+.apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .hx-sc-band-two-columns,
 .apex-page .hx-pg-project-tavrell .hx-sc-features-grid-icon-stats,
 .apex-page .hx-pg-project-tavrell .hx-sc-band-two-columns,
-.apex-page .hx-pg-page-person .hx-sc-band-two-columns,
+.apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .hx-sc-band-two-columns,
 .apex-page .hx-pg-page-press .hx-sc-band-two-columns,
 .apex-page .hx-pg-service-brand .hx-sc-band-two-columns,
 .apex-page .hx-pg-about-studio .hx-sc-features-grid-figures {
@@ -219,7 +219,7 @@
 .apex-page .hx-pg-guide-how-we-work .hx-sc-facts-widget-steps,
 .apex-page .hx-pg-guide-how-we-work .hx-sc-prose-simple,
 .apex-page .hx-pg-listing-services .hx-sc-links-link-quick-links,
-.apex-page .hx-pg-page-person .hx-sc-prose-simple:nth-child(2),
+.apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .hx-sc-prose-simple:nth-child(2),
 .apex-page .hx-pg-page-press .hx-sc-prose-simple,
 .apex-page .hx-pg-page-press .hx-sc-rows-vvjf-figures {
   --r-background: #1d2327;

@@ -155,11 +155,11 @@
   padding: 48px 0 0;
 }
 
-body:is(.hx-pg-about-this-design, .hx-pg-page-job, .hx-pg-page-location, .hx-pg-page-person) .apex-main .pb-sl-widget--spec .apex-wg-definition-list__title {
+body:is(.hx-pg-about-this-design, .hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago, .hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland, .hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .apex-main .pb-sl-widget--spec .apex-wg-definition-list__title {
   margin-bottom: 20px;
 }
 
-body.hx-pg-article-tokens .apex-main .pb-sl-two-col--sticky-aside .pb-image p {
+body:is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .apex-main .pb-sl-two-col--sticky-aside .pb-image p {
   max-width: none;
   padding: 10px 0;
 }
@@ -278,26 +278,26 @@ body.hx-pg-home .apex-main .pb-image:is(.hx-sc-features-grid-flip-boxes, .hx-sc-
 }
 
 @media (min-width: 62rem) {
-  body:is(.hx-pg-listing-articles, .hx-pg-listing-locations, .hx-pg-listing-people, .hx-pg-listing-services, .hx-pg-page-job, .hx-pg-page-press) .apex-main .pb-content__full:is(.hx-sc-intro-simple-lede, .hx-sc-intro-simple-lede *) {
+  body:is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-listing-locations, .hx-pg-listing-people, .hx-pg-listing-services, .hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago, .hx-pg-page-press) .apex-main .pb-content__full:is(.hx-sc-intro-simple-lede, .hx-sc-intro-simple-lede *) {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: end;
     gap: 64px;
   }
 
-  body:is(.hx-pg-page-job, .hx-pg-page-press) .apex-main .pb-sl-two-col--sticky-aside.paragraphs-bundles .pb-two-columns {
+  body:is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago, .hx-pg-page-press) .apex-main .pb-sl-two-col--sticky-aside.paragraphs-bundles .pb-two-columns {
     gap: clamp(24px, 4vw, 64px);
   }
 }
 
-body.hx-pg-page-job .apex-main .pb-sl-two-col--sticky-aside .pb-col-left .pb-svg--art {
+body:is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .apex-main .pb-sl-two-col--sticky-aside .pb-col-left .pb-svg--art {
   display: block;
   aspect-ratio: 1;
   overflow: hidden;
   border-radius: var(--apex-radius-lg);
 }
 
-body.hx-pg-page-person .apex-main .paragraphs-bundles:is(.hx-sc-features-two-columns-picture-text, .hx-sc-features-two-columns-picture-text *) .pb-two-columns {
+body:is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .apex-main .paragraphs-bundles:is(.hx-sc-features-two-columns-picture-text, .hx-sc-features-two-columns-picture-text *) .pb-two-columns {
   gap: clamp(24px, 5vw, 88px);
   align-items: center;
 }

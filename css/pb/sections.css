@@ -787,31 +787,31 @@
 
 /* Studio page (Chicago): the mockup puts "Find us" (one third) beside "Who is here" and its link (two thirds), 72px apart, from 62rem, inside 72px bands; the package ships them as separate sections, so the node article is the grid that places them. */
 @media (min-width: 62rem) {
-  .node.hx-pg-page-location {
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
     column-gap: 4.5rem;
     inline-size: 100%;
   }
 
-  .node.hx-pg-page-location > .paragraphs-bundles {
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) > .paragraphs-bundles {
     grid-column: 1 / -1;
   }
 
-  .node.hx-pg-page-location > .paragraphs-bundles.pb-sl.hx-sc-hero-caption {
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) > .paragraphs-bundles.pb-sl.hx-sc-hero-caption {
     min-block-size: 47rem; /* the mockup hero is 752px, caption at its foot */
     padding-block: 0; /* no band padding above or below */
   }
 
   /* The mockup's "Find us" sheet: terms (140px) beside values, 22px above and below each row, a rule under each, 56px headings. */
-  .node.hx-pg-page-location .hx-sc-hero-caption + .hx-sc-prose-simple dl {
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .hx-sc-hero-caption + .hx-sc-prose-simple dl {
     display: grid;
     grid-template-columns: 8.75rem minmax(0, 1fr);
     margin-block: 0;
   }
 
-  .node.hx-pg-page-location .hx-sc-hero-caption + .hx-sc-prose-simple dt,
-  .node.hx-pg-page-location .hx-sc-hero-caption + .hx-sc-prose-simple dd {
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .hx-sc-hero-caption + .hx-sc-prose-simple dt,
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .hx-sc-hero-caption + .hx-sc-prose-simple dd {
     margin: 0;
     border-block-end: 1px solid var(--r-border);
     font-size: 1.125rem;
@@ -819,38 +819,38 @@
     padding-block: 1.375rem;
   }
 
-  .node.hx-pg-page-location .hx-sc-hero-caption + .hx-sc-prose-simple dt {
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .hx-sc-hero-caption + .hx-sc-prose-simple dt {
     font-weight: 600;
   }
 
-  .node.hx-pg-page-location .hx-sc-hero-caption + .hx-sc-prose-simple .pb-content__title,
-  .node.hx-pg-page-location .hx-sc-cards-card-pair .pb-content__title,
-  .node.hx-pg-page-location .paragraphs-bundles.paragraph--type--simple-bundle.hx-sc-prose-simple-action-band .pb-content__title {
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .hx-sc-hero-caption + .hx-sc-prose-simple .pb-content__title,
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .hx-sc-cards-card-pair .pb-content__title,
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .paragraphs-bundles.paragraph--type--simple-bundle.hx-sc-prose-simple-action-band .pb-content__title {
     margin-block-end: 1.25rem;
     font-size: 3.5rem;
     line-height: 1.06;
   }
 
-  .node.hx-pg-page-location > .hx-sc-hero-caption + .paragraphs-bundles.hx-sc-prose-simple {
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) > .hx-sc-hero-caption + .paragraphs-bundles.hx-sc-prose-simple {
     grid-row: 2 / span 2;
     grid-column: 1;
     align-self: start;
     padding-block: 4.5rem 0;
   }
 
-  .node.hx-pg-page-location > .paragraphs-bundles.pb-sl.hx-sc-cards-card-pair {
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) > .paragraphs-bundles.pb-sl.hx-sc-cards-card-pair {
     grid-row: 2;
     grid-column: 2;
     padding-block: 4.5rem 0;
   }
 
-  .node.hx-pg-page-location > .hx-sc-cards-card-pair + .paragraphs-bundles.hx-sc-prose-simple {
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) > .hx-sc-cards-card-pair + .paragraphs-bundles.hx-sc-prose-simple {
     grid-row: 3;
     grid-column: 2;
     padding-block: 0 4.5rem;
   }
 
-  .node.hx-pg-page-location > .paragraphs-bundles.hx-sc-prose-simple-action-band {
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) > .paragraphs-bundles.hx-sc-prose-simple-action-band {
     grid-row: 4;
     margin-block: 0 4.5rem;
   }
@@ -889,7 +889,7 @@
 /* Section spacing and heads of the inner pages (round 19), generated from the mockups by lead_tones.py.
    Each section starts and ends at the distance its mockup section has. */
 .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
-.apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption,
+.apex-page :is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption,
 .apex-page .hx-pg-service-brand .paragraphs-bundles.hx-sc-faq-accordion-timeline.hx-sc-faq-accordion-timeline.hx-sc-faq-accordion-timeline {
   padding-block-end: 0;
 }
@@ -904,7 +904,7 @@
   padding-block-end: 1rem;
 }
 
-.apex-page .hx-pg-article-tokens .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
+.apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
 .apex-page .hx-pg-project-tavrell .paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats {
   padding-block-end: 1.5rem;
 }
@@ -917,9 +917,9 @@
 .apex-page .hx-pg-project-tavrell .paragraphs-bundles.hx-sc-tabs-index.hx-sc-tabs-index.hx-sc-tabs-index,
 .apex-page .hx-pg-landing-capabilities .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
 .apex-page .hx-pg-project-tavrell .paragraphs-bundles.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet,
-.apex-page .hx-pg-page-job .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-listing-people .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-page-press .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
 .apex-page .hx-pg-about-studio .paragraphs-bundles.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet,
 .apex-page .hx-pg-about-studio .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band {
@@ -935,29 +935,29 @@
 .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-tabs-index.hx-sc-tabs-index.hx-sc-tabs-index,
 .apex-page .hx-pg-landing-capabilities .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead,
 .apex-page .hx-pg-project-tavrell .paragraphs-bundles.hx-sc-facts-widget-compare.hx-sc-facts-widget-compare.hx-sc-facts-widget-compare,
-.apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+.apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
   padding-block-end: 3.5rem;
 }
 
-.apex-page .hx-pg-page-job .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
-.apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) {
+.apex-page :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
+.apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) {
   padding-block-end: 4rem;
 }
 
 .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes,
-.apex-page .hx-pg-article-tokens .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest,
+.apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest,
 .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-features-grid-entries.hx-sc-features-grid-entries.hx-sc-features-grid-entries,
 .apex-page .hx-pg-contact-start-a-project .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
 .apex-page .hx-pg-listing-people .paragraphs-bundles.hx-sc-features-grid-shaped.hx-sc-features-grid-shaped.hx-sc-features-grid-shaped,
-.apex-page .hx-pg-listing-articles .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
+.apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements) .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
 .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
-.apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-features-grid-entries.hx-sc-features-grid-entries.hx-sc-features-grid-entries,
+.apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.hx-sc-features-grid-entries.hx-sc-features-grid-entries.hx-sc-features-grid-entries,
 .apex-page .hx-pg-service-brand .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing,
 .apex-page .hx-pg-service-brand .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes {
   padding-block-end: 5rem;
 }
 
-.apex-page .hx-pg-article-tokens .paragraphs-bundles.hx-sc-intro-simple-quote.hx-sc-intro-simple-quote.hx-sc-intro-simple-quote,
+.apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-intro-simple-quote.hx-sc-intro-simple-quote.hx-sc-intro-simple-quote,
 .apex-page .hx-pg-project-tavrell .paragraphs-bundles.hx-sc-hero-coverline.hx-sc-hero-coverline.hx-sc-hero-coverline {
   padding-block-end: 6rem;
 }
@@ -977,9 +977,9 @@
 .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
 .apex-page .hx-pg-listing-case-studies .paragraphs-bundles.hx-sc-tabs-index.hx-sc-tabs-index.hx-sc-tabs-index,
 .apex-page .hx-pg-listing-work .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
-.apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
-.apex-page .hx-pg-article-tokens .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest,
-.apex-page .hx-pg-article-tokens .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
+.apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest,
+.apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
 .apex-page .hx-pg-landing-capabilities .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
 .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
 .apex-page .hx-pg-project-tavrell .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
@@ -989,11 +989,11 @@
 .apex-page .hx-pg-guide-how-we-work .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
 .apex-page .hx-pg-landing-journal .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
 .apex-page .hx-pg-listing-case-studies .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
-.apex-page .hx-pg-listing-articles .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
+.apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
 .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
 .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes,
-.apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair,
-.apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
+.apex-page :is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair,
+.apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
 .apex-page .hx-pg-page-press .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
 .apex-page .hx-pg-service-brand .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes,
 .apex-page .hx-pg-service-brand .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
@@ -1021,7 +1021,7 @@
 .apex-page .hx-pg-project-tavrell .paragraphs-bundles.hx-sc-tabs-index.hx-sc-tabs-index.hx-sc-tabs-index,
 .apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
 .apex-page .hx-pg-contact-start-a-project .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
-.apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-features-grid-entries.hx-sc-features-grid-entries.hx-sc-features-grid-entries {
+.apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.hx-sc-features-grid-entries.hx-sc-features-grid-entries.hx-sc-features-grid-entries {
   padding-block-start: 2rem;
 }
 
@@ -1031,19 +1031,19 @@
 .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(10),
 .apex-page .hx-pg-landing-capabilities .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(5),
 .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
-.apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
+.apex-page :is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
 .apex-page .hx-pg-page-press .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
-.apex-page .hx-pg-article-tokens .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
+.apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
 .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(4),
 .apex-page .hx-pg-project-tavrell .paragraphs-bundles.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet,
 .apex-page .hx-pg-project-tavrell .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(4),
-.apex-page .hx-pg-page-job .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-landing-journal .paragraphs-bundles.hx-sc-links-link-more.hx-sc-links-link-more.hx-sc-links-link-more,
 .apex-page .hx-pg-listing-people .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-listing-articles .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
+.apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements) .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
 .apex-page .hx-pg-listing-work .paragraphs-bundles.hx-sc-rows-vvjb-switchboard.hx-sc-rows-vvjb-switchboard.hx-sc-rows-vvjb-switchboard,
-.apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
+.apex-page :is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
 .apex-page .hx-pg-service-brand .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
 .apex-page .hx-pg-about-studio .paragraphs-bundles.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet,
 .apex-page .hx-pg-about-studio .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3) {
@@ -1057,8 +1057,8 @@
   padding-block-start: 3rem;
 }
 
-.apex-page .hx-pg-page-job .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
-.apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) {
+.apex-page :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
+.apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) {
   padding-block-start: 3.5rem;
 }
 
@@ -1072,17 +1072,17 @@
   padding-block-start: 4rem;
 }
 
-.apex-page .hx-pg-page-job .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede,
+.apex-page :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede,
 .apex-page .hx-pg-listing-locations .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede,
 .apex-page .hx-pg-listing-people .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede,
-.apex-page .hx-pg-listing-articles .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede,
+.apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements) .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede,
 .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede,
 .apex-page .hx-pg-page-press .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede {
   padding-block-start: 4.5rem;
 }
 
-.apex-page .hx-pg-article-tokens .paragraphs-bundles.hx-sc-intro-simple-quote.hx-sc-intro-simple-quote.hx-sc-intro-simple-quote,
-.apex-page .hx-pg-article-tokens .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+.apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-intro-simple-quote.hx-sc-intro-simple-quote.hx-sc-intro-simple-quote,
+.apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
 .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
 .apex-page .hx-pg-service-brand .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(7) {
   padding-block-start: 5rem;
@@ -1101,13 +1101,13 @@
 }
 
 @media (min-width: 62rem) {
-  .apex-page .hx-pg-article-tokens .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
+  .apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-project-tavrell .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
-  .apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
+  .apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-page-press .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-service-brand .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-landing-capabilities .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead,
-  .apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
+  .apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
   .apex-page .hx-pg-landing-journal .paragraphs-bundles.hx-sc-tabs-index.hx-sc-tabs-index.hx-sc-tabs-index {
     padding-block-end: 0;
   }
@@ -1115,7 +1115,7 @@
   .apex-page .hx-pg-project-tavrell .paragraphs-bundles.hx-sc-tabs-index.hx-sc-tabs-index.hx-sc-tabs-index,
   .apex-page .hx-pg-landing-journal .paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette,
   .apex-page .hx-pg-listing-work .paragraphs-bundles.hx-sc-rows-vvjb-switchboard.hx-sc-rows-vvjb-switchboard.hx-sc-rows-vvjb-switchboard,
-  .apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+  .apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
     padding-block-end: 1rem;
   }
 
@@ -1123,18 +1123,18 @@
   .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(7),
   .apex-page .hx-pg-landing-capabilities .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(4),
   .apex-page .hx-pg-guide-how-we-work .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
-  .apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(4),
+  .apex-page :is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(4),
   .apex-page .hx-pg-about-studio .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(6) {
     padding-block-end: 1.5rem;
   }
 
-  .apex-page .hx-pg-article-tokens .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
+  .apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
   .apex-page .hx-pg-landing-capabilities .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-guide-how-we-work .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-landing-journal .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-listing-case-studies .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
-  .apex-page .hx-pg-listing-articles .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
+  .apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-service-brand .paragraphs-bundles.hx-sc-faq-accordion-timeline.hx-sc-faq-accordion-timeline.hx-sc-faq-accordion-timeline,
   .apex-page .hx-pg-about-studio .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns {
@@ -1163,9 +1163,9 @@
 
   .apex-page .hx-pg-landing-capabilities .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
   .apex-page .hx-pg-project-tavrell .paragraphs-bundles.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet,
-  .apex-page .hx-pg-page-job .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-listing-people .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
-  .apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page :is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-page-press .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
   .apex-page .hx-pg-page-press .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
   .apex-page .hx-pg-about-studio .paragraphs-bundles.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet,
@@ -1173,7 +1173,7 @@
     padding-block-end: 4.5rem;
   }
 
-  .apex-page .hx-pg-article-tokens .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest {
+  .apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest {
     padding-block-end: 5rem;
   }
 
@@ -1185,15 +1185,15 @@
     padding-block-end: 6rem;
   }
 
-  .apex-page .hx-pg-article-tokens .paragraphs-bundles.hx-sc-intro-simple-quote.hx-sc-intro-simple-quote.hx-sc-intro-simple-quote,
+  .apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-intro-simple-quote.hx-sc-intro-simple-quote.hx-sc-intro-simple-quote,
   .apex-page .hx-pg-guide-how-we-work .paragraphs-bundles.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo {
     padding-block-end: 7rem;
   }
 
   .apex-page .hx-pg-contact-start-a-project .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
-  .apex-page .hx-pg-listing-articles .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
+  .apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements) .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
   .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
-  .apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-features-grid-entries.hx-sc-features-grid-entries.hx-sc-features-grid-entries,
+  .apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.hx-sc-features-grid-entries.hx-sc-features-grid-entries.hx-sc-features-grid-entries,
   .apex-page .hx-pg-service-brand .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes {
     padding-block-end: 7.5rem;
   }
@@ -1211,15 +1211,15 @@
   .apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
   .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
   .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes,
-  .apex-page .hx-pg-page-job .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
+  .apex-page :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
   .apex-page .hx-pg-service-brand .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing {
     padding-block-end: 10rem;
   }
 
   .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
   .apex-page .hx-pg-about-studio .paragraphs-bundles.hx-sc-band-slideshow-marquee.hx-sc-band-slideshow-marquee.hx-sc-band-slideshow-marquee,
-  .apex-page .hx-pg-article-tokens .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest,
-  .apex-page .hx-pg-article-tokens .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
+  .apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest,
+  .apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-landing-capabilities .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-project-tavrell .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
@@ -1228,9 +1228,9 @@
   .apex-page .hx-pg-guide-how-we-work .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-landing-journal .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-listing-case-studies .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
-  .apex-page .hx-pg-listing-articles .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
+  .apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
-  .apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
+  .apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-page-press .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-service-brand .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes,
   .apex-page .hx-pg-service-brand .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
@@ -1241,7 +1241,7 @@
   .apex-page .hx-pg-listing-work .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
   .apex-page .hx-pg-landing-capabilities .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
   .apex-page .hx-pg-page-press .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
-  .apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(4) {
+  .apex-page :is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(4) {
     padding-block-start: 1rem;
   }
 
@@ -1250,10 +1250,10 @@
     padding-block-start: 1.5rem;
   }
 
-  .apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
   .apex-page .hx-pg-landing-journal .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
   .apex-page .hx-pg-service-brand .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(4),
-  .apex-page .hx-pg-listing-articles .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
+  .apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements) .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
   .apex-page .hx-pg-listing-work .paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse,
   .apex-page .hx-pg-service-brand .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing {
     padding-block-start: 2rem;
@@ -1261,7 +1261,7 @@
 
   .apex-page .hx-pg-landing-journal .paragraphs-bundles.hx-sc-tabs-index.hx-sc-tabs-index.hx-sc-tabs-index,
   .apex-page .hx-pg-contact-start-a-project .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
-  .apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-features-grid-entries.hx-sc-features-grid-entries.hx-sc-features-grid-entries {
+  .apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.hx-sc-features-grid-entries.hx-sc-features-grid-entries.hx-sc-features-grid-entries {
     padding-block-start: 2.5rem;
   }
 
@@ -1269,7 +1269,7 @@
   .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row:nth-child(2),
   .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(10),
   .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-features-grid-entries.hx-sc-features-grid-entries.hx-sc-features-grid-entries,
-  .apex-page .hx-pg-article-tokens .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
+  .apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
   .apex-page .hx-pg-landing-journal .paragraphs-bundles.hx-sc-links-link-more.hx-sc-links-link-more.hx-sc-links-link-more {
     padding-block-start: 3rem;
   }
@@ -1283,21 +1283,21 @@
   .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(15),
   .apex-page .hx-pg-landing-capabilities .paragraphs-bundles.hx-sc-tabs-contents.hx-sc-tabs-contents.hx-sc-tabs-contents,
   .apex-page .hx-pg-listing-case-studies .paragraphs-bundles.hx-sc-tabs-index.hx-sc-tabs-index.hx-sc-tabs-index,
-  .apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption,
+  .apex-page :is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption,
   .apex-page .hx-pg-page-press .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
-  .apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
+  .apex-page :is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
   .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(4),
   .apex-page .hx-pg-project-tavrell .paragraphs-bundles.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet,
   .apex-page .hx-pg-project-tavrell .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(4),
   .apex-page .hx-pg-project-tavrell .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(9),
   .apex-page .hx-pg-contact-start-a-project .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(5),
-  .apex-page .hx-pg-page-job .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
-  .apex-page .hx-pg-page-job .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
+  .apex-page :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-listing-locations .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
   .apex-page .hx-pg-listing-people .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-listing-work .paragraphs-bundles.hx-sc-rows-vvjb-switchboard.hx-sc-rows-vvjb-switchboard.hx-sc-rows-vvjb-switchboard,
-  .apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
-  .apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
+  .apex-page :is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
   .apex-page .hx-pg-service-brand .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
   .apex-page .hx-pg-about-studio .paragraphs-bundles.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet,
   .apex-page .hx-pg-about-studio .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3) {
@@ -1305,7 +1305,7 @@
   }
 
   .apex-page .hx-pg-about-this-design .paragraphs-bundles.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec,
-  .apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) {
+  .apex-page :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) {
     padding-block-start: 6rem;
   }
 
@@ -1314,9 +1314,9 @@
   .apex-page .hx-pg-page-press .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
   .apex-page .hx-pg-landing-capabilities .paragraphs-bundles.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps,
   .apex-page .hx-pg-guide-how-we-work .paragraphs-bundles.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps,
-  .apex-page .hx-pg-page-job .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede,
+  .apex-page :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede,
   .apex-page .hx-pg-listing-locations .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede,
-  .apex-page .hx-pg-listing-articles .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede,
+  .apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements) .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede,
   .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede,
   .apex-page .hx-pg-page-press .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede {
     padding-block-start: 6.5rem;
@@ -1326,8 +1326,8 @@
     padding-block-start: 7rem;
   }
 
-  .apex-page .hx-pg-article-tokens .paragraphs-bundles.hx-sc-intro-simple-quote.hx-sc-intro-simple-quote.hx-sc-intro-simple-quote,
-  .apex-page .hx-pg-article-tokens .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-intro-simple-quote.hx-sc-intro-simple-quote.hx-sc-intro-simple-quote,
+  .apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
   .apex-page .hx-pg-listing-people .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede,
   .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
   .apex-page .hx-pg-service-brand .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
@@ -1455,7 +1455,7 @@
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-content__full > .field--name-pb-content-link > a,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-content__full > .field--name-pb-content-link > a,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links .pb-link-section.paragraph--type--link-section-bundle > .field--name-pb-content-link-section-title,
-.apex-page .hx-pg-article-tokens.hx-pg-article-tokens .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-link > a {
+.apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for):is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-link > a {
   font-weight: 400;
 }
 
@@ -1529,7 +1529,7 @@
 
 .apex-page .hx-pg-contact-start-a-project.hx-pg-contact-start-a-project .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h3.pb-content__title > .field--name-pb-content-title,
 .apex-page .hx-pg-listing-locations.hx-pg-listing-locations .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h3.pb-content__title > .field--name-pb-content-title,
-.apex-page .hx-pg-listing-articles.hx-pg-listing-articles .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h3.pb-content__title > .field--name-pb-content-title {
+.apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements):is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements) .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h3.pb-content__title > .field--name-pb-content-title {
   font-size: clamp(1.5437rem, 1.3279rem + 0.886vw, 2.125rem);
 }
 
@@ -1598,9 +1598,9 @@
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body > p > strong,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > ol > li,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > ol > li > strong,
-.apex-page .hx-pg-article-tokens.hx-pg-article-tokens .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p,
-.apex-page .hx-pg-page-job.hx-pg-page-job .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p,
-.apex-page .hx-pg-page-job.hx-pg-page-job .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p:first-child,
+.apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for):is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p,
+.apex-page :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago):is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p,
+.apex-page :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago):is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p:first-child,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > ul > li {
   font-size: clamp(1.1875rem, 1.1179rem + 0.286vw, 1.375rem);
 }
@@ -1611,11 +1611,11 @@
 }
 
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-link-section.paragraph--type--link-section-bundle > .field--name-pb-content-link-section-url > a,
-.apex-page .hx-pg-article-tokens.hx-pg-article-tokens .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside h2.pb-content__title > .field--name-pb-content-title {
+.apex-page :is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for):is(.hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside h2.pb-content__title > .field--name-pb-content-title {
   font-size: 1.125rem;
 }
 
-.apex-page .hx-pg-page-job.hx-pg-page-job .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside h2.pb-content__title > .field--name-pb-content-title {
+.apex-page :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago):is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside h2.pb-content__title > .field--name-pb-content-title {
   font-size: clamp(1.75rem, 1.4789rem + 1.11vw, 2.48rem);
 }
 
@@ -1999,7 +1999,7 @@
 /* Round 26, inner pages by their mockups. */
 
 /* The closing band sits in a slot that already has the gutter: no second one. */
-.apex-page .apex-main :is(.hx-pg-page-person, .hx-pg-article-tokens, .hx-pg-project-tavrell, .hx-pg-service-brand, .hx-pg-page-press) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns > .pb-ui-inner > .pb-content__full {
+.apex-page .apex-main :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah, .hx-pg-article-tokens, .hx-pg-article-how-to-studio, .hx-pg-article-kestrel-toolkit, .hx-pg-article-lisbon-opens, .hx-pg-article-motion-has-page, .hx-pg-article-two-routes-three, .hx-pg-article-what-a-motion-for, .hx-pg-project-tavrell, .hx-pg-service-brand, .hx-pg-page-press) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns > .pb-ui-inner > .pb-content__full {
   padding-inline: 0;
 }
 
@@ -2024,7 +2024,7 @@
   }
 
   /* Job and press: the side column takes a third. */
-  .apex-page .apex-main :is(.hx-pg-page-job, .hx-pg-page-press) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-two-columns.pb-two-columns--l3-l9 {
+  .apex-page .apex-main :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago, .hx-pg-page-press) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-two-columns.pb-two-columns--l3-l9 {
     grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
     gap: 57px;
   }
@@ -2041,7 +2041,7 @@
   }
 
   /* Person: four facts side by side. */
-  .apex-page .apex-main article.apex-ct-sections.hx-pg-page-person > .hx-sc-prose-simple dl {
+  .apex-page .apex-main article.apex-ct-sections:is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) > .hx-sc-prose-simple dl {
     display: grid;
     grid-template-rows: auto 1fr;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -2050,7 +2050,7 @@
     inline-size: 100%;
   }
 
-  .apex-page .apex-main article.apex-ct-sections.hx-pg-page-person > .hx-sc-prose-simple :is(.pb-content__full, .field--name-pb-content-body):has(dl) {
+  .apex-page .apex-main article.apex-ct-sections:is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) > .hx-sc-prose-simple :is(.pb-content__full, .field--name-pb-content-body):has(dl) {
     inline-size: 100%;
     max-inline-size: none;
   }
@@ -2076,35 +2076,35 @@
   }
 }
 
-.apex-page .apex-main article.apex-ct-sections.hx-pg-page-person > .hx-sc-prose-simple :is(dt, dd) {
+.apex-page .apex-main article.apex-ct-sections:is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) > .hx-sc-prose-simple :is(dt, dd) {
   margin: 0;
   padding-block-end: 8px;
 }
 
-.apex-page .apex-main article.apex-ct-sections.hx-pg-page-person > .hx-sc-prose-simple dd {
+.apex-page .apex-main article.apex-ct-sections:is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) > .hx-sc-prose-simple dd {
   padding-block-end: 16px;
   border-block-end: 1px solid var(--r-border);
 }
 
 /* Person: the portrait stands in an arch, the words beside it in their frame. */
-.apex-page .apex-main article.apex-ct-sections.hx-pg-page-person > .hx-sc-features-two-columns-picture-text .pb-image__wrapper {
+.apex-page .apex-main article.apex-ct-sections:is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) > .hx-sc-features-two-columns-picture-text .pb-image__wrapper {
   overflow: hidden;
   border-radius: 999px 999px 0 0;
 }
 
 /* Job: the facts have no frame and run as label and value. */
-.apex-page .apex-main .hx-pg-page-job .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left .pb-layout-col__content > .paragraphs-bundles > .pb-simple__inner {
+.apex-page .apex-main :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left .pb-layout-col__content > .paragraphs-bundles > .pb-simple__inner {
   padding: 0;
   border: 0;
 }
 
-.apex-page .apex-main .hx-pg-page-job .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left dl {
+.apex-page .apex-main :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left dl {
   display: grid;
   grid-template-columns: minmax(6rem, 1fr) minmax(0, 2fr);
   margin-block-start: 24px;
 }
 
-.apex-page .apex-main .hx-pg-page-job .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left :is(dt, dd) {
+.apex-page .apex-main :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left :is(dt, dd) {
   margin: 0;
   padding-block: 8px;
   border-block-end: 1px solid var(--r-border);
@@ -2121,7 +2121,7 @@
 }
 
 /* Location: the opening runs edge to edge under the breadcrumb row. */
-.apex-page .apex-main article.apex-ct-sections.hx-pg-page-location > .paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption {
+.apex-page .apex-main article.apex-ct-sections:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) > .paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption {
   inline-size: auto;
   max-inline-size: none;
   margin-block-start: calc(-1 * var(--apex-region-padding-block));
@@ -2129,7 +2129,7 @@
   padding-block-start: 0;
 }
 
-.apex-page .apex-main article.apex-ct-sections.hx-pg-page-location > .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair {
+.apex-page .apex-main article.apex-ct-sections:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) > .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair {
   padding-block-start: 72px;
 }
 
@@ -2157,7 +2157,7 @@
 }
 
 /* The location title stands on the page's side room. */
-.apex-page .apex-main article.apex-ct-sections.hx-pg-page-location > .paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption .pb-content__full > .pb-ui-row {
+.apex-page .apex-main article.apex-ct-sections:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) > .paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption .pb-content__full > .pb-ui-row {
   padding-inline: 48px;
 }
 
@@ -2738,18 +2738,18 @@ body.page-node-type-pb-content .apex-page .apex-main .paragraphs-bundles.paragra
 
 /* Person: room over and under the portrait, which is as wide as it is high. */
 @media (min-width: 62rem) {
-  .apex-page .apex-main .hx-pg-page-person .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+  .apex-page .apex-main :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
     padding-block: 96px;
   }
 
-  .apex-page .apex-main .hx-pg-page-person .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-image__wrapper {
+  .apex-page .apex-main :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-image__wrapper {
     overflow: hidden;
     aspect-ratio: 1;
   }
 }
 
 /* Room between the parts. */
-.apex-page .apex-main .hx-pg-page-person .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:not(:has(+ .hx-sc-features-grid-entries)) {
+.apex-page .apex-main :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:not(:has(+ .hx-sc-features-grid-entries)) {
   padding-block-end: 64px;
 }
 
@@ -2942,7 +2942,7 @@ body.node--type-apex-location .apex-page .apex-main .paragraphs-bundles.paragrap
 }
 
 /* Article lists: the title starts each card, close under the picture. */
-.apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles :is(h2, h3).pb-content__title {
+.apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles :is(h2, h3).pb-content__title {
   margin-block-start: 0;
 }
 
@@ -3151,7 +3151,7 @@ body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .a
 
 /* Last details, round 37. */
 /* A studio's facts: each answer under its question, with a line between. */
-body .apex-page .apex-main .hx-pg-page-location .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles dd {
+body .apex-page .apex-main :is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles dd {
   margin-inline-start: 0;
   padding-block-end: 8px;
   border-block-end: 1px solid var(--r-border);
@@ -3730,7 +3730,7 @@ body .apex-page .apex-main .hx-pg-page-location .paragraphs-bundles.paragraphs-b
 
 /* Round 70, no empty gaps: job page, the two-column section ends 120px above the closing band, as in the mockup. */
 @media (min-width: 62rem) {
-  .apex-page .apex-main .hx-pg-page-job .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+  .apex-page .apex-main :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
     padding-block-end: 7.5rem;
   }
 }
