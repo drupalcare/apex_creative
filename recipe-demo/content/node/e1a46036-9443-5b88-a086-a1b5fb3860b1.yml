@@ -47,7 +47,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Creative builds brands that behave: brand, digital and motion design from studios in Portland, Chicago and Lisbon, with ninety-one launches since 2013."}'
+      value: '{"description":"APEX Creative builds brands that behave: brand, digital and motion design from studios in Portland, Chicago and Lisbon, with ninety-one launches since 2013.","robots":"index, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -64,9 +64,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Thirteen years, ninety-one launches, one obsession: making the thing work as well as it looks.</p>'
@@ -116,9 +113,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -135,9 +129,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_creative:creative-tavrell-432af2'
@@ -166,9 +157,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Retail, 2025</p><h3>Tavrell</h3><p>A rebrand that had to survive 4,000 stores, from the sign over the door to the label on the shelf.</p><p>Fourteen months, through 2025</p><p><strong>38%</strong> higher conversion</p>'
@@ -248,9 +236,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -267,9 +252,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Health, 2025</p><h3>Verrier Health</h3><p>One identity for eleven hospitals, the wayfinding that goes with it, and the portal patients actually use.</p><p>Fourteen months, 2024 to 2025</p><p><strong>34%</strong> more portal appointments completed</p>'
@@ -302,9 +284,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_creative:creative-verrier-f712ba'
@@ -380,9 +359,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -399,9 +375,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_creative:creative-pellowick-c76213'
@@ -430,9 +403,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Food and Drink, 2024</p><h3>Pellowick Foods</h3><p>Packaging across six categories, built so a new product does not need a designer to launch.</p><p>Nine months, 2024</p><p><strong>11</strong> weeks to print, now 3</p>'
@@ -512,9 +482,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -531,9 +498,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Culture, 2024</p><h3>Ostrevane Hall</h3><p>A typeface, an identity built from it, and a cultural institution that stopped looking like a conference.</p><p>Seven months, 2024</p><p><strong>22%</strong> more season-ticket renewals</p>'
@@ -566,9 +530,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_creative:creative-ostrevane-3da63e'
@@ -644,9 +605,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -663,9 +621,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_creative:creative-thistlecap-6e9bc4'
@@ -694,9 +649,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Health, 2024</p><h3>Thistlecap Bio</h3><p>Six people with veto power, no shared language, and one sentence all six would sign.</p><p>Eight weeks, 2024</p><p><strong>6 of 6</strong> decision-makers aligned</p>'
@@ -776,9 +728,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p><a href="/work">All ninety-one launches</a></p>'
@@ -804,9 +753,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_slideshow_section:
             -
               entity:
@@ -823,9 +769,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -842,9 +785,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Thirty-eight people in Portland, Chicago and Lisbon, working side by side since 2013.</p>'
@@ -897,9 +837,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -916,9 +853,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Brand and product designers share one floor here, a short walk from the river.</p>'
@@ -971,9 +905,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -990,9 +921,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>There are open roles in Portland, Chicago and Lisbon.</p>'
@@ -1066,9 +994,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_3dcar_lheight:
             -
               value: '550'
@@ -1091,9 +1016,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Founder and Executive Creative Director</p>'
@@ -1134,9 +1056,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Partner and Strategy Director</p>'
@@ -1177,9 +1096,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Design Director, Brand</p>'
@@ -1220,9 +1136,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Design Director, Digital Product</p>'
@@ -1263,9 +1176,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Motion Director</p>'
@@ -1306,9 +1216,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Managing Director</p>'
@@ -1380,9 +1287,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p><a href="/how-we-work-faq">How a project runs</a></p>'
@@ -1414,9 +1318,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -1433,9 +1334,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -1452,9 +1350,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p><strong>Brand</strong></p><ul><li>Positioning and naming</li><li>Identity systems</li><li>Guidelines someone will follow</li></ul>'
@@ -1480,9 +1375,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_creative:creative-verrier-722ede'
@@ -1510,9 +1402,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p><a href="/capabilities">What brand work involves</a></p>'
@@ -1539,9 +1428,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_creative:creative-brand-a94969'
@@ -1590,9 +1476,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -1609,9 +1492,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p><strong>Digital</strong></p><ul><li>Product design</li><li>Design systems</li><li>Sites handed over as code</li></ul>'
@@ -1637,9 +1517,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_creative:creative-marrowgate-f93b84'
@@ -1667,9 +1544,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p><a href="/capabilities">What digital work involves</a></p>'
@@ -1696,9 +1570,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_creative:creative-digital-ccdc4f'
@@ -1747,9 +1618,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -1766,9 +1634,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p><strong>Motion</strong></p><ul><li>Film</li><li>Title work</li><li>Rules for how a brand moves</li></ul>'
@@ -1794,9 +1659,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_creative:creative-ostrevane-b2182d'
@@ -1824,9 +1686,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p><a href="/capabilities">What motion work involves</a></p>'
@@ -1853,9 +1712,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_creative:creative-motion-0d895f'
@@ -1919,9 +1775,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_carousel_body:
             -
               entity:
@@ -1938,9 +1791,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A retailer with 4,000 stores and, since 2025, one sign over every door.</p>'
@@ -1981,9 +1831,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Eleven hospitals under one name, with wayfinding that patients can follow.</p>'
@@ -2024,9 +1871,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Six food categories whose own team now launches new packs.</p>'
@@ -2067,9 +1911,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A cultural institution with a typeface nobody else has.</p>'
@@ -2110,9 +1951,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A young biotech that can now say what it does in one sentence.</p>'
@@ -2153,9 +1991,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A regulated business with a design system that outlived its launch.</p>'
@@ -2196,9 +2031,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A rail operator whose brand has to work on the side of a train.</p>'
@@ -2239,9 +2071,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A challenger brand with a campaign built to be made two hundred times.</p>'
@@ -2324,9 +2153,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>What changed</h2>'
@@ -2358,9 +2184,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_views:
             -
               target_id: fw_tabs_results
@@ -2387,9 +2210,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>From the journal</h2>'
@@ -2421,9 +2241,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_views:
             -
               target_id: fw_links_journal
@@ -2450,9 +2267,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -2469,9 +2283,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_modal_body:
                     -
                       entity:
@@ -2488,9 +2299,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<ul><li><strong>What has to change</strong> The one thing you want people to do, buy or believe that they do not today.</li><li><strong>Who has to agree</strong> Everyone who can say no, so we can meet them in the first week.</li><li><strong>When it matters</strong> The date that cannot move, and what happens if it does.</li></ul>'
@@ -2520,9 +2328,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_display_bg_opacity:
                             -
                               value: 100
@@ -2545,9 +2350,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_link_section_url:
                                     -
                                       title: 'Send a brief'
@@ -2602,9 +2404,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Tell us what you are trying to change and who has to believe it. We read new briefs on Monday and Thursday mornings and answer every one within a week.</p>'
@@ -2637,9 +2436,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_creative:creative-brief-bfe9f9'

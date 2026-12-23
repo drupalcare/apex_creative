@@ -35,7 +35,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"This site is a demo of APEX Creative, a free Drupal theme for design agencies and creative studios. The agency is invented."}'
+      value: '{"description":"This site is a demo of APEX Creative, a free Drupal theme for design agencies and creative studios. The agency is invented.","robots":"index, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -52,9 +52,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>This is a demo of the APEX Creative theme for Drupal. The agency, its people, prices and results are invented. Nothing here is an offer, and no form sends or keeps your data.</p><p>We wrote a whole agency instead of filler text, so you can see how the theme holds real headlines, long articles and a wall of projects.</p><p>It was made by <a href="https://flashwebcenter.com/">Flash Web Center</a>, which builds Drupal sites like this. Good pages to start with are <a href="/work">Work</a>, <a href="/case-study">a case study</a> and <a href="/capabilities">Capabilities</a>.</p>'
@@ -94,9 +91,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_display_css_classes:
             -
               value: 'pb-sl-widget pb-sl-widget--spec hx-sc-facts-widget-spec'
