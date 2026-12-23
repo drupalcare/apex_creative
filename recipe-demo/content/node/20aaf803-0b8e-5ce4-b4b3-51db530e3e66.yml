@@ -35,9 +35,12 @@ default:
     -
       langcode: en
       alias: null
+  fw_row_figure:
+    -
+      value: '5'
   fw_row_kicker:
     -
-      value: '5, Finance, 2023'
+      value: 'Finance, 2023'
   fw_row_list:
     -
       entity: 0808f6d1-f584-5971-a2b4-51cdb26a8e03

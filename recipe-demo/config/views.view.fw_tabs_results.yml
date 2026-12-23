@@ -2,15 +2,13 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.fw_row_image
+    - field.storage.node.fw_row_figure
     - field.storage.node.fw_row_kicker
     - field.storage.node.fw_row_tab
     - field.storage.node.fw_row_text
-    - image.style.vvj_cinema_1680
     - node.type.fw_list_row
     - taxonomy.vocabulary.fw_lists
   module:
-    - image
     - node
     - taxonomy
     - text
@@ -43,23 +41,18 @@ display:
           exclude: false
           element_class: ''
           element_default_classes: false
-        image:
-          id: image
-          table: node__fw_row_image
-          field: fw_row_image
+        figure:
+          id: figure
+          table: node__fw_row_figure
+          field: fw_row_figure
           entity_type: node
-          entity_field: fw_row_image
+          entity_field: fw_row_figure
           plugin_id: field
           label: ''
           exclude: false
-          element_class: ''
+          element_type: p
+          element_class: vvj-fig
           element_default_classes: false
-          type: image
-          settings:
-            image_link: ''
-            image_style: vvj_cinema_1680
-            image_loading:
-              attribute: lazy
         kicker:
           id: kicker
           table: node__fw_row_kicker
@@ -216,7 +209,7 @@ display:
         - 'user.node_grants:view'
         - user.permissions
       tags:
-        - 'config:field.storage.node.fw_row_image'
+        - 'config:field.storage.node.fw_row_figure'
         - 'config:field.storage.node.fw_row_kicker'
         - 'config:field.storage.node.fw_row_tab'
         - 'config:field.storage.node.fw_row_text'
@@ -236,7 +229,7 @@ display:
         - 'user.node_grants:view'
         - user.permissions
       tags:
-        - 'config:field.storage.node.fw_row_image'
+        - 'config:field.storage.node.fw_row_figure'
         - 'config:field.storage.node.fw_row_kicker'
         - 'config:field.storage.node.fw_row_tab'
         - 'config:field.storage.node.fw_row_text'

@@ -1,0 +1,25 @@
+/* cspell:ignore quartermile marrowgate quillander tavrell */
+/**
+ * @file
+ * APEX Creative: About pages.
+ */
+
+/* An empty label field would print an empty pill. */
+.apex-page .hx-pg-about-studio .paragraphs-bundles.hx-sc-gallery-carousel-three-d-showcase.hx-sc-gallery-carousel-three-d-showcase.hx-sc-gallery-carousel-three-d-showcase {
+  padding-block-start: 5.5rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-about-studio .paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures.hx-sc-features-grid-figures {
+    padding-block-start: 7rem;
+  }
+
+  .apex-page .hx-pg-about-studio .paragraphs-bundles.hx-sc-gallery-carousel-three-d-showcase.hx-sc-gallery-carousel-three-d-showcase.hx-sc-gallery-carousel-three-d-showcase {
+    padding-block-start: 8.5rem;
+  }
+}
+
+/* Headings break between words. */
+.apex-page .apex-main .hx-pg-about-studio .paragraphs-bundles.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet .pb-content__full > h1 {
+  margin-block-end: 48px;
+}

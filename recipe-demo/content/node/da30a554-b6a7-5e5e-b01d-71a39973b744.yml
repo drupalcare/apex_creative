@@ -35,9 +35,12 @@ default:
     -
       langcode: en
       alias: null
+  fw_row_figure:
+    -
+      value: '+17'
   fw_row_kicker:
     -
-      value: '+17, Retail, 2024'
+      value: 'Retail, 2024'
   fw_row_list:
     -
       entity: 0808f6d1-f584-5971-a2b4-51cdb26a8e03

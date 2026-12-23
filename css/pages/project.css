@@ -1,0 +1,17 @@
+/* cspell:ignore quartermile marrowgate quillander tavrell */
+/**
+ * @file
+ * APEX Creative: Projects and case studies.
+ */
+
+/* An empty label field would print an empty pill. */
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-project-tavrell .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
+  .apex-page .hx-pg-project-tavrell .paragraphs-bundles.hx-sc-hero-coverline.hx-sc-hero-coverline.hx-sc-hero-coverline {
+    padding-block-end: 4rem;
+  }
+
+  .apex-page .hx-pg-project-tavrell .paragraphs-bundles.hx-sc-facts-widget-compare.hx-sc-facts-widget-compare.hx-sc-facts-widget-compare {
+    padding-block-end: 6rem;
+  }
+}

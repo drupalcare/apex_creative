@@ -1,0 +1,270 @@
+/* cspell:ignore quartermile marrowgate quillander tavrell */
+/**
+ * @file
+ * APEX Creative: Basic pages (legal, policy, sitemap and other plain pages).
+ */
+
+/* Beats the .pb-sl + .pb-sl rule (0,4,0), which zeroes the top padding, at 0,5,0. */
+.hx-pg-page-sitemap.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content {
+  columns: 3 19rem;
+  column-gap: 3rem;
+  padding-inline: clamp(16px, 3.4vw, 48px);
+  padding-block: clamp(1.5rem, 1rem + 2vw, 3rem) clamp(2.5rem, 2rem + 2vw, 4rem);
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-links-link-contents.pb-sl-links .pb-link__inner .pb-content__full.pb-content__full {
+  padding-inline: 0;
+}
+
+.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.hx-sc-intro-simple-intro {
+  column-span: all;
+  margin-inline: calc(-1 * clamp(16px, 3.4vw, 48px));
+}
+
+.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.pb-sl.hx-sc-links-link-contents.hx-sc-links-link-contents {
+  break-inside: avoid;
+  padding-block-end: 2rem;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.hx-sc-links-link-contents .pb-link__inner .pb-content__full.pb-content__full {
+  columns: auto;
+}
+
+.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-links-link-contents h2.pb-content__title.pb-content__title {
+  margin: 0 0 0.5rem;
+  column-span: none;
+  font-size: clamp(2rem, 1.4rem + 2.6vw, 3.5rem);
+  break-after: avoid;
+}
+
+.hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.pb-link.hx-sc-links-link-contents .pb-link-section a {
+  font-size: 1.125rem;
+  line-height: 1.3;
+}
+
+.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-links-link-contents h2.pb-content__title.pb-content__title {
+  line-height: 1.06;
+}
+
+/* Site map list items fill the column. */
+.hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.pb-link.hx-sc-links-link-contents .pb-link-section {
+  inline-size: 100%;
+  max-inline-size: none;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+  margin-block-end: calc(clamp(1.5rem, 1rem + 1.5vw, 2.5rem) + 2rem);
+  padding-block-end: 0;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-intro-simple-intro h1.pb-content__title {
+  margin-block-end: 0;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-intro-simple-intro .pb-content__full {
+  gap: 12px;
+}
+
+.hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.pb-link.hx-sc-links-link-contents .pb-link-section {
+  padding-block: 0.7em;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-intro-simple-intro .field--name-pb-content-body p {
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+/* PB Content result: title left, excerpt right. */
+@media (min-width: 62rem) {
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    column-gap: 4.5rem;
+    inline-size: 100%;
+  }
+
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) > .paragraphs-bundles {
+    grid-column: 1 / -1;
+  }
+
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) > .paragraphs-bundles.pb-sl.hx-sc-hero-caption {
+    min-block-size: 47rem;
+    padding-block: 0;
+  }
+
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .hx-sc-hero-caption + .hx-sc-prose-simple dl {
+    display: grid;
+    grid-template-columns: 8.75rem minmax(0, 1fr);
+    margin-block: 0;
+  }
+
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .hx-sc-hero-caption + .hx-sc-prose-simple dt,
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .hx-sc-hero-caption + .hx-sc-prose-simple dd {
+    margin: 0;
+    border-block-end: 1px solid var(--r-border);
+    font-size: 1.125rem;
+    line-height: 1.55;
+    padding-block: 1.375rem;
+  }
+
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .hx-sc-hero-caption + .hx-sc-prose-simple dt {
+    font-weight: 600;
+  }
+
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .hx-sc-hero-caption + .hx-sc-prose-simple .pb-content__title,
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .hx-sc-cards-card-pair .pb-content__title,
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .paragraphs-bundles.paragraph--type--simple-bundle.hx-sc-prose-simple-action-band .pb-content__title {
+    margin-block-end: 1.25rem;
+    font-size: 3.5rem;
+    line-height: 1.06;
+  }
+
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) > .hx-sc-hero-caption + .paragraphs-bundles.hx-sc-prose-simple {
+    grid-row: 2 / span 2;
+    grid-column: 1;
+    align-self: start;
+    padding-block: 4.5rem 0;
+  }
+
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) > .paragraphs-bundles.pb-sl.hx-sc-cards-card-pair {
+    grid-row: 2;
+    grid-column: 2;
+    padding-block: 4.5rem 0;
+  }
+
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) > .hx-sc-cards-card-pair + .paragraphs-bundles.hx-sc-prose-simple {
+    grid-row: 3;
+    grid-column: 2;
+    padding-block: 0 4.5rem;
+  }
+
+  .node:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) > .paragraphs-bundles.hx-sc-prose-simple-action-band {
+    grid-row: 4;
+    margin-block: 0 4.5rem;
+  }
+}
+
+/* An empty label field would print an empty pill. */
+.apex-page :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago):is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside h2.pb-content__title > .field--name-pb-content-title {
+  font-size: clamp(1.75rem, 1.4789rem + 1.11vw, 2.48rem);
+}
+/* Headings break between words. */
+@media (min-width: 62rem) {
+  /* Job and press: the side column takes a third. */
+  .apex-page .apex-main :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago, .hx-pg-page-press) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-two-columns.pb-two-columns--l3-l9 {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 57px;
+  }
+
+  /* Person: four facts side by side. */
+  .apex-page .apex-main article.apex-ct-sections:is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) > .hx-sc-prose-simple dl {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-flow: column;
+    gap: 0 28px;
+    inline-size: 100%;
+  }
+
+  .apex-page .apex-main article.apex-ct-sections:is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) > .hx-sc-prose-simple :is(.pb-content__full, .field--name-pb-content-body):has(dl) {
+    inline-size: 100%;
+    max-inline-size: none;
+  }
+}
+
+/* Headings break between words. */
+.apex-page .apex-main article.apex-ct-sections:is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) > .hx-sc-prose-simple :is(dt, dd) {
+  margin: 0;
+  padding-block-end: 8px;
+}
+
+.apex-page .apex-main article.apex-ct-sections:is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) > .hx-sc-prose-simple dd {
+  padding-block-end: 16px;
+  border-block-end: 1px solid var(--r-border);
+}
+
+.apex-page .apex-main article.apex-ct-sections:is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) > .hx-sc-features-two-columns-picture-text .pb-image__wrapper {
+  overflow: hidden;
+  border-radius: 999px 999px 0 0;
+}
+
+.apex-page .apex-main :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left .pb-layout-col__content > .paragraphs-bundles > .pb-simple__inner {
+  padding: 0;
+  border: 0;
+}
+
+.apex-page .apex-main :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left dl {
+  display: grid;
+  grid-template-columns: minmax(6rem, 1fr) minmax(0, 2fr);
+  margin-block-start: 24px;
+}
+
+.apex-page .apex-main :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left :is(dt, dd) {
+  margin: 0;
+  padding-block: 8px;
+  border-block-end: 1px solid var(--r-border);
+}
+
+.apex-page .apex-main .hx-pg-page-press .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .pb-sl-listing--changelog > .pb-ui-inner > .pb-content__full {
+  display: block;
+}
+
+.apex-page .apex-main .hx-pg-page-press .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .pb-layout-col__content > .paragraphs-bundles > .pb-simple__inner {
+  padding: 0;
+  border: 0;
+}
+
+.apex-page .apex-main article.apex-ct-sections:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) > .paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption {
+  inline-size: auto;
+  max-inline-size: none;
+  margin-block-start: calc(-1 * var(--apex-region-padding-block));
+  margin-inline: calc(-1 * var(--entry-gutter));
+  padding-block-start: 0;
+}
+
+.apex-page .apex-main article.apex-ct-sections:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) > .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair {
+  padding-block-start: 72px;
+}
+
+.apex-page .apex-main article.apex-ct-sections:is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) > .paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption .pb-content__full > .pb-ui-row {
+  padding-inline: 48px;
+}
+/* Studios: the caption under the map. */
+@media (min-width: 62rem) {
+  .apex-page .apex-main :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+    padding-block: 96px;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-image__wrapper {
+    overflow: hidden;
+    aspect-ratio: 1;
+  }
+}
+
+/* Room between the parts. */
+.apex-page .apex-main :is(.hx-pg-page-person, .hx-pg-page-callum-reyes, .hx-pg-page-june-park, .hx-pg-page-priya-raman, .hx-pg-page-sadie-bloom, .hx-pg-page-theo-ansah) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:not(:has(+ .hx-sc-features-grid-entries)) {
+  padding-block-end: 64px;
+}
+
+/* Press: the closing band meets the footer. */
+.apex-page .apex-main .hx-pg-page-press.node {
+  margin-block-end: -24px;
+}
+
+/* Studio: the panel on each slide stays narrow. */
+body .apex-page .apex-main :is(.hx-pg-page-location, .hx-pg-page-lisbon, .hx-pg-page-portland) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles dd {
+  margin-inline-start: 0;
+  padding-block-end: 8px;
+  border-block-end: 1px solid var(--r-border);
+}
+
+@media (max-width: 47.9375rem) {
+  .hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.pb-link.hx-sc-links-link-contents .pb-link-section {
+    padding-block: 0.575em;
+  }
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main :is(.hx-pg-page-job, .hx-pg-page-motion-lisbon, .hx-pg-page-product-chicago) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+    padding-block-end: 7.5rem;
+  }
+}

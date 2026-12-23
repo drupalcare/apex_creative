@@ -1,0 +1,476 @@
+/* cspell:ignore quartermile marrowgate quillander tavrell */
+/**
+ * @file
+ * APEX Creative: The home page.
+ */
+
+/* Beats the band padding that pb-sl-base.css gives every .pb-sl; the wall rows carry none. */
+.hx-pg-home .hx-sc-features-two-columns-media-row.paragraphs-bundles,
+.hx-pg-home .hx-sc-features-two-columns-media-row-reverse.paragraphs-bundles {
+  padding-block: 0;
+}
+/* The pattern sets the drawing to block-size 100%, so the row followed the caption; each row gets a minimum height instead. */
+@media (min-width: 62rem) {
+  .hx-pg-home .hx-sc-features-two-columns-media-row [data-col],
+  .hx-pg-home .hx-sc-features-two-columns-media-row-reverse [data-col] {
+    min-block-size: clamp(340px, 33vw, 470px);
+  }
+
+  .hx-pg-home .hx-sc-features-two-columns-media-row:has(.hx-it-content-home-rows-tavrell-i1) [data-col],
+  .hx-pg-home .hx-sc-features-two-columns-media-row-reverse:has(.hx-it-content-home-rows-ostrevane-i1) [data-col] {
+    min-block-size: clamp(420px, 40vw, 600px);
+  }
+}
+
+/* Beats the heading rules in pb-sl-base.css and pb-sl-two-col.css; this band has no pb-sl class, so it is matched without it. */
+.hx-pg-home .hx-sc-prose-simple.paragraphs-bundles h2 {
+  color: var(--r-heading);
+}
+/* Tablet: the words go under the picture. */
+@media (min-width: 48rem) and (max-width: 61.99rem) {
+  .hx-pg-home .hx-sc-gallery-carousel-three-d-showcase.pb-3d-carousel.pb-sl-carousel-3d--showcase .pb-3d-carousel__inner.pb-u-mw--600 {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .hx-pg-home .hx-sc-gallery-carousel-three-d-showcase.pb-3d-carousel.paragraphs-bundles .pb-hero__text-inner .field--name-pb-content-body p {
+    font-size: 1rem;
+  }
+}
+
+/* Results: beats the glossary pattern's rules (0,4,0) at 0,5,0. */
+@media (min-width: 48rem) {
+  .hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvjt-pane-inner {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Results: beats the glossary pattern's rules (0,4,0) at 0,5,0. */
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvj-media {
+  display: grid;
+  align-content: end;
+  justify-items: start;
+  aspect-ratio: auto;
+  min-height: clamp(260px, 31vw, 440px);
+  padding: 0;
+  background: var(--r-background) center / cover no-repeat;
+}
+
+/* The result's figure sits on the art, as in the mockup. */
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvj-fig {
+  margin: 0;
+  padding: 0.16em 0.22em 0.12em;
+  letter-spacing: -0.05em;
+  color: var(--r-heading);
+  background: var(--r-background);
+  font-family: var(--apex-font-heading);
+  font-size: clamp(3.5rem, 2rem + 5vw, 7rem);
+  font-weight: var(--apex-font-extrabold, 800);
+  line-height: 0.9;
+  border-start-end-radius: var(--apex-radius-lg);
+}
+
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvj-text {
+  grid-template-columns: 1fr;
+  align-content: center;
+  gap: 12px;
+  padding: clamp(24px, 3vw, 56px);
+}
+
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvj-text > * {
+  grid-area: auto;
+}
+
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvjt-pane:nth-child(1) .vvj-media {
+  background-image: url("../../images/pb-svg-icons/creative-tavrell-432af2.svg");
+}
+
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvjt-pane:nth-child(2) .vvj-media {
+  background-image: url("../../images/pb-svg-icons/creative-kestrel-e49c42.svg");
+}
+
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvjt-pane:nth-child(3) .vvj-media {
+  background-image: url("../../images/pb-svg-icons/creative-marrowgate-8ad18d.svg");
+}
+
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvjt-pane:nth-child(4) .vvj-media {
+  background-image: url("../../images/pb-svg-icons/creative-quillander-356839.svg");
+}
+
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt .vvjt-pane:nth-child(5) .vvj-media {
+  background-image: url("../../images/pb-svg-icons/creative-quartermile-7e5244.svg");
+}
+
+/* Both views run edge to edge of their section. */
+.hx-pg-home .hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt,
+.hx-pg-home .hx-sc-rows-vvja-faq .vvj-pattern.vvja {
+  max-width: none;
+  padding-inline: 0;
+}
+
+/* Beats the module's kicker size (0.8125rem) to keep the 1rem floor. */
+.hx-pg-home .hx-sc-rows-vvja-faq .vvj-pattern.vvja .vvj-kicker,
+.hx-pg-home .hx-sc-rows-vvja-faq .vvj-pattern.vvja .vvj-kicker a {
+  font-size: 1rem;
+}
+
+.hx-pg-home .hx-sc-gallery-carousel-text-row.paragraphs-bundles {
+  padding-block: 72px;
+}
+
+/* Beats the .pb-sl + .pb-sl rule (0,4,0), which zeroes the top padding, at 0,5,0. */
+.hx-pg-home .hx-sc-features-grid-flip-boxes + .hx-sc-gallery-carousel-text-row.paragraphs-bundles.pb-sl {
+  padding-block-start: 72px;
+}
+
+.hx-pg-home .hx-sc-gallery-carousel-text-row .pb-carousel__track-inner {
+  padding-block: 48px;
+}
+
+.hx-pg-home .hx-sc-prose-simple.paragraphs-bundles:has(+ .hx-sc-rows-vvja-faq) {
+  padding-block-start: 72px;
+}
+
+.hx-pg-home .hx-sc-rows-vvja-faq.paragraphs-bundles {
+  padding-block-end: 88px;
+}
+
+.hx-pg-home .hx-sc-band-two-columns.paragraphs-bundles {
+  padding-block-start: 0;
+}
+
+/* An empty label field would print an empty pill. */
+.apex-page .hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes .pb-content__full > .field--name-pb-content-body > p > strong {
+  font-size: 1.75rem;
+}
+
+.apex-page .hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-content__full > .field--name-pb-content-body > p,
+.apex-page .hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-content__full > .field--name-pb-content-body > p {
+  font-size: clamp(1rem, 1.0857rem - 0.0952vw, 1.0625rem);
+}
+
+.apex-page .hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-ui-row.pb-hero__text-inner > .field--name-pb-content-body > p:first-child {
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+.apex-page .hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel h1.pb-content__title > .field--name-pb-content-title {
+  font-size: clamp(2.76rem, 1.2rem + 6.4vw, 6.96rem);
+}
+/* The text column is a panel. */
+@media (min-width: 48rem) {
+  .hx-pg-home .apex-main .hx-sc-prose-simple:has(+ .pb-sl-grid--flip) .pb-content__full {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: 4px 24px;
+  }
+
+  .hx-pg-home .apex-main .hx-sc-prose-simple:has(+ .pb-sl-grid--flip) .pb-content__full > * {
+    inline-size: auto;
+    margin-inline: 0;
+  }
+}
+
+/* Inner pages: the openings. */
+body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .hero-bundle-inner {
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel :is(.pb-content__full, .pb-hero__text-wrapper, .pb-hero__text-inner) {
+  position: static;
+  inline-size: 100%;
+  max-inline-size: none;
+  block-size: auto;
+  margin: 0;
+  transform: none;
+}
+
+body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner {
+  display: grid;
+  gap: 20px 48px;
+  align-items: end;
+  max-inline-size: 1440px;
+  margin-inline: auto;
+  padding: clamp(28px, 3.4vw, 48px) max(16px, 3.4vw);
+}
+
+body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner h1.pb-content__title {
+  text-wrap: balance;
+  font-size: clamp(2.5rem, 1rem + 5.6vw, 6.75rem);
+  line-height: 0.95;
+  max-inline-size: 16ch;
+}
+
+body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-u-image-full {
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  inset: auto;
+  inline-size: 100%;
+  block-size: auto;
+  min-block-size: 0;
+  aspect-ratio: 4 / 3;
+}
+
+body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-u-image-full .pb-svg {
+  position: absolute;
+  inset: 0;
+  block-size: 100%;
+}
+
+body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-u-image-full svg {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: 50%;
+  inline-size: auto;
+  max-inline-size: none;
+  block-size: 100%;
+  translate: -50% -50%;
+}
+
+@media (min-width: 62rem) {
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner {
+    grid-template-columns: 1fr minmax(0, 19rem);
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner > * {
+    grid-area: auto;
+    margin: 0;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner > h1.pb-content__title {
+    grid-area: 1 / 1 / 3 / 2;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner > .field--name-pb-content-body {
+    grid-area: 1 / 2;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner > p:last-child {
+    grid-area: 2 / 2;
+    justify-self: start;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-u-image-full {
+    aspect-ratio: 1440 / 520;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-media-row:has(.hx-it-content-home-rows-tavrell-i1) .pb-col-left {
+    margin-inline-start: calc(-1 * max(16px, 3.4vw));
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse:has(.hx-it-content-home-rows-ostrevane-i1) .pb-col-right {
+    margin-inline-end: calc(-1 * max(16px, 3.4vw));
+  }
+}
+
+/* Room between the parts. */
+body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles:is(.hx-sc-features-two-columns-media-row, .hx-sc-features-two-columns-media-row-reverse) .field--name-pb-content-link a {
+  padding: 0;
+  text-decoration: underline;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  min-block-size: 0;
+  text-underline-offset: 0.2em;
+}
+/* A heading over tabs: the tabs follow closely. */
+@media (min-width: 62rem) {
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-media-row:has(.hx-it-content-home-rows-tavrell-i1) .pb-col-left > .pb-layout-col__content {
+    inline-size: calc(100% + max(16px, 3.4vw));
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-slideshow-marquee.hx-sc-band-slideshow-marquee.hx-sc-band-slideshow-marquee {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-gallery-carousel-three-d-showcase.hx-sc-gallery-carousel-three-d-showcase.pb-3d-carousel--h500 > .pb-3d-carousel__inner > .pb-3d-carousel__ring > .pb-3d-carousel__slide {
+    height: 34.375rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-gallery-carousel-three-d-showcase.hx-sc-gallery-carousel-three-d-showcase.pb-3d-carousel--h500.pb-3d-carousel--sh400 > .pb-3d-carousel__inner > .pb-3d-carousel__ring {
+    height: 33.125rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes {
+    padding-block-start: 23px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row .pb-image__inner > h3.pb-content__title {
+    margin-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row .pb-image__desc {
+    padding-block-start: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row .pb-image__desc p {
+    margin-block: 0;
+    line-height: 1.55;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-rows-vvjt-glossary.hx-sc-rows-vvjt-glossary .vvj-tabs {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-rows-vvjt-glossary.hx-sc-rows-vvjt-glossary .tab-panes {
+    padding: 0;
+  }
+}
+
+/* Studio: the panel on each slide stays narrow. */
+@media (max-width: 47.9375rem) {
+  /* Home hero: words, text and button sit closer. */
+  .apex-page .apex-main .hx-pg-home .hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner h1 {
+    margin-block-end: 20px;
+  }
+
+  .apex-page .apex-main .hx-pg-home .hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner .field--name-pb-content-body p {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-home .hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__action {
+    margin-block-start: 20px;
+  }
+
+  .apex-page .apex-main .hx-pg-home .hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row {
+    padding-block: 39px;
+  }
+
+  .apex-page .apex-main .hx-pg-home .hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row .pb-carousel__track-inner {
+    padding-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner h1 {
+    margin-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner .pb-hero__action {
+    margin-block-start: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-slideshow-marquee.hx-sc-band-slideshow-marquee.hx-sc-band-slideshow-marquee {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns {
+    gap: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-two-columns.hx-sc-band-two-columns .pb-col-left {
+    padding-block-end: 56px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-modal__button {
+    margin-block-end: 55px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-two-columns.hx-sc-band-two-columns .pb-simple__inner > .pb-content__full {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-two-columns.hx-sc-band-two-columns .pb-simple__inner p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.paragraphs-bundles:is(.hx-sc-features-two-columns-media-row, .hx-sc-features-two-columns-media-row-reverse):is(.hx-sc-features-two-columns-media-row, .hx-sc-features-two-columns-media-row-reverse) .pb-two-columns {
+    gap: 14px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.paragraphs-bundles:is(.hx-sc-features-two-columns-media-row, .hx-sc-features-two-columns-media-row-reverse):is(.hx-sc-features-two-columns-media-row, .hx-sc-features-two-columns-media-row-reverse) .pb-simple__inner .field--name-pb-content-body > p:last-child:has(> strong:first-child) {
+    font-size: 18px;
+    line-height: 1.3;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.paragraphs-bundles:is(.hx-sc-features-two-columns-media-row, .hx-sc-features-two-columns-media-row-reverse):is(.hx-sc-features-two-columns-media-row, .hx-sc-features-two-columns-media-row-reverse) .pb-simple__inner .field--name-pb-content-body > p:last-child > strong:first-child {
+    margin-block-end: 8px;
+    font-size: 48px;
+    line-height: 1;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-features-grid-flip-boxes) {
+    padding-block: 39px 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-features-grid-flip-boxes) .pb-content__full {
+    flex-wrap: nowrap;
+    align-items: baseline;
+    gap: 8px;
+    margin-block-end: 28px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-features-grid-flip-boxes) .pb-content__title {
+    margin-block-end: 11px;
+    font-size: 1.625rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-features-grid-flip-boxes) .field--name-pb-content-body p {
+    margin-block: 0;
+    white-space: nowrap;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjt-glossary) {
+    padding-block: 39px 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjt-glossary) .pb-content__full {
+    flex-wrap: nowrap;
+    align-items: baseline;
+    gap: 8px;
+    margin-block-end: 28px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjt-glossary) .field--name-pb-content-body h2 {
+    margin-block: 0 11px;
+    font-size: 1.75rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjt-glossary) .field--name-pb-content-link {
+    margin-block: 0;
+    white-space: nowrap;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-features-grid-flip-boxes) .pb-content__title {
+    font-size: 1.875rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-rows-vvjt-glossary.hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt.vvj-pattern--vvjt-glossary .tab-nav {
+    padding-inline: 16px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-rows-vvjt-glossary.hx-sc-rows-vvjt-glossary .vvj-pattern.vvjt.vvj-pattern--vvjt-glossary .tab-buttons .vvjt-button {
+    inline-size: auto;
+    max-inline-size: none;
+    font-size: 19px;
+  }
+
+  /* Home clients carousel: band padding. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row {
+    padding-block: 39px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.pb-sl-carousel--text.pb-sl-carousel--text.pb-sl-carousel--text .pb-carousel__viewport {
+    margin-block-start: 12px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.pb-sl-carousel--text.pb-sl-carousel--text.pb-sl-carousel--text .pb-image__inner .pb-content__title {
+    margin-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.pb-sl-carousel--text.pb-sl-carousel--text.pb-sl-carousel--text .pb-image__desc p {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-home .hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.paragraphs-bundles {
+    padding-block-start: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-home .hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq.paragraphs-bundles {
+    padding-block-end: 56px;
+  }
+}

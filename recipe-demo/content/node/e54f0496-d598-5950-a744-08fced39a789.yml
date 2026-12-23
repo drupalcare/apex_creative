@@ -35,9 +35,12 @@ default:
     -
       langcode: en
       alias: null
+  fw_row_figure:
+    -
+      value: '362'
   fw_row_kicker:
     -
-      value: '362, Rail, 2023'
+      value: 'Rail, 2023'
   fw_row_list:
     -
       entity: 0808f6d1-f584-5971-a2b4-51cdb26a8e03

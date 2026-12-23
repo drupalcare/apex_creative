@@ -1,0 +1,130 @@
+/* cspell:ignore quartermile marrowgate quillander tavrell */
+/**
+ * @file
+ * APEX Creative: Service and programme pages.
+ */
+
+/* PB Content result: title left, excerpt right. */
+@media (min-width: 62rem) {
+  .node.hx-pg-service-brand {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    column-gap: 3.6rem;
+    inline-size: 100%;
+  }
+
+  .node.hx-pg-service-brand > .paragraphs-bundles {
+    grid-column: 1 / -1;
+  }
+
+  .node.hx-pg-service-brand > .paragraphs-bundles.hx-sc-band-image {
+    grid-column: 1;
+    align-self: start;
+  }
+
+  .node.hx-pg-service-brand > .paragraphs-bundles.pb-sl.hx-sc-faq-accordion-timeline {
+    grid-column: 2;
+    padding-block: 0 4.5rem;
+    padding-inline: 0;
+  }
+
+  .node.hx-pg-service-brand > .paragraphs-bundles.pb-sl.hx-sc-hero-left-panel {
+    padding-block: 0;
+  }
+}
+
+/* PB Content result: title left, excerpt right. */
+.node.hx-pg-service-brand .paragraphs-bundles.hx-sc-features-two-columns-facing .field--name-pb-content-body p {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  margin-block: 0.5rem 1rem;
+}
+
+.node.hx-pg-service-brand .paragraphs-bundles.hx-sc-features-two-columns-facing .field--name-pb-content-body li {
+  font-size: 1.125rem;
+  line-height: 1.4;
+}
+/* The text column is a panel. */
+@media (min-width: 62rem) {
+  .apex-page .apex-main article.apex-ct-sections.hx-pg-service-brand > .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel {
+    padding-block: 0;
+    margin-inline: calc(-1 * var(--entry-gutter));
+  }
+
+  .apex-page .apex-main article.apex-ct-sections.hx-pg-service-brand > .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .hero-bundle-inner {
+    position: relative;
+    display: block;
+  }
+
+  .apex-page .apex-main article.apex-ct-sections.hx-pg-service-brand > .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-wrapper {
+    position: absolute;
+    inset: 0;
+    block-size: auto;
+  }
+
+  .apex-page .apex-main article.apex-ct-sections.hx-pg-service-brand > .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+    justify-content: center;
+    inline-size: 576px;
+    max-inline-size: none;
+    block-size: 100%;
+    margin: 0;
+    padding: 36px 48px;
+  }
+
+  .apex-page .apex-main article.apex-ct-sections.hx-pg-service-brand > .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-content__title {
+    font-size: 5.38rem;
+  }
+
+  .apex-page .apex-main article.apex-ct-sections.hx-pg-service-brand > .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .field--name-pb-content-body {
+    max-inline-size: 25rem;
+    font-size: 1rem;
+  }
+}
+
+/* The text column is a panel. */
+.apex-page .apex-main article.apex-ct-sections.hx-pg-service-brand > .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .field--name-pb-content-body {
+  align-self: flex-start;
+}
+
+@media (max-width: 61.99rem) {
+  .apex-page .apex-main article.apex-ct-sections.hx-pg-service-brand > .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel {
+    padding-block: 0;
+  }
+
+  .apex-page .apex-main article.apex-ct-sections.hx-pg-service-brand > .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .hero-bundle-inner {
+    flex-direction: column;
+  }
+
+  .apex-page .apex-main article.apex-ct-sections.hx-pg-service-brand > .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner {
+    padding-inline: var(--entry-gutter);
+  }
+}
+
+/* Inner pages: the openings. */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-service-brand .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    align-content: center;
+    justify-items: start;
+  }
+
+  .apex-page .apex-main .hx-pg-service-brand .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner > * {
+    grid-area: auto;
+    margin: 0;
+  }
+}
+
+/* Work: no line under the opening's title. */
+.apex-page .apex-main .hx-pg-service-brand .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner {
+  gap: 14px;
+}
+
+.apex-page .apex-main .hx-pg-service-brand .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner > .field--name-pb-content-body {
+  max-inline-size: 25rem;
+}

@@ -1,0 +1,30 @@
+/* cspell:ignore quartermile marrowgate quillander tavrell */
+/**
+ * @file
+ * APEX Creative: Error pages (403, 404).
+ */
+
+/* Studio: the panel on each slide stays narrow. */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-error-page .node__content {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 46px max(16px, 3.4vw) 60px;
+    border: 1px solid;
+  }
+
+  .apex-page .apex-main .hx-pg-error-page .node__content > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles {
+    margin: 0;
+    padding: 52px;
+  }
+
+  .apex-page .apex-main .hx-pg-error-page .node__content > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links .pb-link__inner > .pb-content__full {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 0;
+  }
+}
+
+/* Studio: the panel on each slide stays narrow. */
+.apex-page .apex-main .hx-pg-error-page .node__content > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro {
+  align-content: center;
+}

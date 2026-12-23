@@ -1,0 +1,77 @@
+/* cspell:ignore quartermile marrowgate quillander tavrell */
+/**
+ * @file
+ * APEX Creative: Landing pages: one topic, sector or campaign each.
+ */
+
+/* An empty label field would print an empty pill. */
+.apex-page .hx-pg-landing-capabilities .paragraphs-bundles.hx-sc-tabs-contents.hx-sc-tabs-contents.hx-sc-tabs-contents {
+  padding-block-end: 0.5rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-landing-capabilities .paragraphs-bundles.hx-sc-tabs-contents.hx-sc-tabs-contents.hx-sc-tabs-contents {
+    padding-block-end: 2.5rem;
+  }
+
+  .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-features-grid-entries.hx-sc-features-grid-entries.hx-sc-features-grid-entries {
+    padding-block-end: 9rem;
+  }
+
+  /* Careers: the size of the title. */
+  .apex-page .apex-main .hx-pg-landing-careers .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist h1.pb-content__title {
+    font-size: clamp(2.75rem, 1.6rem + 2.8vw, 4.125rem);
+    line-height: 1.06;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-careers .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist .pb-hero__text-inner {
+    align-content: center;
+    padding-inline: max(16px, 5vw) 0;
+  }
+}
+
+/* Inner pages: the openings. */
+.apex-page .apex-main .hx-pg-landing-careers .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist .pb-hero__text-inner p:last-child a {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 26px;
+  text-decoration: none;
+  border-radius: 99px;
+  font-weight: 700;
+  min-block-size: 48px;
+}
+
+/* Tabs keep the page's side room. */
+.apex-page .apex-main .hx-pg-landing-careers .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-tabs-index.hx-sc-tabs-index.hx-sc-tabs-index .pb-tabs__inner,
+.apex-page .apex-main .hx-pg-landing-journal .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-tabs-index.hx-sc-tabs-index.hx-sc-tabs-index .pb-tabs__inner {
+  padding-inline: max(16px, 3.4vw);
+}
+
+/* Room between the parts. */
+.apex-page .apex-main .hx-pg-landing-careers .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-features-grid-entries) {
+  padding-block-start: 72px;
+}
+
+.apex-page .apex-main .hx-pg-landing-careers .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-tabs-index.hx-sc-tabs-index.hx-sc-tabs-index {
+  padding-block: 0 72px;
+}
+
+.apex-page .apex-main .hx-pg-landing-journal .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-field-apex-category {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-landing-journal .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .view-content:has(> .views-row) {
+    grid-template-columns: 3fr 2fr;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-journal .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row:first-child {
+    grid-area: 1 / 1 / span 3 / 2;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-journal .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row:not(:first-child) {
+    grid-column: 2;
+  }
+}
