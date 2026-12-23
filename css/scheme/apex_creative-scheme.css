@@ -499,7 +499,7 @@ body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.par
   color: inherit;
 }
 
-.apex-page .apex-footer .hx-sc-social-links {
+.apex-page .apex-footer .hx-sc-social-links .apex-social.apex-social--brand-colors {
   --apex-social-bluesky: #efae58;
   --apex-social-linkedin: #efae58;
   --apex-social-youtube: #efae58;
