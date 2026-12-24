@@ -35,7 +35,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"This site is a demo of APEX Creative, a free Drupal theme for design agencies and creative studios. The agency is invented.","robots":"index, follow"}'
+      value: '{"description":"This site is a demo of APEX Creative, a free Drupal theme for design agencies and creative studios. The agency is invented."}'
   pb_content_type_body:
     -
       entity:

@@ -47,7 +47,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Creative builds brands that behave: brand, digital and motion design from studios in Portland, Chicago and Lisbon, with 91 launches since 2013.","robots":"index, follow"}'
+      value: '{"description":"APEX Creative builds brands that behave: brand, digital and motion design from studios in Portland, Chicago and Lisbon, with 91 launches since 2013."}'
   pb_content_type_body:
     -
       entity:
