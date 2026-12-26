@@ -18,7 +18,7 @@ default:
       value: News
   created:
     -
-      value: 1797222863
+      value: 1798173957
   promote:
     -
       value: false
@@ -171,7 +171,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/apex-announcements/lisbon-studio-opens">The Lisbon studio opens</a></h3><p>March 2, 2026</p><p><strong>Studio news</strong></p><p>Our third studio is open on Rua da Boavista, with the motion team in the back room.</p>'
+                      value: '<h3><a href="/apex-announcements/lisbon-studio-opens">The Lisbon studio opens</a></h3><p>March 2, 2026</p><p><strong>Studio news</strong></p><p>Our third studio is open on Rua das Lanternas, with the motion team in the back room.</p>'
                       format: fw_basic
                   pb_display_bg_opacity:
                     -

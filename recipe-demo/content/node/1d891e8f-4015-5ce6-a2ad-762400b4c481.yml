@@ -20,7 +20,7 @@ default:
       value: Lisbon
   created:
     -
-      value: 1797222863
+      value: 1798173957
   promote:
     -
       value: false
@@ -65,7 +65,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<p>Rua da Boavista 84</p>'
+              value: '<p>Rua das Lanternas 84</p>'
               format: fw_basic
           pb_content_kicker:
             -
@@ -108,7 +108,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<dl><dt>Address</dt><dd>Rua da Boavista 84<br>1200-068 Lisbon</dd><dt>Phone</dt><dd><a href="tel:+351215550190">+351 21 555-0190</a></dd><dt>Email</dt><dd><a href="mailto:new@apexcreative.example">new@apexcreative.example</a></dd><dt>Made here</dt><dd>Motion, film and titles</dd><dt>On the shelf</dt><dd>The edit room at the back, with the good chairs and the blinds down.</dd><dt>Other studios</dt><dd>Portland and Chicago</dd></dl>'
+              value: '<dl><dt>Address</dt><dd>Rua das Lanternas 84<br>1200-068 Lisbon</dd><dt>Phone</dt><dd><a href="tel:+351215550190">+351 21 555-0190</a></dd><dt>Email</dt><dd><a href="mailto:new@apexcreative.example">new@apexcreative.example</a></dd><dt>Made here</dt><dd>Motion, film and titles</dd><dt>On the shelf</dt><dd>The edit room at the back, with the good chairs and the blinds down.</dd><dt>Other studios</dt><dd>Portland and Chicago</dd></dl>'
               format: fw_basic
           pb_content_title:
             -
@@ -137,9 +137,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_card_left:
             -
               entity:
@@ -156,9 +153,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -199,9 +193,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -262,9 +253,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p><a href="/apex-people">Meet the whole team</a></p>'
@@ -290,9 +278,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>We are looking for a motion designer to work with Callum on film, titles and the rules for how a brand moves.</p>'
@@ -320,7 +305,7 @@ default:
               value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
   apex_summary:
     -
-      value: 'The APEX Creative studio in Lisbon, our newest, on Rua da Boavista. Address, phone, who works there and open roles.'
+      value: 'The APEX Creative studio in Lisbon, our newest, on Rua das Lanternas. Address, phone, who works there and open roles.'
   field_meta_tags:
     -
-      value: '{"description":"The APEX Creative studio in Lisbon, our newest, on Rua da Boavista. Address, phone, who works there and open roles."}'
+      value: '{"description":"The APEX Creative studio in Lisbon, our newest, on Rua das Lanternas. Address, phone, who works there and open roles."}'

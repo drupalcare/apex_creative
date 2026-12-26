@@ -21,7 +21,7 @@ default:
       value: Careers
   created:
     -
-      value: 1797222863
+      value: 1798173957
   promote:
     -
       value: false
@@ -373,7 +373,7 @@ default:
                                       value: true
                                   pb_content_body:
                                     -
-                                      value: '<p>Our first studio. Long tables, short meetings and a wall where every current project is pinned up, finished or not.</p><p>118 SE Ash Street, Suite 400<br>Portland, OR 97214</p>'
+                                      value: '<p>Our first studio. Long tables, short meetings and a wall where every current project is pinned up, finished or not.</p><p>118 Lantern Row, Suite 400<br>Portland, OR 97214</p>'
                                       format: fw_basic
                                   pb_content_link:
                                     -
@@ -539,7 +539,7 @@ default:
                                       value: true
                                   pb_content_body:
                                     -
-                                      value: '<p>The digital team sits here, with a row of old phones and slow laptops that every design has to survive.</p><p>1440 W Fulton Market, 3rd Floor<br>Chicago, IL 60607</p>'
+                                      value: '<p>The digital team sits here, with a row of old phones and slow laptops that every design has to survive.</p><p>1440 Weaver Yard, 3rd Floor<br>Chicago, IL 60607</p>'
                                       format: fw_basic
                                   pb_content_link:
                                     -
@@ -549,7 +549,7 @@ default:
                                       uri: 'internal:/studios/chicago'
                                   pb_content_title:
                                     -
-                                      value: 'Third floor, Fulton Market'
+                                      value: 'Third floor, Weaver Yard'
                                   pb_content_title_alignment:
                                     -
                                       value: left
@@ -705,7 +705,7 @@ default:
                                       value: true
                                   pb_content_body:
                                     -
-                                      value: '<p>The newest studio, and the home of motion. The edit room is the dark one at the back, with the good chairs.</p><p>Rua da Boavista 84<br>1200-068 Lisbon</p>'
+                                      value: '<p>The newest studio, and the home of motion. The edit room is the dark one at the back, with the good chairs.</p><p>Rua das Lanternas 84<br>1200-068 Lisbon</p>'
                                       format: fw_basic
                                   pb_content_link:
                                     -

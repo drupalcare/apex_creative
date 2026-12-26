@@ -21,10 +21,10 @@ default:
       target_id: 1
   title:
     -
-      value: 'Quarter Mile Coffee'
+      value: 'Quarter Mile Coffee (Sample)'
   created:
     -
-      value: 1797222863
+      value: 1798173957
   promote:
     -
       value: false
@@ -70,9 +70,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Eleven shops, one identity, and a decision not to look like a chain.</p><p>Food and Drink</p><p>Six months</p><p>2022</p>'
@@ -122,9 +119,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -141,9 +135,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>shops on one system</p>'
@@ -205,9 +196,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>months from the first shift to the last shop</p>'
@@ -269,9 +257,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>mark that works on a cup and a wall</p>'
@@ -333,9 +318,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>items carry the mark: the cup, the bag and the mug</p>'
@@ -418,9 +400,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -437,9 +416,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: "<p>Food and Drink, 2022</p><h3>The brief</h3><p>Quarter Mile did not need to look bigger. It needed eleven shops to look like one owner's idea.</p>"
@@ -465,9 +441,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Eleven shops, eleven different looks.</p>'
@@ -503,9 +476,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h3>What had to change</h3><p>Quarter Mile had grown from one corner shop to eleven, and the owners worried that tidying them up would make them look like a chain.</p><p>The brief was one identity that let each shop keep its walls and its regulars.</p><h3>Who had to agree</h3><p>The two owners, the shop managers and the baristas who painted the chalk menus.</p><p>We spent a day in each shop before drawing anything, and the baristas told us which parts of the old look were theirs.</p><h3>When it mattered</h3><p>The lease on the eleventh shop was signed with the opening date fixed, and the cups were ordered ahead of it. The mark had to be final in time for the cup order.</p><p>The shops can change their walls. The mark should not need to.</p>'
@@ -579,9 +549,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_tab_section:
             -
               entity:
@@ -598,9 +565,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -617,9 +581,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -636,9 +597,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_creative:creative-quartermile-work-1-8135cc'
@@ -667,9 +625,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Each designer made coffee for a morning, then drew what they had seen. The things that stayed on the page were the cup, the counter and the chalk menu.</p>'
@@ -758,9 +713,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -777,9 +729,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -796,9 +745,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_creative:creative-quartermile-work-2-207968'
@@ -827,9 +773,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>We drew the mark for the lid of a cup first. It also works on a bag, a mug and a sign over the door, and it looks right on a plain wall and on a busy one.</p>'
@@ -918,9 +861,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -937,9 +877,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -956,9 +893,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_creative:creative-quartermile-work-3-749044'
@@ -987,9 +921,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>The first cups were ordered before the walls were painted. The baristas kept their chalk menus, and each shop chose its own wall color from a short list.</p>'
@@ -1102,9 +1033,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -1121,9 +1049,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Eleven shops, eleven looks, and no way to order a cup for all of them.</p>'
@@ -1155,9 +1080,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Eleven shops, one mark, and eleven different walls.</p>'
@@ -1210,9 +1132,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_display_css_classes:
             -
               value: 'pb-sl-widget pb-sl-widget--compare hx-sc-facts-widget-compare'
@@ -1252,9 +1171,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Sample</p><blockquote><p>We were afraid of looking like a chain. Customers say the shops look like each other and like nobody else.</p></blockquote><p>Rowan Aldous</p><p>Co-owner, Quarter Mile Coffee</p>'
@@ -1283,9 +1199,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>More work</h2>'
@@ -1317,9 +1230,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -1336,9 +1246,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>5 button designs, now 1</p>'
@@ -1385,9 +1292,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>11 weeks to print, now 3</p>'
@@ -1434,9 +1338,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>6 of 6 decision-makers aligned</p>'
@@ -1498,9 +1399,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -1517,9 +1415,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_modal_body:
                     -
                       entity:
@@ -1536,9 +1431,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<dl><dt>What has to change</dt><dd>The one thing you want people to do, buy or believe that they do not today.</dd><dt>Who has to agree</dt><dd>Everyone who can say no, so we can meet them in the first week.</dd><dt>When it matters</dt><dd>The date that cannot move, and what happens if it does.</dd></dl>'
@@ -1597,9 +1489,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Tell us what you are trying to change and who has to believe it. We read new briefs on Monday and Thursday mornings and answer every one within a week.</p>'
@@ -1632,9 +1521,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_creative:creative-brief-bfe9f9'

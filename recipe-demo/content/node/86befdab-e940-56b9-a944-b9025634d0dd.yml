@@ -22,7 +22,7 @@ default:
       value: Studio
   created:
     -
-      value: 1797222863
+      value: 1798173957
   promote:
     -
       value: false
@@ -82,7 +82,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>Since 2013</p><h3>Thirty-eight people, three cities</h3><p>Portland, Chicago and Lisbon, working side by side on the same projects.</p>'
+                      value: '<p>Since 2013</p><h2>Thirty-eight people, three cities</h2><p>Portland, Chicago and Lisbon, working side by side on the same projects.</p>'
                       format: fw_basic
                   pb_display_bg_opacity:
                     -
@@ -558,7 +558,7 @@ default:
                               value: 'apex_creative:creative-chicago-7b6be6'
                           pb_content_title:
                             -
-                              value: 'Third floor, Fulton Market'
+                              value: 'Third floor, Weaver Yard'
                           pb_content_title_alignment:
                             -
                               value: left

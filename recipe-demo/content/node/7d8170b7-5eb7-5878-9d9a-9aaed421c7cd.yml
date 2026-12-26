@@ -20,7 +20,7 @@ default:
       value: Portland
   created:
     -
-      value: 1797222863
+      value: 1798173957
   promote:
     -
       value: false
@@ -65,7 +65,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<p>118 SE Ash Street, Suite 400</p>'
+              value: '<p>118 Lantern Row, Suite 400</p>'
               format: fw_basic
           pb_content_kicker:
             -
@@ -108,7 +108,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<dl><dt>Address</dt><dd>118 SE Ash Street, Suite 400<br>Portland, OR 97214</dd><dt>Phone</dt><dd><a href="tel:+15035550148">+1 503 555-0148</a></dd><dt>Email</dt><dd><a href="mailto:new@apexcreative.example">new@apexcreative.example</a></dd><dt>Made here</dt><dd>Brand and creative direction</dd><dt>On the shelf</dt><dd>A wall where every current project is pinned up, finished or not. Anyone may move a pin.</dd><dt>Other studios</dt><dd>Chicago and Lisbon</dd></dl>'
+              value: '<dl><dt>Address</dt><dd>118 Lantern Row, Suite 400<br>Portland, OR 97214</dd><dt>Phone</dt><dd><a href="tel:+15035550148">+1 503 555-0148</a></dd><dt>Email</dt><dd><a href="mailto:new@apexcreative.example">new@apexcreative.example</a></dd><dt>Made here</dt><dd>Brand and creative direction</dd><dt>On the shelf</dt><dd>A wall where every current project is pinned up, finished or not. Anyone may move a pin.</dd><dt>Other studios</dt><dd>Chicago and Lisbon</dd></dl>'
               format: fw_basic
           pb_content_title:
             -
@@ -137,9 +137,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_card_left:
             -
               entity:
@@ -156,9 +153,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -199,9 +193,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -262,9 +253,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p><a href="/apex-people">Meet the whole team</a></p>'
@@ -290,9 +278,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>We are looking for a senior brand designer to work with Sadie on identities that have to work in many places.</p>'
@@ -320,7 +305,7 @@ default:
               value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
   apex_summary:
     -
-      value: 'The APEX Creative studio in Portland, our first, at 118 SE Ash Street. Address, phone, who works there and open roles.'
+      value: 'The APEX Creative studio in Portland, our first, at 118 Lantern Row. Address, phone, who works there and open roles.'
   field_meta_tags:
     -
-      value: '{"description":"The APEX Creative studio in Portland, our first, at 118 SE Ash Street. Address, phone, who works there and open roles."}'
+      value: '{"description":"The APEX Creative studio in Portland, our first, at 118 Lantern Row. Address, phone, who works there and open roles."}'

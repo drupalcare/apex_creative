@@ -21,10 +21,10 @@ default:
       target_id: 1
   title:
     -
-      value: 'Verrier Health'
+      value: 'Verrier Health (Sample)'
   created:
     -
-      value: 1797222863
+      value: 1798173957
   promote:
     -
       value: false
@@ -70,9 +70,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>One identity for eleven hospitals, and the portal patients actually use.</p><p>Health</p><p>Fourteen months</p><p>2025</p>'
@@ -122,9 +119,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -141,9 +135,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>more portal appointments completed</p>'
@@ -205,9 +196,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>hospitals under one identity</p>'
@@ -269,9 +257,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>months from the first corridor walk to the last sign</p>'
@@ -333,9 +318,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>booking path, the same at every hospital</p>'
@@ -418,9 +400,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -437,9 +416,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Health, 2025</p><h3>The brief</h3><p>Verrier did not need eleven brands. It needed a patient to find the right door.</p>'
@@ -465,9 +441,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Eleven hospitals, eleven ways to say Verrier.</p>'
@@ -503,9 +476,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h3>What had to change</h3><p>Verrier had grown by joining hospitals together, and each one kept its own name on the door, its own colors and its own booking page. Patients phoned to ask where to go because the signs and the website told different stories.</p><p>The brief was to make one health system that a worried person could read at a glance, from the parking lot to the appointment on their phone.</p><h3>Who had to agree</h3><p>Eleven hospital directors, a clinical lead and the person who ran the patient portal. Each cared about something different: a name they had earned, a corridor staff already knew, a booking page patients already used.</p><p>We met them one at a time and wrote down what each would not give up.</p><h3>When it mattered</h3><p>The portal moved to a new platform that year, so the new booking screens had to be ready before the move. The signs could follow hospital by hospital. We set the order of the work around the portal date and not around the logo.</p><p>If a patient has to ask which hospital they are in, the sign has not finished its job.</p>'
@@ -579,9 +549,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_tab_section:
             -
               entity:
@@ -598,9 +565,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -617,9 +581,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -636,9 +597,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_creative:creative-verrier-work-1-cebc9c'
@@ -667,9 +625,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Two designers spent a week in each of the larger hospitals, arriving as visitors and writing down every place they got lost. The list of wrong turns decided what we drew first.</p>'
@@ -758,9 +713,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -777,9 +729,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -796,9 +745,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_creative:creative-verrier-work-2-5f369b'
@@ -827,9 +773,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: "<p>We drew the portal on the screen of a cheap phone, held at arm's length, with the same three steps at every hospital. The color on the screen matches the color on the floor.</p>"
@@ -918,9 +861,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -937,9 +877,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -956,9 +893,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_creative:creative-verrier-work-3-03129c'
@@ -987,9 +921,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Each hospital kept its own name and gained a shared system of colors, arrows and numbers. Signs went up one hospital at a time, starting with the busiest entrance.</p>'
@@ -1102,9 +1033,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -1121,9 +1049,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Eleven names, eleven looks, and a patient with no map.</p>'
@@ -1155,9 +1080,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>One identity, one portal, and the same color on the floor and on the phone.</p>'
@@ -1210,9 +1132,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_display_css_classes:
             -
               value: 'pb-sl-widget pb-sl-widget--compare hx-sc-facts-widget-compare'
@@ -1252,9 +1171,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Sample</p><blockquote><p>Patients stopped asking us which hospital they were in. They followed the color on the floor and the screen on their phone.</p></blockquote><p>Hana Lindqvist</p><p>Director of Patient Services, Verrier Health</p>'
@@ -1283,9 +1199,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>More work</h2>'
@@ -1317,9 +1230,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -1336,9 +1246,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>11 weeks to print, now 3</p>'
@@ -1385,9 +1292,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>17 points more awareness</p>'
@@ -1434,9 +1338,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>5 button designs, now 1</p>'
@@ -1498,9 +1399,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -1517,9 +1415,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_modal_body:
                     -
                       entity:
@@ -1536,9 +1431,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<dl><dt>What has to change</dt><dd>The one thing you want people to do, buy or believe that they do not today.</dd><dt>Who has to agree</dt><dd>Everyone who can say no, so we can meet them in the first week.</dd><dt>When it matters</dt><dd>The date that cannot move, and what happens if it does.</dd></dl>'
@@ -1597,9 +1489,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Tell us what you are trying to change and who has to believe it. We read new briefs on Monday and Thursday mornings and answer every one within a week.</p>'
@@ -1632,9 +1521,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_creative:creative-brief-bfe9f9'

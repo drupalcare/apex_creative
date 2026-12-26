@@ -21,7 +21,7 @@ default:
       value: Chicago
   created:
     -
-      value: 1797222863
+      value: 1798173957
   promote:
     -
       value: false
@@ -47,7 +47,7 @@ default:
       entity: e9a4a7dc-b927-58d0-8b20-7647e5c282c6
   apex_location_address_street:
     -
-      value: '1440 W Fulton Market, 3rd Floor Chicago, IL 60607'
+      value: '1440 Weaver Yard, 3rd Floor Chicago, IL 60607'
   apex_location_email:
     -
       value: new@apexcreative.example
@@ -75,7 +75,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<p>1440 W Fulton Market, 3rd Floor</p>'
+              value: '<p>1440 Weaver Yard, 3rd Floor</p>'
               format: fw_basic
           pb_content_svg_hero:
             -
@@ -124,7 +124,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<dl><dt>Address</dt><dd>1440 W Fulton Market, 3rd Floor<br>Chicago, IL 60607</dd><dt>Phone</dt><dd><a href="tel:+13125550173">+1 312 555-0173</a></dd><dt>Email</dt><dd><a href="mailto:new@apexcreative.example">new@apexcreative.example</a></dd><dt>Made here</dt><dd>Digital product and strategy</dd><dt>On the shelf</dt><dd>A row of old phones and slow laptops. Every design has to survive them.</dd><dt>Other studios</dt><dd><a href="/studios/portland">Portland</a> and <a href="/studios/lisbon">Lisbon</a></dd></dl>'
+              value: '<dl><dt>Address</dt><dd>1440 Weaver Yard, 3rd Floor<br>Chicago, IL 60607</dd><dt>Phone</dt><dd><a href="tel:+13125550173">+1 312 555-0173</a></dd><dt>Email</dt><dd><a href="mailto:new@apexcreative.example">new@apexcreative.example</a></dd><dt>Made here</dt><dd>Digital product and strategy</dd><dt>On the shelf</dt><dd>A row of old phones and slow laptops. Every design has to survive them.</dd><dt>Other studios</dt><dd><a href="/studios/portland">Portland</a> and <a href="/studios/lisbon">Lisbon</a></dd></dl>'
               format: fw_basic
           pb_content_title:
             -
@@ -153,9 +153,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_card_left:
             -
               entity:
@@ -172,9 +169,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -215,9 +209,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -278,9 +269,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p><a href="/apex-people">Meet the whole team</a></p>'
@@ -306,9 +294,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>We are looking for a product designer to work with Priya on the screens people use on a bad day.</p>'
@@ -336,7 +321,7 @@ default:
               value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
   apex_summary:
     -
-      value: '1440 W Fulton Market, 3rd Floor'
+      value: '1440 Weaver Yard, 3rd Floor'
   field_meta_tags:
     -
-      value: '{"description":"The APEX Creative studio in Chicago, on Fulton Market. Address, phone, who works there and open roles."}'
+      value: '{"description":"The APEX Creative studio in Chicago, on Weaver Yard. Address, phone, who works there and open roles."}'

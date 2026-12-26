@@ -21,10 +21,10 @@ default:
       target_id: 1
   title:
     -
-      value: 'Marrowgate Bank'
+      value: 'Marrowgate Bank (Sample)'
   created:
     -
-      value: 1797222863
+      value: 1798173957
   promote:
     -
       value: false
@@ -70,9 +70,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>A design system for a regulated business, and the rules that kept it alive.</p><p>Finance</p><p>Eleven months</p><p>2023</p>'
@@ -122,9 +119,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -141,9 +135,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>button design, where there were 5</p>'
@@ -205,9 +196,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>first design tokens stored once</p>'
@@ -269,9 +257,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>months from the first audit to the system in use</p>'
@@ -333,9 +318,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>product teams using the same system</p>'
@@ -418,9 +400,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -437,9 +416,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Finance, 2023</p><h3>The brief</h3><p>Marrowgate did not need a new look. It needed five buttons to become one.</p>'
@@ -465,9 +441,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Several teams, five buttons, five ways to say Confirm.</p>'
@@ -503,9 +476,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: "<h3>What had to change</h3><p>Marrowgate's web banking, mobile app and branch screens were built by separate teams, and the same action was drawn five ways. Every audit found it again.</p><p>The brief was a design system that could be changed in one place and trusted everywhere.</p><h3>Who had to agree</h3><p>The product teams, the compliance team and the engineers who would carry the system in code. Compliance mattered most, since they had to approve any wording a customer might rely on.</p><p>A rule they could not review would have been worked around, so every token has a name and an owner.</p><h3>When it mattered</h3><p>A new mobile app was starting, and each week it spent without a shared system added another button. We began with the button because the app team needed it first.</p><p>A rule in the code is already there when someone arrives.</p>"
@@ -579,9 +549,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_tab_section:
             -
               entity:
@@ -598,9 +565,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -617,9 +581,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -636,9 +597,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_creative:creative-marrowgate-work-1-f60e7c'
@@ -667,9 +625,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>We took the ten most recent screens from each team and wrote down every color, type size and space in use. Most of them were nearly the same and none of them quite matched.</p>'
@@ -758,9 +713,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -777,9 +729,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -796,9 +745,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_creative:creative-marrowgate-work-2-ee529f'
@@ -827,9 +773,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Anything that repeated three times got a name that says what it does, such as button fill or link color. Compliance reviewed the names and the wording attached to them.</p>'
@@ -918,9 +861,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -937,9 +877,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -956,9 +893,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_creative:creative-marrowgate-work-3-57f7a1'
@@ -987,9 +921,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>The values live in one list that designers and developers both read. The first token to ship was the button. After that there was one button to argue about.</p>'
@@ -1102,9 +1033,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -1121,9 +1049,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Five buttons for the same action, five designs to maintain.</p>'
@@ -1155,9 +1080,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>One button, stored once and used everywhere.</p>'
@@ -1210,9 +1132,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_display_css_classes:
             -
               value: 'pb-sl-widget pb-sl-widget--compare hx-sc-facts-widget-compare'
@@ -1252,9 +1171,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Sample</p><blockquote><p>The first token was the button. Then there was only one button to argue about, and then there was no argument.</p></blockquote><p>Samir Okonkwo-Hale</p><p>Head of Digital, Marrowgate Bank</p>'
@@ -1283,9 +1199,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>More work</h2>'
@@ -1317,9 +1230,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -1336,9 +1246,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>34% more portal appointments completed</p>'
@@ -1385,9 +1292,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>38% higher conversion</p>'
@@ -1434,9 +1338,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>362 vehicles and depots</p>'
@@ -1498,9 +1399,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -1517,9 +1415,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_modal_body:
                     -
                       entity:
@@ -1536,9 +1431,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<dl><dt>What has to change</dt><dd>The one thing you want people to do, buy or believe that they do not today.</dd><dt>Who has to agree</dt><dd>Everyone who can say no, so we can meet them in the first week.</dd><dt>When it matters</dt><dd>The date that cannot move, and what happens if it does.</dd></dl>'
@@ -1597,9 +1489,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Tell us what you are trying to change and who has to believe it. We read new briefs on Monday and Thursday mornings and answer every one within a week.</p>'
@@ -1632,9 +1521,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_creative:creative-brief-bfe9f9'

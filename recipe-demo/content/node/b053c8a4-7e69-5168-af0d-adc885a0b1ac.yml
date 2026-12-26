@@ -20,7 +20,7 @@ default:
       value: Digital
   created:
     -
-      value: 1797222863
+      value: 1798173957
   promote:
     -
       value: false
@@ -149,7 +149,7 @@ default:
                       value: left
                   pb_content_title_tag:
                     -
-                      value: h3
+                      value: h2
                   pb_display_bg_opacity:
                     -
                       value: 100
@@ -187,7 +187,7 @@ default:
                       value: left
                   pb_content_title_tag:
                     -
-                      value: h3
+                      value: h2
                   pb_display_bg_opacity:
                     -
                       value: 100

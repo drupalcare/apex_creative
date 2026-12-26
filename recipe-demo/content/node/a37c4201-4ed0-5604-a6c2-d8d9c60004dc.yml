@@ -19,7 +19,7 @@ default:
       value: 'Product Designer, Chicago'
   created:
     -
-      value: 1797222863
+      value: 1798173957
   promote:
     -
       value: false
@@ -143,7 +143,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<dl><dt>Studio</dt><dd><a href="/studios/chicago">Chicago</a></dd><dt>Team</dt><dd>Digital</dd><dt>Desk</dt><dd>Third floor, Fulton Market, beside the shelf of old phones</dd><dt>Works with</dt><dd><a href="/apex-people">Priya Raman</a></dd><dt>Hours</dt><dd>Full time</dd><dt>You would join</dt><dd>Thirty-eight people in three cities</dd></dl>'
+                      value: '<dl><dt>Studio</dt><dd><a href="/studios/chicago">Chicago</a></dd><dt>Team</dt><dd>Digital</dd><dt>Desk</dt><dd>Third floor, Weaver Yard, beside the shelf of old phones</dd><dt>Works with</dt><dd><a href="/apex-people">Priya Raman</a></dd><dt>Hours</dt><dd>Full time</dd><dt>You would join</dt><dd>Thirty-eight people in three cities</dd></dl>'
                       format: fw_basic
                   pb_content_link:
                     -

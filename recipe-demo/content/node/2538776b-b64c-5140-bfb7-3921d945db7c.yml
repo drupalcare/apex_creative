@@ -21,7 +21,7 @@ default:
       value: Contact
   created:
     -
-      value: 1797222863
+      value: 1798173957
   promote:
     -
       value: false
@@ -574,7 +574,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>118 SE Ash Street, Suite 400<br>Portland, OR 97214</p><p><a href="tel:+15035550148">+1 503 555-0148</a></p>'
+                      value: '<p>118 Lantern Row, Suite 400<br>Portland, OR 97214</p><p><a href="tel:+15035550148">+1 503 555-0148</a></p>'
                       format: fw_basic
                   pb_content_image_link:
                     -
@@ -623,7 +623,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>1440 W Fulton Market, 3rd Floor<br>Chicago, IL 60607</p><p><a href="tel:+13125550173">+1 312 555-0173</a></p>'
+                      value: '<p>1440 Weaver Yard, 3rd Floor<br>Chicago, IL 60607</p><p><a href="tel:+13125550173">+1 312 555-0173</a></p>'
                       format: fw_basic
                   pb_content_image_link:
                     -
@@ -672,7 +672,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>Rua da Boavista 84<br>1200-068 Lisbon</p><p><a href="tel:+351215550190">+351 21 555-0190</a></p>'
+                      value: '<p>Rua das Lanternas 84<br>1200-068 Lisbon</p><p><a href="tel:+351215550190">+351 21 555-0190</a></p>'
                       format: fw_basic
                   pb_content_image_link:
                     -

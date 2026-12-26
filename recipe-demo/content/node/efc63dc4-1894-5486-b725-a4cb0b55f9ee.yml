@@ -20,7 +20,7 @@ default:
       value: Studios
   created:
     -
-      value: 1797222863
+      value: 1798173957
   promote:
     -
       value: false
@@ -117,7 +117,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>Our first studio, with a wall where every current project is pinned up.</p><p>118 SE Ash Street, Suite 400<br>Portland, OR 97214</p><p><a href="tel:+15035550148">+1 503 555-0148</a></p>'
+                      value: '<p>Our first studio, with a wall where every current project is pinned up.</p><p>118 Lantern Row, Suite 400<br>Portland, OR 97214</p><p><a href="tel:+15035550148">+1 503 555-0148</a></p>'
                       format: fw_basic
                   pb_content_image_link:
                     -
@@ -139,7 +139,7 @@ default:
                       value: above
                   pb_content_title_tag:
                     -
-                      value: h3
+                      value: h2
                   pb_display_bg_opacity:
                     -
                       value: 100
@@ -166,7 +166,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>Digital product and strategy, and a shelf of old phones to test on.</p><p>1440 W Fulton Market, 3rd Floor<br>Chicago, IL 60607</p><p><a href="tel:+13125550173">+1 312 555-0173</a></p>'
+                      value: '<p>Digital product and strategy, and a shelf of old phones to test on.</p><p>1440 Weaver Yard, 3rd Floor<br>Chicago, IL 60607</p><p><a href="tel:+13125550173">+1 312 555-0173</a></p>'
                       format: fw_basic
                   pb_content_image_link:
                     -
@@ -188,7 +188,7 @@ default:
                       value: above
                   pb_content_title_tag:
                     -
-                      value: h3
+                      value: h2
                   pb_display_bg_opacity:
                     -
                       value: 100
@@ -215,7 +215,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>The newest studio and the home of motion. The edit room is at the back.</p><p>Rua da Boavista 84<br>1200-068 Lisbon</p><p><a href="tel:+351215550190">+351 21 555-0190</a></p>'
+                      value: '<p>The newest studio and the home of motion. The edit room is at the back.</p><p>Rua das Lanternas 84<br>1200-068 Lisbon</p><p><a href="tel:+351215550190">+351 21 555-0190</a></p>'
                       format: fw_basic
                   pb_content_image_link:
                     -
@@ -237,7 +237,7 @@ default:
                       value: above
                   pb_content_title_tag:
                     -
-                      value: h3
+                      value: h2
                   pb_display_bg_opacity:
                     -
                       value: 100

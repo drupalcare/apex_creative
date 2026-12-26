@@ -21,10 +21,10 @@ default:
       target_id: 1
   title:
     -
-      value: 'Kestrel Athletic'
+      value: 'Kestrel Athletic (Sample)'
   created:
     -
-      value: 1797222863
+      value: 1798173957
   promote:
     -
       value: false
@@ -70,9 +70,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>One campaign idea, built to be made two hundred times without wearing through.</p><p>Retail</p><p>Five months</p><p>2024</p>'
@@ -122,9 +119,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -141,9 +135,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>more brand awareness</p>'
@@ -205,9 +196,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>versions made from one idea</p>'
@@ -269,9 +257,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>months from the first brief to the launch week</p>'
@@ -333,9 +318,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>shared kit, used by every region</p>'
@@ -418,9 +400,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -437,9 +416,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Retail, 2024</p><h3>The brief</h3><p>Kestrel did not need a better poster. It needed two hundred posters that all looked like Kestrel.</p>'
@@ -465,9 +441,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Every region drew its own campaign.</p>'
@@ -503,9 +476,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h3>What had to change</h3><p>Kestrel sold running shoes through shops in many regions, and each region briefed its own agency. The result was a runner who looked different on every wall.</p><p>The brief was one idea strong enough to survive being remade by people we would never meet.</p><h3>Who had to agree</h3><p>The brand team who owned the idea and the regional marketing leads who had to use it. The leads were the harder group. They had been burned by campaigns that looked good in the launch deck and fell apart in a bus shelter.</p><p>We asked each of them to bring the worst poster they had been handed.</p><h3>When it mattered</h3><p>A new shoe launched in the autumn, and the posters had to be on walls the same week in every region. The kit had to be finished and tested with the regional teams before the launch brief went out.</p><p>If a regional team has to ask permission, the kit is not finished.</p>'
@@ -579,9 +549,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_tab_section:
             -
               entity:
@@ -598,9 +565,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -617,9 +581,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -636,9 +597,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_creative:creative-kestrel-work-1-de1d68'
@@ -667,9 +625,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>The pile on the table showed the same three failures: the runner cropped, the line broken in the wrong place, the logo pushed into a corner. The kit was built to make those three impossible.</p>'
@@ -758,9 +713,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -777,9 +729,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -796,9 +745,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_creative:creative-kestrel-work-2-59f9b0'
@@ -827,9 +773,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>We drew the runner in one pose, with one line of type, and tested it at every size from a phone to a bus shelter. The pose is fixed. The color and the words change.</p>'
@@ -918,9 +861,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -937,9 +877,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -956,9 +893,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_creative:creative-kestrel-work-3-506444'
@@ -987,9 +921,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Regional teams got the kit, a set of templates and a weekly call for the first month. The calls ended when the questions did.</p>'
@@ -1102,9 +1033,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -1121,9 +1049,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A different runner on every wall in every region.</p>'
@@ -1155,9 +1080,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: "<p>The same runner on every wall, in every region, in each region's own words.</p>"
@@ -1210,9 +1132,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_display_css_classes:
             -
               value: 'pb-sl-widget pb-sl-widget--compare hx-sc-facts-widget-compare'
@@ -1252,9 +1171,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Sample</p><blockquote><p>I used to get a deck. Now I get a kit, and the poster I make on Tuesday looks like the one from head office.</p></blockquote><p>Dominic Farrow</p><p>Regional Marketing Lead, Kestrel Athletic</p>'
@@ -1283,9 +1199,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>More work</h2>'
@@ -1317,9 +1230,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -1336,9 +1246,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>38% higher conversion</p>'
@@ -1385,9 +1292,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>22% more season-ticket renewals</p>'
@@ -1434,9 +1338,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>362 vehicles and depots</p>'
@@ -1498,9 +1399,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -1517,9 +1415,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_modal_body:
                     -
                       entity:
@@ -1536,9 +1431,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<dl><dt>What has to change</dt><dd>The one thing you want people to do, buy or believe that they do not today.</dd><dt>Who has to agree</dt><dd>Everyone who can say no, so we can meet them in the first week.</dd><dt>When it matters</dt><dd>The date that cannot move, and what happens if it does.</dd></dl>'
@@ -1597,9 +1489,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Tell us what you are trying to change and who has to believe it. We read new briefs on Monday and Thursday mornings and answer every one within a week.</p>'
@@ -1632,9 +1521,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_creative:creative-brief-bfe9f9'

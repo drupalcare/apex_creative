@@ -44,7 +44,7 @@ default:
       value: 1
   apex_body:
     -
-      value: '<p>Our third studio is open on Rua da Boavista, with the motion team in the back room.</p><h2>What is open</h2><p>The Lisbon studio opened on March 2, 2026, at Rua da Boavista 84. It is our third, after Portland and Chicago, and it is the home of the motion team.</p><p>The edit room is the dark one at the back, with the good chairs. The front room has one long table, like the other two.</p><h2>Why Lisbon</h2><p>Lisbon is the motion studio. Its day is ending as Portland sits down to coffee, so a storyboard sent west at six comes back with notes by morning.</p><p>The same team still works as one. A project in any of the three cities has one project team, whichever door its people walk in by.</p><h2>Who is there</h2><p>Callum Reyes, our Motion Director, and June Park, our Managing Director, work from the Lisbon studio. There is also an open role for a motion designer.</p><p>The address and phone number are on the studios page.</p><p>A storyboard sent west at six comes back with notes by morning.</p>'
+      value: '<p>Our third studio is open on Rua das Lanternas, with the motion team in the back room.</p><h2>What is open</h2><p>The Lisbon studio opened on March 2, 2026, at Rua das Lanternas 84. It is our third, after Portland and Chicago, and it is the home of the motion team.</p><p>The edit room is the dark one at the back, with the good chairs. The front room has one long table, like the other two.</p><h2>Why Lisbon</h2><p>Lisbon is the motion studio. Its day is ending as Portland sits down to coffee, so a storyboard sent west at six comes back with notes by morning.</p><p>The same team still works as one. A project in any of the three cities has one project team, whichever door its people walk in by.</p><h2>Who is there</h2><p>Callum Reyes, our Motion Director, and June Park, our Managing Director, work from the Lisbon studio. There is also an open role for a motion designer.</p><p>The address and phone number are on the studios page.</p><p>A storyboard sent west at six comes back with notes by morning.</p>'
       format: fw_basic
   apex_category:
     -
@@ -80,7 +80,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<p>Our third studio is open on Rua da Boavista, with the motion team in the back room.</p><p>APEX Creative studio news</p><p>March 2, 2026</p>'
+              value: '<p>Our third studio is open on Rua das Lanternas, with the motion team in the back room.</p><p>APEX Creative studio news</p><p>March 2, 2026</p>'
               format: fw_basic
           pb_content_link:
             -
@@ -118,9 +118,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -137,9 +134,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_title:
                     -
                       value: 'On this page'
@@ -171,9 +165,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_url:
                             -
                               uri: 'internal:#what-is-open'
@@ -197,9 +188,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_url:
                             -
                               uri: 'internal:#why-lisbon'
@@ -223,9 +211,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_url:
                             -
                               uri: 'internal:#who-is-there'
@@ -249,9 +234,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_url:
                             -
                               uri: 'mailto:?subject=From%20the%20APEX%20Creative%20journal'
@@ -281,7 +263,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h2 id="what-is-open">What is open</h2><p>The Lisbon studio opened on March 2, 2026, at Rua da Boavista 84. It is our third, after Portland and Chicago, and it is the home of the motion team.</p><p>The edit room is the dark one at the back, with the good chairs. The front room has one long table, like the other two.</p>'
+                      value: '<h2 id="what-is-open">What is open</h2><p>The Lisbon studio opened on March 2, 2026, at Rua das Lanternas 84. It is our third, after Portland and Chicago, and it is the home of the motion team.</p><p>The edit room is the dark one at the back, with the good chairs. The front room has one long table, like the other two.</p>'
                       format: fw_basic
                   pb_display_bg_opacity:
                     -
@@ -304,9 +286,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A red tram climbs the street to the Lisbon studio.</p>'
@@ -338,9 +317,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h2 id="why-lisbon">Why Lisbon</h2><p>Lisbon is the motion studio. Its day is ending as Portland sits down to coffee, so a storyboard sent west at six comes back with notes by morning.</p><p>The same team still works as one. A project in any of the three cities has one project team, whichever door its people walk in by.</p>'
@@ -366,9 +342,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h2 id="who-is-there">Who is there</h2><p>Callum Reyes, our Motion Director, and June Park, our Managing Director, work from the Lisbon studio. There is also an open role for a motion designer.</p><p>The address and phone number are on the studios page.</p>'
@@ -442,9 +415,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<blockquote><p>A storyboard sent west at six comes back with notes by morning.</p>Callum Reyes, Motion Director</blockquote>'
@@ -470,9 +440,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>Read next</h2>'
@@ -504,9 +471,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_views:
             -
               target_id: fw_rows_related_4
@@ -533,9 +497,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -552,9 +513,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_modal_body:
                     -
                       entity:
@@ -571,9 +529,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<dl><dt>What has to change</dt><dd>The one thing you want people to do, buy or believe that they do not today.</dd><dt>Who has to agree</dt><dd>Everyone who can say no, so we can meet them in the first week.</dd><dt>When it matters</dt><dd>The date that cannot move, and what happens if it does.</dd></dl>'
@@ -632,9 +587,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Tell us what you are trying to change and who has to believe it. We read new briefs on Monday and Thursday mornings and answer every one within a week.</p>'
@@ -667,9 +619,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_creative:creative-brief-bfe9f9'
@@ -732,7 +681,7 @@ default:
               value: l6_l6
   apex_summary:
     -
-      value: 'Our third studio is open on Rua da Boavista, with the motion team in the back room.'
+      value: 'Our third studio is open on Rua das Lanternas, with the motion team in the back room.'
   field_meta_tags:
     -
-      value: '{"description":"APEX Creative\u0027s third studio is open on Rua da Boavista in Lisbon, with the motion team in the back room. Read the studio news."}'
+      value: '{"description":"APEX Creative\u0027s third studio is open on Rua das Lanternas in Lisbon, with the motion team in the back room. Read the studio news."}'

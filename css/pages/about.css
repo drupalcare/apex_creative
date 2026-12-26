@@ -23,3 +23,10 @@
 .apex-page .apex-main .hx-pg-about-studio .paragraphs-bundles.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet .pb-content__full > h1 {
   margin-block-end: 48px;
 }
+
+/* The "Thirty-eight people" heading is an h2 (the first level under the h1)
+   and keeps the h3 size it was designed at. */
+.apex-page .apex-main .hx-pg-about-studio .paragraphs-bundles.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet .field--name-pb-content-body h2 {
+  font-size: var(--apex-h3-font-size);
+  line-height: calc(var(--apex-h3-line-height) * var(--apex-font-lh-adjust));
+}

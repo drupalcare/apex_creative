@@ -419,7 +419,7 @@ body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.par
 .apex-page .apex-main .hx-pg-listing-work .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-three-columns-triptych.hx-sc-features-three-columns-triptych.hx-sc-features-three-columns-triptych .pb-col-left h3.pb-content__title,
 .apex-page .apex-main .hx-pg-listing-work .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-three-columns-triptych.hx-sc-features-three-columns-triptych.hx-sc-features-three-columns-triptych .pb-col-middle h3.pb-content__title,
 .apex-page .apex-main .hx-pg-listing-work .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-three-columns-triptych.hx-sc-features-three-columns-triptych.hx-sc-features-three-columns-triptych .pb-col-right h3.pb-content__title,
-.apex-page .apex-main :is(.hx-pg-contact-start-a-project, .hx-pg-listing-locations, .hx-pg-case-study) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h3.pb-content__title {
+.apex-page .apex-main :is(.hx-pg-contact-start-a-project, .hx-pg-listing-locations, .hx-pg-case-study) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards :is(h2, h3).pb-content__title {
   color: #efae58;
 }
 

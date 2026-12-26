@@ -158,8 +158,8 @@
   font-size: 1.1875rem;
 }
 
-.hx-sc-features-two-columns-media-row :where(h3),
-.hx-sc-features-two-columns-media-row-reverse :where(h3) {
+.hx-sc-features-two-columns-media-row :where(h2, h3),
+.hx-sc-features-two-columns-media-row-reverse :where(h2, h3) {
   margin: 0;
   font-family: var(--apex-font-heading, inherit);
 }
@@ -961,13 +961,13 @@
   font-size: 1.0625rem;
 }
 
-.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats h3.pb-content__title > .field--name-pb-content-title {
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats :is(h2, h3).pb-content__title > .field--name-pb-content-title {
   font-size: clamp(1.7096rem, 1.4378rem + 1.12vw, 2.4414rem);
 }
 
 .apex-page .hx-pg-contact-start-a-project.hx-pg-contact-start-a-project .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h3.pb-content__title > .field--name-pb-content-title,
-.apex-page .hx-pg-listing-locations.hx-pg-listing-locations .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h3.pb-content__title > .field--name-pb-content-title,
-.apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements):is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements) .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h3.pb-content__title > .field--name-pb-content-title {
+.apex-page .hx-pg-listing-locations.hx-pg-listing-locations .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards :is(h2, h3).pb-content__title > .field--name-pb-content-title,
+.apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements):is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements) .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards :is(h2, h3).pb-content__title > .field--name-pb-content-title {
   font-size: clamp(1.5437rem, 1.3279rem + 0.886vw, 2.125rem);
 }
 
@@ -977,9 +977,9 @@
 }
 
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet .pb-content__full > .field--name-pb-content-body > blockquote > p:first-child,
-.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing h3.pb-content__title > .field--name-pb-content-title,
-.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-content__full > .field--name-pb-content-body > h3,
-.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-content__full > .field--name-pb-content-body > h3,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing :is(h2, h3).pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-content__full > .field--name-pb-content-body > :is(h2, h3),
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-content__full > .field--name-pb-content-body > :is(h2, h3),
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .views-row > .views-field.views-field-title > h3 > a,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-gallery-image-wide.hx-sc-gallery-image-wide .pb-content__title > .field--name-pb-content-title,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest .views-row > .views-field.views-field-title > h3 > a {
