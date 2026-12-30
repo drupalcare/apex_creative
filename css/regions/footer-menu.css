@@ -11,7 +11,8 @@
 
   .hx-sc-menu-block-footer-menu .apex-menu__link {
     gap: var(--apex-px8);
-    padding: 0;
+    margin-inline: calc(-1 * var(--apex-px8));
+    padding: 0 var(--apex-px8);
     min-block-size: 0;
     text-decoration-line: underline;
     font-weight: 400;
