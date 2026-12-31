@@ -8,9 +8,8 @@ in the public queue.
 
 ## Where a change belongs
 
-- This theme: the agency look, the page order in
-  `partials/_composition.html.twig`, the template overrides and the two
-  components.
+- This theme: the agency look, the color scheme, the page styles, the
+  templates in `templates/` and `partials/`, and the two recipes.
 - [apex_theme](https://www.drupal.org/project/apex_theme): page structure,
   regions and shared templates. If an issue shows with APEX Theme alone,
   report it there.
@@ -42,4 +41,3 @@ files.
 - [ ] phpcs and phpstan pass, with a file count above zero
 - [ ] the change belongs in this theme, not in `apex_theme` or an APEX module
 - [ ] no new hardcoded color, length, duration or opacity
-- [ ] a change to the page order has a test in `tests/`
